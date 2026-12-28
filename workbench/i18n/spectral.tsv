@@ -1,0 +1,17 @@
+电感模型	Inductance model
+分层谐波电感	Layered harmonic inductance
+均匀磁隙电感 · 0.7	Uniform-gap inductance · 0.7
+等效电流片宽度	Equivalent current sheet width
+空间谐波最高阶次	Highest spatial harmonic order
+槽身漏感	Slot body leakage
+槽口漏感	Slot opening leakage
+槽楔区漏感	Wedge leakage
+槽口等效宽度	Effective slot opening width
+齿顶修正量	Tooth-tip correction
+端部螺线管模型权重	End winding solenoid weight
+齿顶横向磁密需求	Tooth-tip transverse flux demand
+钢材极化强度 J10000	Steel polarization J10000
+谐波与槽漏感分解	Harmonics and slot leakage
+磁钢温度系数适用范围	Magnet temperature coefficient range
+按双向空间谐波计算气隙和磁钢磁导。槽口漏感单列，电流片按槽身宽展开。单齿线圈端部采用螺线管与圆环近似，环境相对磁导率取 1.2。	Forward and reverse spatial harmonics use layered air and magnet permeance. Slot opening leakage is separate. The current sheet spans the slot body. Single-tooth coil ends use a loop and a solenoid approximation with relative environment permeability 1.2.
+若磁化表覆盖 10000 A/m，按该处极化强度估算齿顶有效槽口。横向需求是筛查指标，未求解局部峰值。缺少该点时保留几何槽口。	Polarization at 10000 A/m estimates the effective opening. Transverse demand is a screening indicator. Local peaks are unresolved. Where the curve does not reach this field, the geometric opening is retained.

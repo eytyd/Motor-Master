@@ -1,0 +1,30 @@
+电磁模型	Electromagnetic model
+极坐标磁场与分项电感	Polar field and inductance components
+旧版磁路与电感	Legacy field and inductance
+极坐标开路磁场	Open-circuit field in polar coordinates
+极中心径向磁密	Radial flux density at pole center
+卡特系数	Carter coefficient
+槽口等效附加气隙	Extra gap from slot openings
+空间基波幅值	Spatial fundamental
+三次空间谐波幅值	Third spatial harmonic
+五次空间谐波幅值	Fifth spatial harmonic
+铁心磁势消耗 · 每极	Core MMF drop per pole
+磁钢源磁势	Magnet source MMF
+有效励磁比例	Effective excitation
+每相正序电感	Positive-sequence phase inductance
+基波励磁电感	Fundamental magnetizing inductance
+槽漏感	Slot leakage
+端部漏感	End-winding leakage
+差漏感	Differential leakage
+每相总电感	Total per phase
+等效磁隙	Effective magnetic gap
+极坐标磁场所需的槽极、半径、磁钢或齿轭尺寸无效。	Check the slot and pole counts, radii, magnet, tooth and yoke dimensions.
+分项电感计算超出支持的槽型或绕组范围	Slot geometry or winding outside the inductance model
+基波频率超出铁损表范围	Fundamental frequency outside the loss table
+齿部磁密超出铁损表范围	Tooth flux density outside the loss table
+定子轭磁密超出铁损表范围	Stator yoke flux density outside the loss table
+径向充磁，按极坐标求解至第 127 次奇空间谐波。槽口按卡特系数等效，叠压系数 0.95。齿、轭初筛上限为 1.95 T、1.90 T。	The polar solution assumes radial magnetization and includes odd spatial harmonics up to order 127. It uses Carter's coefficient for slot openings and a stacking factor of 0.95. Screening limits are 1.95 T for teeth and 1.90 T for yokes.
+启用 B-H 后按铁心磁势降缩放励磁。电感取平衡正序、未饱和值，FOC 用于交轴压降，六步仅列作参考。未计算交叉饱和、换相过程或三维端部场。	With B-H enabled, the core MMF drop scales excitation. Balanced unsaturated positive-sequence inductance sets the FOC q-axis drop and is shown for reference in six-step mode. Cross-saturation, switching transients and 3D end fields are excluded.
+
+磁钢回复相对磁导率	Magnet recoil permeability (relative)
+点），分段线性插值，不外推。按开路磁势平衡估算磁通，未求解带载电枢反应或不可逆退磁。	points) with piecewise linear interpolation and no extrapolation. The open-circuit solution excludes loaded armature reaction and irreversible demagnetization.

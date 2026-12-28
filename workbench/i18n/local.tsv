@@ -1,0 +1,45 @@
+带载饱和模型	Load saturation
+二维自适应磁阻网络	Adaptive 2D reluctance network
+逐槽支路分解	Slot network breakdown
+网络节点数	Network nodes
+磁阻支路数	Reluctance branches
+最大径向层数	Max radial layers
+加密槽数	Refined slots
+网络迭代次数	Network iterations
+相对残差	Relative residual
+Ldd 贡献	Ldd contribution
+Lqq 贡献	Lqq contribution
+Ldq 贡献	Ldq contribution
+局部截面采用二维自适应磁阻网络，未进行有限元求解。逐槽支路合计包含加权谐波项、加权耦合项及二维网络的 Ldq 贡献。	The local cross-section uses an adaptive 2D reluctance network. No finite element solve is performed. The slot network total includes the weighted harmonic and coupling terms and the Ldq contribution from the 2D network.
+当前条件未启用二维网络，请检查材料曲线和电感模型。	The 2D network is inactive. Check the material curve and inductance model.
+逐槽空间磁路网络	Slot-by-slot magnetic network
+计算槽数	Slots in the network
+峰值槽号	Peak slot number
+交叉电感 · 逐槽支路合计	Cross term · Slot network total
+其中 · 谐波项	Harmonic term
+其中 · 耦合项	Coupling term
+谐波漏感降幅	Harmonic leakage inductance reduction
+按槽估算齿肩磁密及局部饱和引起的谐波漏感变化。峰值槽号从 1 起算。交叉电感的符号与大小需要独立核验。	The model estimates shoulder flux density at each slot and changes in harmonic leakage inductance due to local saturation. Slot numbers start at 1. Verify the sign and magnitude of cross-inductance independently.
+当前条件未启用逐槽模型，请检查材料曲线和电感模型。	The slot-by-slot model is inactive. Check the material curve and inductance model.
+分区非线性磁路网络	Nonlinear reluctance network
+非线性支路数	Nonlinear branches
+交叉电感 · 铁心路径	Cross term · Core path
+交叉电感 · 齿肩支路	Cross term · Tooth shoulders
+齿肩峰值磁密	Peak tooth shoulder flux density
+增量磁通转移份额	Incremental flux transfer
+磁势方程残差	MMF balance residual
+分区网络按电流求解非线性磁路。齿肩峰值和增量磁通转移份额为估算值。交叉电感的符号与大小需要独立核验。	The network solves the nonlinear magnetic circuit at each current. Peak tooth shoulder flux density and incremental flux transfer are estimates. Verify the sign and magnitude of cross-inductance independently.
+当前条件未启用分区网络，沿用主磁路饱和模型。请检查 B-H 曲线与电感模型。	The main flux path model is active. Check the B-H curve and inductance model to enable the network.
+按带载磁密迭代电流与分项铁损。FOC 用交轴割线电感，六步按基波估算电枢反应。未校核不可逆退磁。	Current and core losses are iterated with loaded flux density. FOC uses secant Lq. Six-step armature reaction uses the fundamental. Irreversible demagnetization remains unchecked.
+主磁路饱和 · 0.9	Main flux path · 0.9
+局部饱和与交叉耦合	Local and cross-saturation
+修正前每相总电感	Uncorrected phase inductance
+叠内耦合电感	Coupled in-stack inductance
+转子非线性权重	Nonlinear rotor weight
+齿肩磁密需求	Shoulder flux density demand
+直轴未饱和权重	Unsaturated d-axis weight
+交轴未饱和权重	Unsaturated q-axis weight
+双轴共同修正	Common correction
+直轴方向修正	Directional d-axis correction
+按齿肩方向估算电感差，叠内磁链参与饱和。各分项为工程估算，直轴与交轴增量电感随电流改变。	Angular weighting at the tooth shoulders estimates saliency. Flux linked within the stack contributes to saturation. The incremental inductances depend on current. The individual terms are estimates.
+磁化表未覆盖 10000 A/m，沿用主磁路饱和模型。	The curve does not cover 10000 A/m. The main flux path model remains active.

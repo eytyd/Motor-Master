@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: GPL-3.0-only
+材料库	Material library
+工程估算	Engineering estimate
+电工钢估算模型	Electrical steel model
+磁钢估算模型	Permanent magnet model
+选择公开材料、查看实验数据、查询国产牌号或管理本机私有材料。	Select public materials, examine measurements, look up Chinese grades or manage local records.
+打开“参数与资料 → 材料库”可筛选电工钢和磁钢。也可在永磁方案的“材料与磁路”中比较曲线和温度特性。铁损需要单独同步，应用前请复核温区、频率和磁密。	Filter steels and magnets in the Material library tab of the reference page. Compare curves and temperatures in a PM design's material editor. Check the range of temperature, frequency and flux density, then enable matching iron losses separately.
+在“现有电机预估”中点“参数不足怎么推算”，选择想知道的量。当公式无法求解时，按补测建议填写数据，缩小范围。本版不使用外部样本或经验拟合。	Choose a target in Motor analysis. If the inputs are insufficient, add the suggested measurements to narrow the range. This build excludes external motor samples and empirical fits.

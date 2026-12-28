@@ -1,0 +1,198 @@
+样机验证	Validation
+设计明细	Details
+横截面	Section
+绕组与单槽	Winding & slot
+电机截面	Motor section
+槽内排布	Slot layout
+绕组排布	Winding layout
+材料与磁路	Materials & magnetic circuit
+释放固定值	Unlock inputs
+锁定整套参数	Lock design
+锁定截面	Lock section
+更新对照	Update baseline
+设为对照	Set baseline
+取消对照	Remove baseline
+带入手动复核	Manual review
+永磁电机 · 设计草稿	PM design draft
+永磁电机	PM motor
+工业伺服	Industrial servo
+航模外转子	Drone outrunner
+无框力矩	Frameless torque
+合成示例	Synthetic example
+表贴永磁演示组合（合成）	Surface PM demo (synthetic)
+手工构造的磁体参数与铁心磁化曲线，仅供演示，无对应真实牌号。	Synthetic magnet and core data for demonstration only.
+三相径向永磁机　/　参数化初筛	Three-phase radial PM motor / Parametric screening
+示例	Example
+升级预览	Preview
+保存项目	Save project
+设计条件	Requirements
+方案对比	Compare designs
+快速初算	Quick model
+磁钢温度	Magnet temperature
+假设磁钢温度	Magnet temperature
+工业黄	Industrial yellow
+设计	Design
+预估	Analyze
+方案	PM
+资料	Library
+计算器	Tools
+项目	Projects
+开发预览	Preview
+演示版	Demo
+未命名项目	Untitled project
+磁钢净磁势	Net magnet MMF
+线间直流电阻	Line-to-line DC resistance
+定子轭磁密	Stator yoke flux density
+转子背铁磁密	Rotor yoke flux density
+设计草稿	Design draft
+应用并重算	Apply & recalculate
+转子位置	Rotor position
+磁钢布置	Magnet layout
+驱动方式	Drive
+排序偏好	Rank by
+修正剩磁	Corrected Br
+选择	Select
+相对电压余量	Voltage margin
+机械槽满率	Slot fill
+最大外径	Max. OD
+带载母线	DC bus
+带载转速	Speed
+轴端功率	Shaft power
+改用转矩	Use torque
+改用功率	Use power
+工作点	Operating point
+导出 SVG	Export SVG
+导出	Export
+请输入	Enter
+本机草稿	Local draft
+一字形内埋	Flat IPM
+一字形	Flat IPM
+V 形内埋	V-IPM
+V 形	V-IPM
+组合名称	Material set name
+开路磁势平衡 · 每极	Open-circuit MMF balance per pole
+永磁方案	Permanent magnet
+异步与磁阻	Induction & reluctance
+手动设计	Manual design
+带入手动设计	Send to manual design
+三相径向永磁机 · PMSM / BLDC	Three-phase radial motors · PMSM / BLDC
+撤销上一步	Undo last change
+当前没有可撤销的修改	No changes to undo
+主导航	Main navigation
+设计方式	Design method
+工作台	Workspace
+项目与资料	Projects & reference
+项目名称	Project name
+查看结果	View results
+展开侧栏	Expand sidebar
+收起侧栏	Collapse sidebar
+Beta 测试版	Beta
+新建	New
+导入	Import
+现有电机预估	Motor analysis
+多功能计算器	Calculators
+新电机设计	New motor design
+从工业伺服或航模外转子开始，比较 PMSM 与 BLDC 方案。	Start with an industrial servo or a drone outrunner to explore PMSM and BLDC designs.
+选择鼠笼式异步电机或同步磁阻电机。	Size a cage induction or synchronous reluctance motor.
+核对工作点、绕组、槽满率和线径。	Check the operating point, winding, slot fill and wire size.
+表贴式方案可点“带入手动复核”，在“手动设计”核对工作点、绕组和槽满率。点“带修改回方案”重新计算并与原方案对照。直接切换页签会保留各自的输入，确认带入才会更新目标页。	Select Manual review on a surface PM design to check the operating point, winding and slot fill in Manual design. Send changes back to recalculate and compare. Each tab keeps its own inputs until you confirm a transfer.
+“现有电机预估”中的 Y2 示例演示区间推算。选择“清空”后即可录入自己的电机。计算器也可以输入范围。不同机型分别保留草稿。	The Y2 example in Motor analysis demonstrates range estimates. Click Clear to enter your own motor data. Calculators also accept ranges. Each motor type keeps a separate draft.
+先选择鼠笼式异步电机或同步磁阻电机，填写轴功率、线电压、基频和极数。展开几何与绕组可指定尺寸，选择候选后可锁定方案并做二维有限元复核。	Select a cage induction or synchronous reluctance motor and set the shaft output, line voltage, base frequency and pole count. Open Geometry and winding to specify dimensions. Lock a candidate for a 2D finite element check.
+在“手动设计”的同名页签填写槽身尺寸、层数、匝数、并绕股数以及单边的槽绝缘和漆膜厚度。无绝缘时请明确填 0。槽楔、层间绝缘留空按 0 计。可选填穿线所需的槽口净宽和电流密度上限。先核算理想排布，再按铜截面推荐。机械槽满率上限 80% 是可调整的试算值。点“选用”才会修改导线。投产前应按真实含漆尺寸和工艺复核。	In Manual design, open Slot fill and enter the slot dimensions, layers, turns, parallel strands, liner thickness and enamel thickness per side. Enter zero for no insulation. Blank wedge and interlayer insulation values default to zero. Optionally set the clear slot opening and current density limit. The tool checks ideal packing and ranks wire sizes by copper area. Adjust the 80% trial limit to your process. Confirm the wire selection to apply it and verify actual enamelled dimensions before manufacture.
+返回顶部	Back to top
+参数与资料	Reference
+我的项目	My projects
+计算书	Report
+使用说明	Help
+额定转矩	Rated torque
+槽极与边界	Slots, poles & limits
+资料库原始记录和文献保留来源语言。	Source records and publications retain their original language.
+PMSM · 正弦 FOC	PMSM · FOC
+BLDC · 120° 六步	BLDC · 6-step
+三相异步电机	3-phase induction
+单相异步电机	1-phase induction
+永磁同步电机	PMSM
+无刷直流电机	Brushless DC
+槽满率与选线	Slot fill
+绕组设置	Winding
+工作点与约束	Operating point
+制造商	Manufacturer
+综合推断	All parameters
+额定性能	Rated performance
+运行性能	Performance
+相参数与时间常数	Phase data & time constants
+系统效率	System efficiency
+区间含两端，不叠加点值容差。槽数、极数和铭牌频率按原值比较。	Ranges include both endpoints. No extra tolerance is added. Slots, poles and nameplate frequency use exact values.
+三相径向永磁机	Three-phase radial PM machines
+工作温度下剩磁	Operating Br
+工作温度剩磁	Operating Br
+计算结果	Results
+相对电压余量变化	Voltage margin change
+母线平均电流	Avg. DC bus current
+同步磁阻电机	Synchronous reluctance
+鼠笼式异步电机	Cage induction
+生成异步方案	Generate induction design
+生成磁阻方案	Generate SynRM design
+生成永磁方案	Generate PM design
+带修改回方案	Return changes
+返回设计参数	Back to inputs
+继续编辑	Resume design
+恢复上一份方案	Restore previous design
+恢复上一份异步与磁阻方案，保留当前设计参数。	Restore the previous induction and reluctance design. Keep the current design inputs.
+恢复上一份永磁方案和对照，保留当前设计参数。	Restore the previous PM design and reference. Keep the current design inputs.
+查看示例	Browse examples
+填入示例	Fill example
+选择示例	Choose example
+参考示例	Reference example
+工业伺服	Industrial servo
+航模外转子	RC outrunner
+无框力矩	Frameless torque
+一字形内埋	Straight IPM
+V 形内埋	V-shaped IPM
+设计步骤	Design steps
+选择电机类型和转子位置。	Select the motor type and rotor position.
+填写连续转速、功率或转矩，补充带载母线电压。	Enter continuous speed, power or torque, and the loaded DC bus voltage.
+填写轴端功率、线电压、基频、总极数和电流限值。	Enter shaft power, line voltage, base frequency, pole count and current limit.
+点击生成方案，核对参数后比较候选截面。	Generate a design, check the inputs and compare candidate cross sections.
+选择示例后直接打开方案。设计参数保持不变，可恢复上一份方案。	Choose an example to open it. Your form inputs stay intact and you can restore the previous design.
+核对带入的参数，空白项可在方案中补充。	Review the inputs. You can fill in missing values in the editor.
+可在方案中补充	Fill in later
+打开方案	Open design
+线电流限值	Line current limit
+总极数	Poles
+基频	Base frequency
+线电压	Line voltage
+当前方案会保留一份，可在方案中恢复。	You can restore your previous draft in the editor.
+绕组温度暂取 90 °C，槽铜面积比暂取 0.42，可在方案中调整。	The initial winding temperature is 90 °C and the copper fill factor is 0.42. Both can be adjusted in the editor.
+填写工作点和母线电压，核对直驱与减速需求。永磁方案按直驱工况生成。	Check direct and geared drives using the operating point and DC bus voltage. PM designs use direct drive.
+先填写轴端工作点和带载母线电压，再生成无刷直流电机方案。	Enter the shaft operating point and loaded DC bus voltage to generate a BLDC design.
+填入轴功率、线电压、基频和总极数，生成鼠笼式异步电机方案。	Enter shaft power, line voltage, base frequency and poles to design a cage induction motor.
+填入轴功率、线电压、基频和总极数，生成同步磁阻电机方案。	Enter shaft power, line voltage, base frequency and poles to design a synchronous reluctance motor.
+外转子支持手动初选。生成异步与磁阻方案请选择内转子。	Outer rotors support manual sizing. Choose an inner rotor to generate an induction or reluctance design.
+选择机型，填写工作点与绕组参数，再生成对应方案。	Select a motor, enter operating and winding data and generate a design.
+从永磁、异步和同步磁阻示例开始，查看截面与计算结果。	Explore cross sections and results for PM, induction and synchronous reluctance examples.
+表贴式方案可点“带入手动复核”，在“新电机设计”核对工作点、绕组和槽满率。点“带修改回方案”重新计算并与原方案对照。用“返回设计参数”或 Esc 退出方案，点“继续编辑”可恢复。	Use Manual review on a surface PM design to check the operating point, winding and slot fill. Use Return changes to recalculate and compare. Choose Back to inputs or press Esc to exit, then use Resume design to reopen it.
+在“新电机设计”的同名页签	Under the corresponding tab in New motor design,
+打开此示例	Open this example
+按表贴式、三相 Y 接、双层圆线和直驱工况试算。	The initial design uses surface magnets, a three-phase Y connection, two layers of round wire and direct drive.
+计算假设与参数说明	Assumptions and input details
+开发中	In development
+灰色机型尚在开发中，暂不可选。	Grayed-out motor types are in development and cannot be selected yet.
+该机型目前仅支持内转子。灰色选项尚在开发中。	Only inner rotors are supported for this motor. Grayed-out options are in development.
+该机型或转子结构尚在开发中。旧项目参数仅供查看和导出。	This motor type or rotor configuration is in development. You can view and export the saved inputs.
+请选择内转子或其他已开放机型。	Choose an inner rotor or another available motor type.
+请选择已开放的机型开始设计。	Select an available motor type to start designing.
+原始设计参数	Saved design inputs
+只读	Read only
+该项目没有已填写的设计参数。	There are no saved design inputs for this project.
+直线电机设计 · 开发中	Linear motor design · In development
+外转子设计目前仅支持永磁同步和无刷直流电机。	Outer-rotor designs currently support PMSM and BLDC motors only.
+原机型的设计功能尚在开发中。	Design support for this motor type is in development.
+请先选择已开放的目标机型。	Select an available target motor type first.
+新电机设计已开放 4 类电机	New designs available for 4 motor types
+许可与第三方声明	License and third-party notices
+项目声明与源码	Project notices and source
+第三方曲线许可	Third-party data licenses
+返回使用说明	Back to help
+程序按 GNU GPL 第 3 版授权，仅限此版本。在适用法律允许的范围内不提供担保。	Licensed under GNU GPL version 3 only. No warranty is provided to the extent permitted by law.
+Windows 测试包的 Source 文件夹内附对应源码。WebView2 声明见 WebView2 文件夹。	The Windows package includes the corresponding source in Source and the WebView2 notices in WebView2.

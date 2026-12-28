@@ -1,0 +1,32 @@
+HEFMAG electrical steel measurements
+
+Massimo Pasquale (INRIM), “EMPIR 19ENG06 HEFMAG hysteresis loops NO and GO
+dataset example”, version 1, Zenodo, 27 January 2022.
+DOI 10.5281/zenodo.5910893
+https://doi.org/10.5281/zenodo.5910893
+https://zenodo.org/records/5910893
+
+The measurements and derived data are shared under Creative Commons
+Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+Retain attribution, identify modifications and provide the licence link when
+redistributing. No endorsement by the author or INRIM is implied.
+The separate Motor Master software implementation is GPL-3.0-only.
+
+Motor Master adaptation
+NO.dat and GO.dat are embedded with line endings normalised. All 4,000
+samples per cycle are retained in acquisition order. The original ordinate
+is magnetic polarisation J in tesla. For each point, Motor Master derives
+flux density B = J + μ₀ H using μ₀ ≈ 4π × 10⁻⁷ H/m. The closed polygon
+integral ∮ H dJ is the cycle loss per volume in J/m³. Multiplication by
+the measured frequency of 50 Hz gives average loss per volume in W/m³.
+Peak H, J and B are the largest sampled absolute values. The approximate
+J labels distinguish runs. No frequency interpolation, single-valued B–H
+curve, mass-specific loss or commercial grade mapping is supplied.
+
+The source describes a 700-turn Epstein frame and IEC 60404-2 testing.
+NO is a 0.2 mm non-oriented FeSi sample. The GO graph label says 0.3 mm,
+but the caption says 0.2 mm, so thickness is unspecified. Neither sample
+has a documented density. No other material parameters are inferred.
+The dataset contains three measured cycles per sample. Extra amplitudes
+mentioned in figure captions are absent from the files and are omitted.

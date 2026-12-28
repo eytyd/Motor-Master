@@ -1,0 +1,2 @@
+剩磁温度系数的适用温区须为包含 20 ℃ 的递增区间，端点应在 −40～250 ℃ 以内。	The range for the remanence coefficient must include 20 °C, increase from low to high and stay within −40 to 250 °C.
+磁体温度超出剩磁温度系数的适用温区，未作外推。	Magnet temperature is outside the range for the remanence coefficient. No extrapolation.

@@ -1,0 +1,1397 @@
+空载母线电流	No-load bus current
+取与空载母线电压同一时刻的直流输入电流	Use DC input current measured simultaneously with no-load bus voltage
+区分电机相电流	Distinguish it from motor phase current
+取空载时电枢回路的直流电流	Use DC armature current at no load
+不含独立励磁电流	Exclude separate field current
+空载端电流	No-load terminal current
+取单相电机空载试验时的端电流有效值	Use terminal RMS current from a single-phase no-load test
+取空载电压对应的电机端线电流有效值	Use motor line RMS current at the no-load voltage
+按平衡三相计算	Assumes balanced three-phase operation
+铭牌或资料	Nameplate or documentation
+外部观察	Visual inspection
+常规检测	Routine testing
+专项测试	Specialized testing
+内部测绘	Internal measurements
+综合优先	Balanced
+易获取优先	Easy measurements first
+精度优先	Precision first
+综合推断	All estimates
+额定性能	Rated performance
+运行性能	Operating performance
+结构与绕组	Geometry & winding
+相参数与时间常数	Phase data & time constants
+开路反电势试验	Open-circuit back EMF test
+额定母线电压	Rated bus voltage
+反电势常数	Back EMF constant
+开路线间反电势	Open-circuit line-to-line EMF
+反电势测试转速	Back EMF test speed
+运行轴转矩	Operating shaft torque
+运行轴功率	Operating shaft power
+电机效率	Motor efficiency
+系统效率	System efficiency
+母线输入功率	Bus input power
+单边机械气隙	Radial mechanical gap
+气隙中径	Mean gap diameter
+定子铁心外径	Stator core OD
+转子气隙侧内径	Rotor ID at air gap
+定子槽距	Stator slot pitch
+绕组层数	Winding layers
+空载转速	No-load speed
+空载母线电压	No-load bus voltage
+空载电流	No-load current
+空载直流输入功率	No-load DC input power
+表观空载转速常数	Apparent no-load speed constant
+交流空载电压	AC no-load voltage
+空载视在功率	No-load apparent power
+空载电枢电压	No-load armature voltage
+空载电枢输入功率	No-load armature input power
+相电阻	Phase resistance
+电气时间常数	Electrical time constant
+电磁转矩	Electromagnetic torque
+转矩常数	Torque constant
+电机电流	Motor current
+步进指令转速	Commanded stepper speed
+单面环带面积	Annular area per face
+等效作用半径	Effective radius
+盘面平均切向应力	Mean disc shear stress
+切向推力	Tangential thrust
+直线机械功率	Linear mechanical power
+动子速度	Mover speed
+惯性推力	Inertial force
+推力常数	Force constant
+额定直流输入功率	Rated DC input power
+最大电磁转矩	Maximum electromagnetic torque
+最大电磁转矩的理想参考值	Ideal maximum electromagnetic torque
+该带载转速下的轴转矩上界	Shaft torque ceiling at this loaded speed
+卡片查看	card
+有最大电流时	With maximum current
+先核对厂家标注的电流类型及适用时间	check the manufacturer's current definition and duration first
+有最大功率时	With maximum power
+可结合功率类型和带载转速估算轴转矩上界	use power type and loaded speed to estimate a shaft torque ceiling
+先核对最大电流的端口	Check where maximum current was measured
+母线电流不能直接乘以	Do not multiply bus current directly by
+仅标注相电流还不够	Phase current alone is insufficient
+核对导通方式	Check conduction mode
+峰值和有效值	peak and RMS
+确认与	Verify that it matches
+一致后再选配套电流	before selecting the corresponding current
+由	from
+按理想互易关系换算	using ideal reciprocity
+仅在电压	Only when voltage
+电流和换相定义匹配时供参考	current and commutation conventions match
+查与最大电流定义一致的	Find the corresponding
+在线性区估算最大电磁转矩	to estimate peak electromagnetic torque in the linear region
+若没有	If unavailable
+作理想互易估算	for an ideal reciprocal estimate
+须核对电压	Check voltage
+电流和换相定义	current and commutation conventions
+可用带载时的正母线电压和最大母线电流约束输入功率	Use positive loaded bus voltage and maximum bus current to bound input power
+缺少带载电压时	Without loaded voltage
+可用厂家最高电压作上界	use the manufacturer's maximum voltage as a ceiling
+电压和电流上限未必同时达到	Voltage and current limits may occur at different times
+厂家若注明最大电流的持续时间	If maximum current duration is specified
+可单独记录	record it separately
+未注明时留空	Otherwise leave blank
+请核对最大功率指轴端输出还是直流输入	Check if maximum power means shaft output or DC input
+两者对应的转矩上界不同	These yield different torque ceilings
+可记录最大功率对应的持续时间	Record the maximum power duration
+电流时限另计	Current duration is separate
+按功率推算轴转矩需正的带载转速	Shaft torque from power requires positive loaded speed
+不能代入额定转速	Do not substitute rated speed
+空载转速或	no-load speed or
+电压	voltage
+带载转速为零或范围含零时	If loaded speed is zero or its range includes zero
+无法由功率推算堵转转矩	power cannot determine stall torque
+可补充该点的直流至机械总效率	Add overall DC-to-shaft efficiency for this point
+未填时只给理想上界	Otherwise only the ideal ceiling is available
+母线输入路径暂按理想无损上界估算	Bus input assumes a lossless upper bound
+按各自的持续时间和测试条件核对上限	Check each limit against its duration and test conditions
+不能据此认定连续出力	These limits cannot establish continuous output
+复核原始数据	Verify source data
+确认口径	Check convention
+单位与工况	units and operating conditions
+查	Check
+试验记录	test records
+取额定工作点的电流	Use current at the rated point
+核对端口	Verify the terminal
+最大电流和实测工作电流不能代替额定电流	Maximum current and measured operating current cannot replace rated current
+取同一额定点的轴功率与直流母线输入功率之比	Use shaft power divided by DC bus input at the same rated point
+包含驱动器损耗	Includes drive losses
+取同一额定点的直流母线输入功率	Use DC bus input at the same rated point
+区分轴功率和最大输入功率	Distinguish shaft power from peak input
+取气隙侧定子齿顶外圆直径	Use the stator tooth tip OD at the gap
+核对与外转子内径相同的轴向截面	Measure at the same section as the outer rotor ID
+取定子外圆上相邻槽中心之间的弧长	Use arc length between adjacent slot centers at the stator OD
+区分弦长	Exclude chord length
+取定子外圆上一个磁极的弧长	Use the arc length of one pole on the stator OD
+区分磁钢宽度	Distinct from magnet width
+按可用条件或单项设置	Based on available equipment or item settings
+已隐藏	Hidden
+可以更改获取难度	Adjust the difficulty
+修正后再比较补测收益	Correct inputs before comparing measurement benefits
+约束不相容	Incompatible constraints
+先复核读数	Check readings first
+端口与工况	terminals and operating point
+暂停精度试算	Precision trials paused
+仅凭冲突不能判定哪一项有误	A conflict alone cannot identify the incorrect value
+核对额定电流类型	Check rated current type
+若原表列的是电机侧电流	Motor-side current
+不能与额定母线电压相乘	cannot be multiplied by rated bus voltage
+核对	Check
+线间基波有效值及同一开路试验的机械转速	fundamental line-to-line RMS voltage and mechanical speed from the same open-circuit test
+留意	Note
+的区别	differ
+涉及	Involves
+项冲突检查	conflict checks
+先核对原记录与单位	Verify original readings and units first
+已按	Based on
+与最高电压估算理想空载转速	and maximum voltage for ideal no-load speed
+按厂家	Use manufacturer
+和最高电压估算理想空载转速	and maximum voltage for ideal no-load speed
+实际空载值受驱动条件和损耗影响	Actual no-load speed depends on drive conditions and losses
+如有最高电压	With maximum voltage
+可配合	combine it with
+估算理想空载转速	to estimate ideal no-load speed
+如有厂家	With manufacturer
+可配合最高电压估算理想空载转速	combine it with maximum voltage to estimate ideal no-load speed
+核对最大电流位于母线侧还是电机侧	Check whether maximum current is on the bus or motor side
+资料未注明时可保留未确认	Leave unconfirmed if unspecified
+相电流与	Phase current and
+的定义尚未核对	definitions are unverified
+暂不据此估算转矩	Torque cannot yet be estimated
+可查同一电流定义下的	Look up the matching current convention for
+估算线性区内的电磁转矩上界	to estimate an electromagnetic torque ceiling in the linear region
+可记录最大电流对应的持续秒数	Enter maximum current duration in seconds
+可补录与这项说明相对应的最大电流	Add the corresponding maximum current
+核对最大功率指母线输入还是轴端输出	Check whether maximum power means bus input or shaft output
+可记录最大功率对应的持续秒数	Enter maximum power duration in seconds
+可补录与这项说明相对应的最大功率	Add the corresponding maximum power
+可在	See
+卡片查看最大电磁转矩	for peak electromagnetic torque
+卡片按	card uses
+给出理想参考值	for an ideal estimate
+需核对电压和电流定义	Verify voltage and current definitions
+如需轴转矩上界	For a shaft torque ceiling
+可选择	select
+并填写对应的带载转速	and enter the corresponding loaded speed
+各项上限不一定同时达到	Limits may occur separately
+短时能力也不能直接当作连续能力	Short-term capability cannot establish continuous performance
+所选目标已得到单值	The target has a single value
+可切换其他目标	Choose another target
+或检查输入校核	or check input consistency
+先确认额定电流的测量端口	Verify where rated current is measured
+仅确认是直流母线电流后	Only confirmed DC bus current
+才能用额定母线电压与电流换算输入功率	can be combined with rated bus voltage to derive input power
+额定电流位于电机侧	Rated current is on the motor side
+不能用额定母线电压换算	Do not combine it with rated bus voltage
+可查同一额定点的直流输入功率	Look up DC input power at the same rated point
+和所选电压估算理想空载转速	and selected voltage for ideal no-load speed
+额定或最高电压可分别试算	Try rated and maximum voltage separately
+按转速常数与电枢电压估算理想空载转速	Estimate ideal no-load speed from speed constant and armature voltage
+实际空载值需核对驱动条件和试验记录	Check drive conditions and test records for actual no-load values
+有望排除至少	Could rule out at least
+个结构候选	geometry candidates
+这些读数需要配套取得	Take these readings together
+单独一项还不足以求解	One alone is insufficient
+核对完整型号	Verify the full model number
+缩小可比样本的检索范围	Narrow the comparable sample search
+补充样本筛选条件	Add sample filters
+有助于核对整机结构	to check overall geometry
+当前已知量较少	Few inputs are available
+先确定同一工况的基础数据	Establish basic data for one operating point first
+按同一空载试验点的表观常数与母线电压计算	Use apparent constant and bus voltage from the same no-load test
+实际值另核	Verify actual results separately
+表观常数需用同一空载试验点的实际读数	Apparent constants require measured readings from one no-load test
+不能代入理想空载转速	Do not substitute ideal no-load speed
+按同一开路试验的线间基波有效值与机械转速换算	Use fundamental line-to-line RMS voltage and mechanical speed from the same open-circuit test
+不能直接代入空载母线读数	Do not substitute no-load bus readings
+电流和输入功率须对应同一额定母线工况	Current and input power must use the same rated bus condition
+须确认电机端为平衡三相	Confirm a balanced three-phase motor connection
+目前缺少可用的间接推算条件	Insufficient inputs for an indirect estimate
+可先查取目标本身的记录	Check existing records for the target first
+开路反电势	Open-circuit back EMF
+测试转速和	test speed and
+已得到单值	have single values
+可在公式结果或输入校核中查看	See formula results or input checks
+没有找到可继续收窄的公式结果	No further formula ranges can be narrowed
+可切换目标或补充同一工况的其他记录	Change target or add records from the same operating point
+部分假设读数未通过公式校核	Some trial readings failed equation checks
+已从试算中排除	Excluded from trials
+请填写正整数串数	Enter a positive integer cell count
+或切回	or switch back to
+核对电压	verify the voltage
+结构候选仅依赖一条可比记录和用户输入	Geometry candidates use a single comparable record plus user inputs
+同一记录的不同绕组条件分开显示	Winding variants of the same record are shown separately
+公式口径见	For equation conventions see
+的	of
+等条目	and related entries
+槽内线圈边层数	Coil-side layers per slot
+总线圈数	Total coils
+线圈跨距	Coil pitch
+转子槽数	Rotor slots
+导条根数	Rotor bars
+铁心叠长	Core stack length
+定子孔径	Stator bore
+每相并联支路数	Parallel paths per phase
+每支路串联匝数	Series turns per path
+每线圈匝数	Turns per coil
+并绕股数	Parallel strands
+裸线直径	Bare wire diameter
+相数	Phases
+磁体厚度	Magnet thickness
+要求	Requires
+候选为	Candidate
+需要正整数	Requires a positive integer
+并核对	and verify
+使用已通过证据筛选的对象	Use records passing evidence filters
+补填的绕组条件在下一阶段验证	Check added winding conditions in the next step
+避免漏掉未披露绕组的同型号记录	Retain matching models with undisclosed winding data
+手册选例	Handbook example
+设计研究	Design study
+交通对照	Traction comparison
+按同心径向外转子	Concentric radial outer rotor
+同一截面和单边气隙核算	same section and one-sided gap
+几何范围满足	Geometry satisfies
+原表未核实	Unverified source data
+绕组型式与原记录不符	Winding type differs from source record
+记录	Record
+已选机型	Selected type
+已知条件	Known conditions
+输入关系换算	Derived from inputs
+常规旋转磁场的磁极总数应为偶数	A conventional rotating field requires an even pole count
+该极数与额定频率下	At this pole count and rated frequency
+轴速未低于同步速	shaft speed is at or above synchronous speed
+请核对转速口径	Check the speed definition
+额定电动工况满足	Rated motoring requires
+外转子	Outer rotor
+轴向	Axial
+盘式	Disc
+直线	Linear
+轴径向	Axial-radial
+无铁心	Coreless
+按同心径向内转子	Concentric radial inner rotor
+铁心外径	Core OD
+超过机壳外径	exceeds housing OD
+气隙大于或等于孔半径	Air gap equals or exceeds bore radius
+必须大于孔径	must exceed the bore
+孔径	Bore
+必须大于转子外径	must exceed rotor OD
+轴伸径不小于转子外径	Shaft extension diameter equals or exceeds rotor OD
+请核对轴段	Check shaft section
+等距定子孔圆	Uniform stator bore circle
+等槽距	Uniform slot pitch
+逐个检查每相线圈数的整数因数	Check each integer divisor of the number of coils per phase
+不把两个可行支路数之间的值也当作可行	Intermediate path counts are not necessarily feasible
+分支条件	Branch conditions
+须查槽截面	Check slot section
+全部槽有效	All slots active
+当前示例单层只检验整距	Single-layer example tests only full pitch
+双层只检验不超过整距的等跨距排布	Double-layer example tests equal pitches up to full pitch
+整距假设	Full-pitch assumption
+已给双层跨距	Specified double-layer pitch
+跨距在给定范围内取	Within the specified range use
+槽距作示例	slot pitches for this example
+未穷举全部跨距	Some pitches were not tested
+假设三相对称	Assumes balanced three phases
+相带	phase belt
+等匝等跨距	equal turns and pitch
+无空槽	no empty slots
+按整距演算	Full-pitch trial
+按指定跨距演算	Specified-pitch trial
+未验证线圈端部空间和温升	End-turn clearance and temperature rise unverified
+每极每相	per pole per phase
+单层让前一极的每个槽与下一极配对	Single layer pairs each slot with a slot under the next pole
+双层则每槽放置一条上层边	Double layer places a top coil side in every slot
+线圈不能按当前对称整数槽方案均分	Coils cannot be evenly distributed in this balanced integral-slot layout
+每相	per phase
+只线圈	coils
+为槽电角	is the electrical slot angle
+基波	fundamental
+不计斜槽	No skew
+或匝数与每相	or turns conflict with
+只线圈不符	coils per phase
+无法按等匝整数支路排布	Equal integer paths are infeasible
+满足线圈数与给定条件的整数支路数	Integer path counts matching coils and conditions
+支路匝数与槽内导体数的整数约束	Integer constraints on turns per path and conductors per slot
+仅按线圈数整除与匝数检查	Only coil divisibility and turns checked
+可选	Available
+每相线圈不能按指定支路或匝数等分	Coils cannot split equally across paths or turns
+由串联匝数与每线圈匝数核对	Checked by series turns and turns per coil
+等匝须为整数	Equal turns must be integers
+还需核对各并联支路电势的相位与幅值	Verify EMF phase and magnitude for each parallel path
+核对每相并联支路数	Check paths per phase
+和串联接线图	and series connection diagram
+每槽有效导体数	Active conductors per slot
+尚未确定	Undetermined
+缺项在任一回答下均无法排除	Missing values cannot rule out any branch
+闭区间最大重叠数必在某个左端点达到	Maximum overlap of closed intervals occurs at a left endpoint
+可区分	Can distinguish
+请先补齐输入或修复范围	Complete inputs or correct ranges first
+结构枚举已暂停	Geometry search paused
+请先解决	Resolve
+的输入与公式冲突	input and equation conflict
+联合约束不相容	Incompatible joint constraints
+已暂停结构枚举	Geometry search paused
+请按当前转子位置重新计算	Recalculate for current rotor position
+缺少外转子几何计算模块	Outer rotor geometry module missing
+相数或极数约束互相冲突	Phase or pole constraints conflict
+已知槽极组合	Known slots and poles
+槽数与极数来自同一个未被排除的联合分支	Slot and pole counts share one feasible joint branch
+联合约束条件分支	Conditional joint branch
+组槽极配对	slot-pole pairs
+按前	For the first
+组分别展开绕组假设	pairs, expand winding assumptions separately
+结构候选源自联合分支	Geometry candidates come from joint branches
+尚未核实实物	Verify physical design
+接线与制造条件	wiring and manufacturing conditions
+保留的槽极配对未产生适用的整数槽绕组候选	No suitable integral-slot winding for the remaining pairs
+仅按给定槽极组合检验绕组条件	Only winding conditions for specified slots and poles are checked
+未证实对应型号	Model match unverified
+功率和机座	power and frame
+槽数与极数不属于同一可行分支	Slot and pole counts belong to different branches
+原始绕组的槽内层数	Original winding layers per slot
+仍需核实	still need verification
+缺少叠压总长	Total stack length missing
+整距	Full pitch
+短距	Short pitch
+条件推演	Conditional derivation
+条件假设	Assumption
+结构参考	Geometry reference
+同心	Concentric
+不等	Unequal
+变极	Pole-changing
+与明示绕组型式不符	differs from specified winding type
+分数槽需按实际槽相图求相量和	Fractional slots require phasor summation from the slot-phase diagram
+未套用整数槽系数	Integral-slot factors excluded
+核对定子槽数	Check stator slots
+和总极数	and total poles
+当前只枚举三相对称整数槽绕组	Only balanced three-phase integral-slot windings are enumerated
+分数槽需提供槽相图或实物绕组记录	Fractional slots require a slot-phase diagram or winding records
+暂无可支持的结构分支	No supported geometry branches
+连续推力或法向气隙	continuous thrust or normal air gap
+仅比较相同定转子组合的轴向磁通样本	Compare axial flux samples only for the same stator and rotor arrangement
+仅比较明确标注外转子的样本	Compare only confirmed outer rotor samples
+机座	Frame
+总极数或定子槽数	total poles or stator slots
+已排除不满足当前约束的记录或分支	Incompatible records or branches removed
+请核对原始读数	Check original readings
+引用	Based on
+条原始记录	source records
+依据输入的槽极组合	Based on entered slots and poles
+个结构分支	geometry branches
+同一记录的不同假设只计一条记录	Multiple assumptions for one record count once
+所列绕组是有条件的排布示例	Windings are conditional layout examples
+不能据此确认原机层数	Verify original layer count
+匝数或可制造性	turns and manufacturability separately
+优先核对	Check first
+按准确读数	With an accurate reading
+至少可排除	at least
+个当前分支	branches can be eliminated
+目录经验只提供末端参考	Catalog estimates are for final reference only
+输入使用引擎单位	Inputs use solver units
+绝不将统计结果回填到公式图	Statistics are excluded from the equation graph
+系列的适用条件来自经验库	Series conditions come from empirical data
+及各行	and each row
+变频器上游电压与电机端电压分开处理	Inverter input and motor terminal voltages are treated separately
+常规型	Standard
+水冷型	Water-cooled
+同步磁阻	Synchronous reluctance
+变频	Variable frequency
+电网侧	Grid side
+电机端	Motor terminals
+误差阈值与样本量是界面筛选规则	Error and sample count thresholds are display filters
+不赋予参考带覆盖概率	No coverage probability is assumed
+其他同步	Other synchronous
+不能直接视为同步磁阻	Cannot assume synchronous reluctance
+供电电压	Supply voltage
+输入为	Input
+仅列	Showing only
+目录样本作对照	catalog samples for comparison
+待核对	Check required
+拟合及分档统计共享同一批型号	Fit and class statistics use the same models
+每项只用一个来源	One source per item
+先尝试留出验证误差可接受的幂律	Try a power law with acceptable holdout error first
+目录幂律回归	Catalog power-law regression
+为额定轴功率	is rated shaft power
+乘留出倍率	times holdout ratio
+个型号	models
+档功率	power classes
+整档留出相对误差	Relative error by held-out class
+目录分位数	Catalog quantiles
+目录样本端点	Catalog sample endpoints
+取组内	Within group
+最小值	minimum
+最大值	maximum
+个同组型号	same-class models
+按整档功率统计	Statistics by power class
+未针对单一功率拟合	No individual power fit
+样本不足	Insufficient samples
+仅列实有端点	Only observed endpoints shown
+同步	Synchronous
+额定	Rated
+对照	Comparison
+目录功率	Catalog power
+损耗比百分数	Loss ratio (%)
+转差率百分数	Slip (%)
+按区间端点取外包范围	Envelope from range endpoints
+仅指基波位移因数	Fundamental displacement factor only
+按目录接法的电机端线电流	Motor line current for catalog connection
+质量	Mass
+最大电流	Maximum current
+最高串数	Maximum cells in series
+适用串数	Supported series count
+节折算	per-cell conversion
+仅适用于多旋翼无人机外转子	Multirotor outrunners only
+其他用途须另行核实	Verify other applications separately
+厂标最大电流未注明端口和持续时间	Maximum current terminal and duration unspecified
+不能据此设限流或推算额定值	Do not derive current limits or ratings from this
+厂家未说明是否含引线	Lead inclusion unspecified
+电流口径或时长无法核对	Current definition or duration unverified
+未按电流筛选	Current filter omitted
+多旋翼外转子样本	Multirotor outrunner samples
+单一厂家	Single manufacturer
+种机型	motor types
+个绕组版本	winding variants
+项条件筛选	filters
+电流测试条件不全	Incomplete current test conditions
+取匹配样本的最小值至最大值	Range of matching samples
+请选择有效的	Select a valid
+请输入有效数值或补齐范围上下限	Enter a valid value or both range bounds
+请补齐上下限	Enter both bounds
+下限不能大于上限	Lower bound cannot exceed upper bound
+该参数应大于	Must exceed
+请核对比例与单位	Check ratio and units
+须在	must lie in
+内	range
+绕组系数应在	Winding factor must be between
+之间	inclusive
+工作气隙面数须为	Active air gap count must be
+计数及上下限应为正整数	Counts and bounds must be positive integers
+总极数应为正偶数	Total poles must be positive and even
+温度不能达到绝对零度	Temperature must exceed absolute zero
+仅支持正向电动工况	Only forward motoring is supported
+请核对负值	Check negative inputs
+输入或公式路径的范围没有交集	Input or equation ranges do not overlap
+精度	precision
+端口和工况	measurement points and conditions
+显示的是你录入的数值	Showing your entered value
+当前没有独立的公式结果可供校核	No independent equation is available for comparison
+其他路径仅作对照	Other methods are for comparison only
+对同一工况下的输入和公式约束取交集	Intersect input and equation ranges at the same operating point
+保留全部路径	All methods retained
+按已填条件和公式计算	Calculated from inputs and equations
+输入为确定值	Inputs are fixed values
+等级以输入正确且前提成立为条件	Confidence assumes correct inputs and valid conditions
+含区间输入	Includes range inputs
+按边界传播	Propagated from endpoints
+变量间若有关联	If variables are correlated
+所得范围可能偏宽	the range may be conservative
+只约束理论上限	Only a theoretical upper bound
+显示的是上限本身的变化范围	Showing the variation of the upper bound
+不能代替实际运行值	Actual operation still requires verification
+依赖尚未确认的工况或离散选择	Depends on unconfirmed operating conditions or discrete choices
+结果仅是候选	Candidate result only
+不作为硬约束	Excluded from hard constraints
+来自可比记录的观测值	Observed values from comparable records
+多个版本单列	Variants listed separately
+请核对完整型号与工作条件	Verify model and operating conditions
+经验路径按各自适用条件展示	Each empirical method has its own applicable conditions
+重叠的经验带取并集	Overlapping empirical bands are merged
+分离的保留间隔	Gaps retained between separate bands
+单点经验式不额外假设误差	Point estimates assume no additional error
+样本原值只用于对照	Original sample values are for comparison only
+路径共用	Methods share
+不按独立证据加权	No independent weighting
+经验与样本只做对照	Empirical data and samples are for comparison only
+未收窄公式范围	No narrowing of equation ranges
+部分参考值与主结果不重叠	Some references do not overlap the main result
+已保留差异	Differences retained
+限同心径向内转子	Concentric radial inner rotors only
+按同一规格的上游证据推算	Derived from upstream evidence for the same specification
+只作结构参考	Geometry reference only
+依赖发生冲突的输入	Depends on conflicting inputs
+存在未解决的输入或适用条件提示	Unresolved input or applicability warnings
+工作气隙面数与定转子结构不符	Air gap count conflicts with stator and rotor layout
+请核对所选组合	Check the selected arrangement
+存在未完成或越界的输入	Incomplete or out-of-range inputs
+暂停经验和样本推断	Empirical and sample estimates paused
+请补齐上下限或清空该字段	Complete both bounds or clear the field
+筛选只使用已通过格式检查的输入	Filters use only validated inputs
+本次检索还使用了公式推导的	Search also uses equation-derived
+区间证据	interval evidence
+匹配以整行核对	Matches are checked by full record
+估算保留各路径的独立工况和来源	Estimates retain operating conditions and sources for each method
+异步	Induction
+永磁同步及伺服	PMSM and servo
+有刷直流	Brushed DC
+永磁无刷	Brushless PM
+步进	Stepper
+电励磁同步	Wound-field synchronous
+开关磁阻	Switched reluctance
+运行点	Operating point
+温升和损耗没有同一工况保证	Temperature rise and losses may reflect different conditions
+不把这些读数移到目标电机	Do not transfer these readings to the target motor
+请填写有效的闭区间或原始代号	Enter a valid closed interval or original code
+必须为有限数	must be finite
+三相	Three-phase
+单相	Single-phase
+外转式	Outer rotor
+内转子	Inner rotor
+内转式	Inner rotor
+论文设计	Published design
+双定子	Dual stator
+双转子	Dual rotor
+名称含	Name includes
+明示的区间已经表达不确定性	Specified ranges already express uncertainty
+禁止按百分比再次扩张	No additional percentage expansion
+未记录	Unrecorded
+名称命中	Name match
+未确认对应型号或厂牌	Model or manufacturer unconfirmed
+请填写完整型号	Enter the complete model
+连续推力或法向工作气隙	continuous thrust or normal working gap
+功率或尺寸	power or dimensions
+空白不作筛选条件	Blank fields do not filter
+严格匹配	Exact matches
+涵盖	covering
+可供对照的记录涉及	Comparable records include
+没有与输入相符且明确标注外转子的样本	No explicitly identified outer rotor samples match
+当前资料库没有定转子组合与输入条件相符的轴向永磁样本	No axial PM sample matches the specified configuration and inputs
+没有可比记录	No comparable records
+请核对机型和字段口径	Check motor type and field definitions
+没有严格匹配	No exact matches
+存在差异的记录仅供对照	Partial matches are for comparison only
+未记录项不能视为相符	Missing items do not count as matches
+同一设计族的变体分别列示	Design family variants are listed separately
+不能视为独立重复验证	They are not independent validation
+区间含两端	Ranges include both endpoints
+不叠加点值容差	No additional point tolerance
+槽数	Slots
+极数和铭牌频率按原值比较	pole count and rated frequency are compared directly
+样本参与检索	Include samples in search
+样本推断已关闭	Sample estimates off
+例外限于型号能够直接定位的记录	Exceptions require a direct model match
+未列电压	Unlisted voltage
+频率等仍标为缺项	frequency and similar data remain marked missing
+本次仅展示前	Showing the first
+条符合取证条件的样本路径	eligible sample methods
+可补充条件缩小范围	Add filters to narrow results
+未核实	Unverified
+部分点值使用	Some point values use
+检索容差	search tolerance
+仅反映该条记录	Applies to this record only
+不能保证待测机相同	Target motor may differ
+原表记录	Original table
+条样本的独立记录	independent sample records
+推力	Thrust
+气隙与电流定义需配套核对	Check gap and current definitions together
+同机的槽数	Slot count
+极数及尺寸需配套核对	pole count and dimensions must refer to the same motor
+现有信息不足以选取结构证据	Insufficient information for geometry evidence
+请确认机型并补充型号	Confirm motor type and supply the model
+高速	High speed
+实心	Solid
+特殊	Special
+结构或用途较特殊	Nonstandard geometry or application
+未套用常规异步机的	Standard induction motor
+气隙公式	air gap equation excluded
+仅传播输入端点	Input endpoints propagated only
+未附加误差带	No added error band
+系列尺寸模型需要已确认的单一极数	Series dimension model requires a confirmed pole count
+极没有可用的留组模型	poles have no held-out model
+未跨极数借用	No borrowing across pole counts
+功率须完整落在	All power values must lie within
+未沿功率外推	No power extrapolation
+该机座代码在本组没有观测	Frame code not present in this group
+未沿机座外推	No frame extrapolation
+机座数字段	Numeric frame code
+非实测轴高	Unmeasured shaft height
+下限取	Lower bound uses
+上限取	Upper bound uses
+个机座	frames
+按机座留组的实值	Actual value by held-out frame
+预测值	predicted value
+仅作经验带	Empirical band only
+工况另核	Check operating conditions separately
+可补充额定轴功率或机座代码以估算系列尺寸	Add rated shaft power or frame code to estimate series dimensions
+的功率与机座经验带不重叠	power and frame bands do not overlap
+请核对型号与规格	Check model and specification
+条手册记录	handbook records
+功率	Power
+机座和原表选例可能同源	frame and handbook examples may share a source
+不宜重复计权	Avoid duplicate weighting
+回归带反映样本留组误差	Regression bands reflect held-out group errors
+不代表制造公差或保证覆盖率	No guarantee of tolerance or coverage
+筛选容差应为非负百分数	Filter tolerance must be a nonnegative percentage
+相数与机型冲突	Phase count conflicts with motor type
+所选系列与机型冲突	Series conflicts with motor type
+所选系列为三相	Selected series is three-phase
+输入相数不符	Entered phase count differs
+没有可行的正整数取值	No feasible positive integer
+请核对总极数和极对数	Check total poles and pole pairs
+总极数与极对数冲突	Total poles conflict with pole pairs
+完整型号与所选系列	Model number conflicts with selected series
+极数或机座不符	pole count or frame
+外转子不套用常规内转子异步机的气隙经验式和	Outer rotors exclude standard inner rotor induction gap formulas and
+系列尺寸回归	series dimension regression
+范围内没有满足约束的	No feasible value in range for
+正偶数	positive even integer
+正整数	positive integer
+取值超出物理适用域	Outside physical bounds
+原区间与反算结果无交集	Original and inverse ranges do not overlap
+无法同时满足	Cannot satisfy simultaneously
+轴向电机有效外半径必须大于有效内半径	Active outer radius must exceed active inner radius for axial machines
+同一测量边界	Same measurement boundary
+正向稳态电动	Steady forward motoring
+同一绕组	Same winding
+同一接线的单相线性	Single-phase linear response with the same connection
+模型	model
+同一工作点	Same operating point
+正向直线运动	Forward linear motion
+等效阻力包含外力和摩擦	Equivalent resistance includes external force and friction
+电机电流按推力常数的定义取值	Motor current follows the force constant convention
+不能代入母线电流	Do not substitute bus current
+工作点推力受峰值能力约束	Operating thrust is limited by peak thrust
+连续推力不得高于峰值推力	Continuous thrust cannot exceed peak thrust
+直流母线同一端口	Same DC bus terminals
+同一功率边界	Same power boundary
+忽略短时储能释放	Ignoring short-term energy release
+电磁转矩对应与	Electromagnetic torque uses
+口径一致的电机电流	matching motor current
+尚未扣除机械损耗	Before mechanical losses
+同一开路测试的线间基波有效值与机械转速	Fundamental line-to-line RMS voltage and mechanical speed from one open-circuit test
+使用	Use
+机械转速用	Mechanical speed in
+同一次空载试验的稳态直流母线输入功率	Steady DC bus input from one no-load test
+含驱动器损耗	Includes drive losses
+仅限同一空载试验的表观转速常数	Apparent constant from the same no-load test only
+与厂家标称	From manufacturer rating
+同一母线端口	Same bus terminals
+检查允许的最高电压	Check maximum permissible voltage
+同一空载工况的电枢端直流输入	DC armature input at the same no-load point
+未计独立励磁或驱动器损耗	Excludes separate field and drive losses
+限同一励磁水平的电枢电流	Armature current at the same field level only
+电磁转矩未扣机械损耗	Electromagnetic torque before mechanical losses
+有效环带半径按	Active annulus radii in
+面积换算为	Convert area to
+以	in
+输入有效半径	enter active radii
+假设每个工作面的切向应力均相同且均匀	Assumes identical uniform shear stress on all active faces
+按所选异步电机类型限定供电相数	Supply phase count follows the chosen induction motor type
+同一额定行	Same rating row
+同一接法	Same connection
+使用电机轴端功率	Use shaft output
+同一额定工作点的母线输入功率与轴功率	Bus input and shaft power at the same rated point
+系统效率含驱动器损耗	System efficiency includes drive losses
+仅用于已确认的额定直流母线电流和同一额定点的母线电压	Requires confirmed rated DC bus current and bus voltage at the same rated point
+平衡三相	Balanced three-phase
+线电压及线电流有效值	RMS line voltage and current
+单相电机端电压与电流有效值	Single-phase motor terminal RMS voltage and current
+单一交流供电端	Single AC supply
+功率因数为总功率因数	Total power factor
+效率与功率因数均不大于	Efficiency and power factor cannot exceed
+只给出满足乘积的必要范围	Only necessary bounds on their product
+限稳态直流	Steady DC only
+单一供电端	Single supply
+独立励磁须另计	Separate field input is additional
+电机端基波频率与同步速	Motor fundamental frequency and synchronous speed
+极对数取正整数	Pole pairs must be positive integers
+正向电动模式	Forward motoring
+轴速不高于同步速	Shaft speed cannot exceed synchronous speed
+转差率在	Slip within
+仅指正向基波转子频率	Forward fundamental rotor frequency only
+限电机端电气基波与机械转子同步运行	Requires synchronized electrical fundamental and mechanical rotation
+磁极总数须为正偶数	Total poles must be positive and even
+极对数须为正整数	Pole pairs must be positive integers
+仅连接同一台电机的运行与额定轴功率	Relates operating and rated shaft power for the same motor only
+不将实测速度作为额定速度	Measured speed is separate from rated speed
+单一供能路径	Single power path
+稳态直流	Steady DC
+系统效率包含驱动器	System efficiency includes the drive
+电枢功率不含独立励磁	Armature power excludes separate field input
+不等同总输入	Distinct from total input
+稳态直流电动	Steady DC motoring
+轴端功率不超过电枢供能	Shaft power cannot exceed armature input
+仅限对称交流绕组	Balanced AC windings only
+每极每相槽数可以是分数	Slots per pole per phase may be fractional
+回转半径为毫米	Radius of gyration in mm
+转动惯量为	Moment of inertia in
+仅净加速转矩	Net accelerating torque only
+未含负载和摩擦转矩	Excludes load and friction torque
+相同圆形裸导体并绕	Identical round bare conductors in parallel
+直径为毫米	Diameter in mm
+范围较宽	Wide range
+未逐一检验所有整数值	Not every integer was checked
+快速模式仅传播区间	Fast mode propagates intervals only
+不逐项展开离散组合	Discrete combinations are not enumerated
+未展开全部离散组合	Some discrete combinations were not expanded
+保留未经排除的区间	Retain ranges not ruled out
+个分支的包络	branch envelope
+只排除已证明不相容的分支	Only proven conflicts are removed
+连续区间取并集的外包络	Outer envelope of the continuous union
+离散量另列保留值	Discrete values listed separately
+所有	All
+个分支均与至少一条约束矛盾	branches violate at least one constraint
+请检查离散参数及工况	Check discrete inputs and operating conditions
+保留互不相连的区间	Retain separate intervals
+保留离散值	Retain discrete values
+中间缺失的整数不能使用	Missing intermediate integers are invalid
+须提供有限	Enter finite
+顺序正确的端点	correctly ordered endpoints
+按输入端点	Initialize from input endpoints
+物理边界及整数条件初始化	physical bounds and integer conditions
+步骤较多	Many steps
+仅记录前	Recording only the first
+条区间收缩	range reductions
+收缩达到迭代或数值限制	Iteration or numerical limit reached
+保留当前外包络	Current envelope retained
+不代表已求得全部可行解	Some feasible solutions may remain unresolved
+正值变量的零下限是趋近边界	A zero bound on a positive variable is a limiting value
+不表示零本身可以代入	Zero itself is invalid
+定子内外径比必须小于	Stator ID/OD must be less than
+端点	Endpoint
+仅表示极限	represents a limit only
+当前独立条件不足	Insufficient independent conditions
+补充同一工作点的推力	Add thrust at the same point
+直线速度或移动质量	velocity or moving mass
+加速度及等效阻力	acceleration and equivalent drag
+补充有效内外半径及平均切向应力	Add active inner and outer radii and mean shear stress
+或同一工况的转速和轴转矩	or speed and shaft torque at one point
+估算的理想空载转速不参与联合约束	Ideal no-load estimates are excluded from joint constraints
+可补充同一端口的电压与电流	Add voltage and current at the same terminals
+或相电阻和相电感	or phase resistance and inductance
+补充电枢电压和电流	Add armature voltage and current
+或转速和轴转矩	or speed and shaft torque
+补充实际工作点的转速	Add actual operating speed
+轴转矩和电源信息	shaft torque and supply data
+补充同一工况下的频率	Add frequency at the same operating point
+轴速	shaft speed
+输入功率或几何尺寸	input power or dimensions
+离散分支产生不连续区间	Discrete branches yield disjoint intervals
+外包络中间存在不可取值	Gaps inside the envelope are infeasible
+详见分支步骤	See branch steps
+零转差是理想空载极限	Zero slip is an ideal no-load limit
+带载时请核对轴速取整和频率	Under load check shaft speed rounding and frequency
+联合范围是必要条件的外包络	The joint range is an envelope of necessary conditions
+各字段不能任意组合	Fields cannot be combined arbitrarily
+区间收敛不等于已证明存在唯一解	Convergence alone does not establish uniqueness
+按当前输入与工况假设未找到一致区间	No consistent range for these inputs and conditions
+请核对误差范围	Review uncertainty bounds
+接法及额定与实测边界	connections and rated versus measured conditions
+可单独填写	May enter separately
+相电流	Phase current
+直流输入功率	DC input power
+轴输出功率	Shaft output power
+最高电压	Maximum voltage
+用	Use
+时核对最高串数和满电电压	verify maximum cell count and full-charge voltage
+按厂家标注填写	Enter manufacturer value
+区别于控制器限流	Distinct from controller current limit
+最大功率	Maximum power
+保留原始数值	Keep raw value
+功率类型可暂不选	Power type may be left blank
+电流类型	Current type
+按厂家测试端口选择	Select the manufacturer's test terminals
+功率类型	Power type
+区分电源输入和轴端输出	Distinguish supply input from shaft output
+电流持续时间	Current duration
+最大电流对应的时长	Maximum current duration
+未注明可留空	Leave blank if unspecified
+功率持续时间	Power duration
+最大功率对应的时长	Maximum power duration
+可能超过	May exceed
+未超过	Within
+厂家标注的母线电压上限	manufacturer bus voltage limit
+已记录电流条件	Current conditions recorded
+最大电流尚未填写	Maximum current missing
+已记录功率条件	Power conditions recorded
+最大功率尚未填写	Maximum power missing
+母线电流	Bus current
+相电流不能代入母线功率	Phase current cannot determine bus power
+若与	If matching
+定义一致	conventions
+可改选	switch to
+电流	current
+请核对	Check
+类型	type
+资料未说明时可留空	Leave blank if unspecified
+仅保留该项上限	Only this limit retained
+电流与功率的时长不同或未确认	Current and power durations differ or are unknown
+分别核对两项限制	Check limits separately
+当前母线电压	Present bus voltage
+直流输入功率上界	DC input power ceiling
+最大电流为	Maximum current is
+与最大输入功率取较小值	Take the smaller of this and maximum input power
+需同一配置及	Requires the same configuration and
+条件	conditions
+电压与电流给出的功率上界	Power ceiling from voltage and current
+最大母线电流	Maximum bus current
+仅按这两项约束估算	Estimated only from these two constraints
+下的电流上界	current ceiling at this voltage
+限	limit
+最大输入功率	maximum input power
+再与最大母线电流取较小值	then take the smaller of this and maximum bus current
+仅按功率约束估算	Estimated only from power constraint
+各上限不一定在同一工况达到	Limits may apply at different operating points
+不能据此确定连续额定值	Continuous ratings cannot be established
+请核对螺旋桨	Verify propeller
+冷却与测试时长	cooling and test duration
+离线样本筛选	Offline sample filters
+只使用库内明示的字段	Use only explicit data fields
+不将运行值改写为额定值	Operating values are separate from ratings
+数字段	numeric code
+应填写正偶数	must be a positive even integer
+极对数请填	Enter pole pairs in
+不满足两倍关系	expected a factor of two
+相数与所选异步机型冲突	Phase count conflicts with induction motor type
+请补充型号关键词	Add a model keyword
+额定功率	rated power
+极数或机座	poles or frame
+只选机型不足以识别相似电机	Motor type alone is insufficient to identify similar machines
+筛选偏差须为非负的百分数	Filter deviation must be a nonnegative percentage
+单个连续量超窗时可以展示最近读数	Show nearest reading when one continuous value is outside the window
+完全无交集	No overlap
+仅离散冲突的行不作为近邻	Records with discrete conflicts only are not neighbors
+名称关键词命中	Name keyword matches
+厂牌或型号字段仍需确认	Check brand or model
+身份线索命中却有明确反证时	If clear evidence contradicts an identity match
+不让缺失型号的记录遮住该矛盾	records lacking model names cannot hide the conflict
+共	Total
+参考记录	reference records
+请核对机型	Check motor type
+系列和参数口径	series and parameter definitions
+未披露的量不会作为命中	Undisclosed values do not count as matches
+所列记录存在差异	Listed records differ
+仅供核对输入和原文	For checking inputs and source text only
+以下记录仅部分相符	Partial matches only
+缺项不能视为已验证	Missing fields remain unverified
+同族变体分别列出	Related variants listed separately
+统计独立设计时合并计数	Count once as an independent design
+手册选例只覆盖部分规格	Handbook examples cover selected sizes only
+未标出的频率或转速不作补填	Unlisted frequencies and speeds stay blank
+可优先核对	Check first
+现有记录在该项上有差异	Records differ on this item
+外转子不适用	Outer rotors exclude
+系列的内转子尺寸模型	inner rotor dimension model
+尺寸模型仅适用于三相笼型异步电机	Dimension model applies to three-phase cage induction motors only
+请明确选择	Select
+并提供总极数及额定轴功率或机座代码	and supply total poles plus rated shaft power or frame code
+该系列为三相电机	Three-phase series
+极没有满足建模条件的系数	poles lack eligible coefficients
+不跨极数借用	No borrowing across pole counts
+完整型号与所选系列或总极数冲突	Full model conflicts with series or pole count
+机座与型号中标明的规格冲突	Frame conflicts with model designation
+还需	Also required
+机座代码	Frame code
+轴中心高不能替代机座	Shaft height cannot replace frame code
+额定功率超出该组模型的适用范围	Rated power outside model range
+不作外推	No extrapolation
+机座数字段未出现在该组手册记录中	Frame number absent from this handbook group
+请核对系列及规格	Verify series and specification
+同规格额定功率为	Rated power for this specification
+与输入不符	differs from input
+请先核对	Verify first
+功率与机座两条路径在	Power and frame methods for
+的经验带不重叠	have disjoint empirical bands
+请核对功率和机座	Check power and frame
+暂不推算	Estimate withheld
+手册有同规格记录可核实	Matching handbook entry available
+优先查看原表	Check the original table first
+不合并估值	No pooling of estimates
+实录超出	Recorded value exceeds
+经验带	empirical band
+保留原值	Original retained
+请核对规格	Check specification
+条手册观测	handbook observations
+按目标选留组中位误差较低的模型	Choose the lower median holdout error for each target
+仅在已观测范围内估算	Within observed limits only
+同规格手册选例	Matching handbook example
+同组手册	Same handbook group
+实录跨度	Observed spread
+经验带取按机座留组时实值与预测值之比的	Band uses actual-to-predicted ratios for held-out frames at
+不代表公差或保证覆盖率	No guaranteed tolerance or coverage
+模型没有使用转速	Model excludes speed
+冷却或厂牌	cooling or brand
+需另核对工况	Verify operating conditions separately
+近邻样本给出观察范围	Neighbor samples give an observed range
+只读原始输入	Only original inputs are used
+不把估算值作为下一次估算的条件	Estimates never feed the next estimate
+相似度阈值是检索规则	Similarity thresholds are search rules
+不是参数误差	Independent of parameter error
+近邻比例为	Neighbor ratio
+轴径向复合磁通	Combined axial and radial flux
+分开笼型与绕线型	Distinguish cage and wound rotors
+永磁与励磁	permanent and wound fields
+双定子与双转子	dual stator and dual rotor
+产品与设计等资料	product and design records
+未分组	Ungrouped
+额定电流配合同口径额定电压也能反映电机容量	Rated current and voltage using matching conventions also indicate motor capacity
+估值要与用户已给定的几何	Estimates must match entered geometry
+异步机同步速边界相容	and induction synchronous speed limits
+等条件选近邻	to select neighbors
+近邻样本的	Nearest samples
+每族保留最近一条记录	Retain closest record per family
+完全等距的同族变体一起决定边界	Equidistant variants jointly set bounds
+只计一个设计族	Count one design family
+连续量相差一个数量级以上	Continuous values differ by a factor of ten or more
+说明仅靠现有尺度无法选出有参考意义的近邻	Current scales are insufficient to find useful neighbors
+小于	below
+约为	approximately
+份标注资料	documented sources
+至少比对	Compare at least
+最大值与最小值之比	Maximum/minimum ratio
+部分样本缺	Some samples lack
+有样本接近筛选边界	Some samples approach filter limits
+输入区间较宽	Wide input range
+各项独立统计	Items summarized independently
+不能拼成同一工作点	Do not combine them into one operating point
+按归一化对数距离排序	Rank by normalized logarithmic distance
+取最近至多	Use up to
+个设计族的最小值和最大值	nearest design families for minimum and maximum
+只取列出的离散值	Only listed discrete values apply
+仅表示样本分布	Sample distribution only
+可补充额定轴功率和极数	Add rated shaft power and poles
+或输入定子内径和极数	or stator ID and poles
+已知系列	If series and
+冷却方式时请一并核对	cooling are known, check both
+电容运转笼型机可用定子铁心内径或外径初估另一尺寸	For capacitor-run cage motors use stator ID or OD to estimate the other
+可补充额定转矩和定子内径	Add rated torque and stator ID
+或用功率	or compare power
+转速对照同系列目录	and speed with the same series catalog
+无人机外转子可尝试输入	For drone outrunners try entering
+和最高电池电压	and maximum battery voltage
+用途	Application
+绕组和电流口径不同会影响可比性	winding and current convention affect comparability
+可补充电机外径和额定电压	Add motor OD and rated voltage
+查找尺寸相近的同类机	to find similar motors
+仅对照定转子组合相同的样本	Only samples with matching stator and rotor configurations
+可补充功率	Add power
+转速或有效半径	speed or active radii
+仅对照直线电机	Linear motors only
+可补充连续推力	Add continuous thrust
+峰值推力或机身尺寸	peak thrust or body dimensions
+设计初选经验	Preliminary design rule
+缺少该机型实测误差分布	No measured error distribution for this motor type
+取	Use
+假设为单相电容运转笼型电机	Assumes a single-phase capacitor-run cage motor
+定子内外径比	Stator ID/OD ratio
+偏重成本	Cost priority
+偏重功率因数	Power factor priority
+叠长初选	Preliminary stack length
+三相异步内转子	Three-phase induction inner rotor
+按不同设计目标分别试算	Compare design targets separately
+气隙切应力初选	Preliminary air-gap shear stress
+正弦永磁同步内转子	Sinusoidal PMSM inner rotor
+按额定轴转矩近似电磁转矩	Approximate electromagnetic torque by rated shaft torque
+忽略机械损耗	Ignore mechanical losses
+仅估算电磁有效长度	Active magnetic length only
+尺寸回归	Dimension regression
+按机座留组的相对误差中位数	Median relative error by held-out frame
+请先选定电机类型	Select motor type first
+避免跨机型推测	Avoid mixing motor types
+请先处理输入或工况冲突	Resolve input or operating conflicts first
+已暂停样本和经验推测	Sample and empirical estimates paused
+经验和样本均已关闭	Empirical data and samples disabled
+中重新勾选	enable them again under
+极数尚未确认	Pole count unconfirmed
+外转子仅使用结构已核实的同类样本	Outer rotors use only verified samples of the same type
+可补充额定工况或实测外形尺寸	Add ratings or measured dimensions
+当前没有适用的区间	No applicable range
+估算	Estimate
+按理想	Assuming ideal
+请确认	Confirm
+的反电势定义	back EMF definition
+换相方式与电机电流定义相配	commutation and motor current definitions agree
+厂家	Manufacturer
+优先	preferred
+补充	Add
+或提供电压与电流定义匹配的	or provide a convention-matched
+可估算最大电磁转矩	to estimate maximum electromagnetic torque
+最大母线电流仅限制输入功率	Maximum bus current limits input power only
+不能直接乘	Do not multiply directly by
+要用最大电流求电磁转矩	To derive electromagnetic torque from maximum current
+请先核对峰值	verify peak
+有效值及相线定义	RMS and phase/line definitions first
+确认后选	then select
+按合计效率	using overall efficiency
+按无损传递估算	assuming lossless transfer
+母线双重限制	Dual bus limits
+按功率估算时	For power estimates
+请先确认最大功率是直流输入还是轴端输出	Confirm whether maximum power is DC input or shaft output
+补充工作母线电压或最高电压	Add operating or maximum bus voltage
+可按最大母线电流核对供电限制	to check supply limits against maximum bus current
+填入带载转速	Enter loaded speed
+可计算指定转速下的轴转矩上界	to derive the shaft torque ceiling at this speed
+空载转速不参与此项换算	No-load speed is excluded
+转速为零或区间含零时	If speed is zero or its range includes zero
+不能用功率反算转矩	power cannot determine torque
+电流与功率时限不同或未确认	Current and power durations differ or are unknown
+转矩限制分开列出	Torque limits listed separately
+缺少同工况合计效率	Overall efficiency missing for this point
+输入功率仅给出理想上界	Input power gives an ideal upper bound only
+实际轴端输出还受损耗影响	Losses reduce actual shaft output
+合计效率仅适用于所选工况	Overall efficiency applies only at this operating point
+峰值附近的效率需另行核对	Check efficiency near peak load separately
+理想轴转矩上界	Ideal shaft torque ceiling
+效率估算	Efficiency estimate
+功率限制	Power limit
+综合轴转矩上界	Combined shaft torque ceiling
+下	at
+取同一配置	For the same configuration
+相同时限内各转矩限制的较小值	use the lower torque limit for the same duration
+仅适用于稳态正向驱动	Steady forward motoring only
+区间表示上界随输入的变化范围	Range shows upper bound variation with inputs
+下端不代表保证出力	The lower endpoint is not guaranteed output
+未计磁饱和	Excludes magnetic saturation
+温升及高速电压限制	temperature rise and high-speed voltage limits
+不能据此保证堵转	No guarantee of stall
+连续或全速域转矩	continuous or full-speed-range torque
+取与空载母线电压同一时刻的直流输入电流，区分电机相电流。	Use DC input current measured simultaneously with no-load bus voltage. Motor phase current is a separate reading.
+取空载时电枢回路的直流电流，不含独立励磁电流。	Use no-load DC armature current. Exclude any separate field current.
+取空载电压对应的电机端线电流有效值，按平衡三相计算。	Use motor RMS line current at the no-load voltage, assuming balanced three-phase operation.
+反电势常数 Ke	Back EMF constant Ke
+转矩常数 Kt	Torque constant Kt
+推力常数 Kf	Force constant Kf
+请在「最大转矩」卡片查看	See Maximum torque for
+有最大电流时，先核对厂家标注的电流类型及适用时间。	With maximum current, first check the specified current type and duration.
+有最大功率时，可结合功率类型和带载转速估算轴转矩上界。	Use maximum power, power type and loaded speed to estimate a shaft torque ceiling.
+先核对最大电流的端口。母线电流不能直接乘以 Kt。	Check where maximum current was measured. Do not multiply bus current directly by Kt.
+仅标注相电流还不够。核对导通方式、峰值和有效值，确认与 Kt 一致后再选配套电流。	Verify the conduction mode and peak or RMS convention for phase current. Select the matching current type only after confirming it agrees with Kt.
+由 Kv 按理想互易关系换算，仅在电压、电流和换相定义匹配时供参考。	Ideal reciprocal conversion from Kv requires matching voltage, current and commutation definitions.
+查与最大电流定义一致的 Kt，在线性区估算最大电磁转矩。	Find a Kt matching the maximum current definition to estimate peak electromagnetic torque in the linear range.
+若没有 Kt，可用 Kv 作理想互易估算，须核对电压、电流和换相定义。	If Kt is unavailable, use the ideal reciprocal of Kv after checking voltage, current and commutation conventions.
+缺少带载电压时，可用厂家最高电压作上界。电压和电流上限未必同时达到。	Without loaded voltage, use the specified maximum as an upper bound. Voltage and current peaks may occur separately.
+厂家若注明最大电流的持续时间，可单独记录。未注明时留空。	Enter maximum current duration separately if specified. Otherwise leave it blank.
+请核对最大功率指轴端输出还是直流输入。两者对应的转矩上界不同。	Check whether maximum power is shaft output or DC input. These give different torque ceilings.
+可记录最大功率对应的持续时间，电流时限另计。	Record maximum power duration separately from maximum current duration.
+按功率推算轴转矩需正的带载转速。不能代入额定转速、空载转速或 Kv × 电压。	Deriving shaft torque from power requires positive loaded speed. Do not substitute rated speed, no-load speed or Kv × voltage.
+带载转速为零或范围含零时，无法由功率推算堵转转矩。	When loaded speed is zero or its range includes zero, power cannot determine stall torque.
+可补充该点的直流至机械总效率，未填时只给理想上界。	Add overall DC-to-shaft efficiency at this point. Otherwise only an ideal ceiling is available.
+按各自的持续时间和测试条件核对上限，不能据此认定连续出力。	Check each limit against its duration and test conditions. These limits cannot establish continuous output.
+确认口径、单位与工况。	Verify definitions, units and operating conditions.
+取额定工作点的电流，核对端口。最大电流和实测工作电流不能代替额定电流。	Use rated current and verify the measurement point. Neither maximum current nor measured operating current can replace rated current.
+取同一额定点的轴功率与直流母线输入功率之比，包含驱动器损耗。	Use the ratio of shaft power to DC bus input at the same rated point, including drive losses.
+取同一额定点的直流母线输入功率，区分轴功率和最大输入功率。	Use DC bus input power at the same rated point. Shaft power and peak input power are separate quantities.
+取气隙侧定子齿顶外圆直径，核对与外转子内径相同的轴向截面。	Use stator tooth tip OD in the same axial section as the outer rotor ID.
+取定子外圆上相邻槽中心之间的弧长，区分弦长。	Measure arc length between adjacent slot centers on the stator OD. Do not use the chord.
+取定子外圆上一个磁极的弧长，区分磁钢宽度。	Use the arc length of one pole on the stator OD. Magnet width is a separate dimension.
+按可用条件或单项设置，已隐藏	Availability and difficulty settings hide
+项。可以更改获取难度。	items. Adjust difficulty to change this.
+。修正后再比较补测收益。	. Correct the inputs before comparing measurement benefits.
+约束不相容。先复核读数、端口与工况，暂停精度试算。仅凭冲突不能判定哪一项有误。	Inconsistent constraints. Check readings, terminals and operating conditions before resuming precision trials. The conflict alone cannot identify the incorrect input.
+核对额定电流类型。若原表列的是电机侧电流，不能与额定母线电压相乘。	Check rated current type. Motor-side current cannot be multiplied by rated bus voltage.
+核对 Ke 单位、线间基波有效值及同一开路试验的机械转速，留意 V/(kr/min) 与 V/(rad/s) 的区别。	Check Ke units, fundamental line-to-line RMS voltage and mechanical speed from the same open-circuit test. Distinguish V/(kr/min) from V/(rad/s).
+项冲突检查，先核对原记录与单位。	conflict checks. Verify original readings and units first.
+已按 Kv 与最高电压估算理想空载转速。	Ideal no-load speed estimated from Kv and maximum voltage.
+按厂家 Kv 和最高电压估算理想空载转速，实际空载值受驱动条件和损耗影响。	Ideal no-load speed uses manufacturer Kv and maximum voltage. Actual speed depends on drive conditions and losses.
+如有最高电压，可配合 Kv 估算理想空载转速。	Combine maximum voltage with Kv to estimate ideal no-load speed.
+如有厂家 Kv，可配合最高电压估算理想空载转速。	Combine manufacturer Kv with maximum voltage to estimate ideal no-load speed.
+核对最大电流位于母线侧还是电机侧，资料未注明时可保留未确认。	Check whether maximum current is on the bus or motor side. Leave unconfirmed if unspecified.
+相电流与 Kt 的定义尚未核对，暂不据此估算转矩。	The phase current convention for Kt is unconfirmed. Torque estimation is deferred.
+可查同一电流定义下的 Kt，估算线性区内的电磁转矩上界。	Use Kt with the same current convention to estimate an electromagnetic torque ceiling in the linear region.
+可记录最大电流对应的持续秒数，未注明时留空。	Enter maximum current duration in seconds. Leave blank if unspecified.
+核对最大功率指母线输入还是轴端输出，资料未注明时可保留未确认。	Check whether maximum power is bus input or shaft output. Leave unconfirmed if unspecified.
+可记录最大功率对应的持续秒数，电流时限另计。	Enter maximum power duration in seconds. Current duration is separate.
+可在「最大转矩」卡片查看最大电磁转矩。	See Maximum torque for peak electromagnetic torque.
+「最大转矩」卡片按 Kv 给出理想参考值，需核对电压和电流定义。	Maximum torque gives an ideal estimate from Kv. Verify voltage and current definitions.
+如需轴转矩上界，可选择「最大转矩」目标，并填写对应的带载转速。	For a shaft torque ceiling select Maximum torque and enter the corresponding loaded speed.
+各项上限不一定同时达到，短时能力也不能直接当作连续能力。	Limits may occur separately. Short-term performance cannot establish continuous capability.
+所选目标已得到单值。可切换其他目标，或检查输入校核。	The target has a single value. Choose a different target or review Input checks.
+先确认额定电流的测量端口。仅确认是直流母线电流后，才能用额定母线电压与电流换算输入功率。	Verify where rated current was measured. Use rated bus voltage to calculate input power only for confirmed DC bus current.
+额定电流位于电机侧，不能用额定母线电压换算。可查同一额定点的直流输入功率。	Rated current is on the motor side. Look up DC input power at the same rated point instead of multiplying by bus voltage.
+按 Kv 和所选电压估算理想空载转速，额定或最高电压可分别试算。	Estimate ideal no-load speed from Kv and the selected voltage. Try rated and maximum voltage separately.
+这些读数需要配套取得，单独一项还不足以求解。	Obtain these readings together. One alone is insufficient.
+核对完整型号，缩小可比样本的检索范围。	Verify the complete model number to narrow the sample search.
+补充样本筛选条件，有助于核对整机结构。	Add sample filters to check overall geometry.
+当前已知量较少，先确定同一工况的基础数据。	Few inputs are available. Establish basic data for one operating point first.
+表观常数需用同一空载试验点的实际读数，不能代入理想空载转速。	The apparent constant requires readings from a single no-load test. Never substitute ideal no-load speed.
+按同一开路试验的线间基波有效值与机械转速换算 Ke，不能直接代入空载母线读数。	Derive Ke from the fundamental line-to-line RMS voltage and mechanical speed of the same open-circuit test. No-load bus readings are unsuitable.
+电压、电流和输入功率须对应同一额定母线工况。	Voltage, current and input power must refer to the same rated bus condition.
+目前缺少可用的间接推算条件，可先查取目标本身的记录。	Insufficient data for an indirect estimate. Check existing records for the target first.
+开路反电势、测试转速和 Ke 已得到单值，可在公式结果或输入校核中查看。	Open-circuit EMF, test speed and Ke have single values. See formula results or input checks.
+没有找到可继续收窄的公式结果。可切换目标或补充同一工况的其他记录。	No further formula ranges can be narrowed. Change target or add readings from the same operating point.
+部分假设读数未通过公式校核，已从试算中排除。	Trial readings failing equation checks were excluded.
+请填写正整数串数，或切回 V 核对电压。	Enter a positive integer cell count or switch to V to verify the voltage.
+）要求	) requires
+，候选为	, candidate
+，并核对	, and verify
+，输入	, input
+按同心径向外转子、同一截面和单边气隙核算。	Assumes a concentric radial outer rotor, one section and a one-sided air gap.
+几何范围满足 DRI = DS + 2 × GAP	Geometry satisfies DRI = DS + 2 × GAP
+该极数与额定频率下，轴速未低于同步速，请核对转速口径	Shaft speed reaches or exceeds synchronous speed at this pole count and rated frequency. Check the speed definition.
+额定电动工况满足 NN	Rated motoring satisfies NN
+按同心径向内转子、同一截面和单边气隙核算。	Assumes a concentric radial inner rotor, one section and a one-sided air gap.
+铁心外径 DS 超过机壳外径 DOUT	Core OD DS exceeds housing OD DOUT
+铁心外径 DS 必须大于孔径 DI	Core OD DS must exceed bore DI
+孔径 DI 必须大于转子外径 DR	Bore DI must exceed rotor OD DR
+轴伸径不小于转子外径，请核对轴段	Shaft extension diameter equals or exceeds rotor OD. Verify the shaft section.
+几何范围满足 DI = DR + 2 × GAP	Geometry satisfies DI = DR + 2 × GAP
+等距定子孔圆 π × DI / Q	Uniform stator bore pitch π × DI / Q
+等槽距 π × POLES / Q	Uniform angular pitch π × POLES / Q
+分支条件，须查槽截面	Conditional branch, verify slot cross-section
+全部槽有效，Q × LAYERS / 2	All slots active, Q × LAYERS / 2
+当前示例单层只检验整距，双层只检验不超过整距的等跨距排布	Single layer tests full pitch only. Double layer tests equal pitches up to full pitch.
+整距假设 Q / POLES	Full pitch assumed Q / POLES
+槽距作示例，未穷举全部跨距。	slot pitches as an example. Other pitches may exist.
+假设三相对称、60° 相带、等匝等跨距，无空槽。	Assumes balanced three phases, 60° phase belts, equal turns and pitch, and all slots occupied.
+槽，每相	slots, per phase
+|sin(PITCH × α/2)|，α 为槽电角	|sin(PITCH × α/2)|, where α is the electrical slot angle
+基波 KP × KD，不计斜槽	Fundamental KP × KD, ignoring skew
+BRANCH、CSER 或匝数与每相	BRANCH, CSER or turns conflict with
+只线圈不符，无法按等匝整数支路排布	coils per phase. Equal turns and integer paths are infeasible.
+仅按线圈数整除与匝数检查，BRANCH 可选	Only coil divisibility and turns checked. Available BRANCH values
+NT / CSER，等匝须为整数	NT / CSER requires an integer number of equal turns
+核对每相并联支路数 BRANCH 和串联接线图	Check parallel paths per phase BRANCH and the series wiring diagram
+每槽有效导体数 LAYERS × NC	Active conductors per slot LAYERS × NC
+每线圈匝数 NC 尚未确定	Turns per coil NC undetermined
+请先补齐输入或修复范围，结构枚举已暂停。	Geometry search paused. Complete inputs or correct ranges.
+联合约束不相容，已暂停结构枚举。	Geometry search paused due to incompatible joint constraints.
+机型、相数或极数约束互相冲突。	Motor type, phase count or pole count constraints conflict.
+组槽极配对，按前	slot-pole pairs. Expanding the first
+结构候选源自联合分支，尚未核实实物、接线与制造条件。	Geometry candidates come from joint branches. Verify physical design, connections and manufacturing conditions.
+仅按给定槽极组合检验绕组条件，未证实对应型号、功率和机座。	Checks only the winding conditions for these slots and poles. The model, power and frame remain unverified.
+原始绕组的槽内层数 LAYERS 仍需核实	Verify the original number of winding layers per slot LAYERS
+缺少叠压总长 LSTACK	Missing total core stack length LSTACK
+分数槽需按实际槽相图求相量和，未套用整数槽系数	Fractional slots require phasor summation from the actual slot-phase diagram. Integral-slot factors are excluded.
+核对定子槽数 Q 和总极数 POLES	Check stator slots Q and total poles POLES
+当前只枚举三相对称整数槽绕组。分数槽需提供槽相图或实物绕组记录。	Only balanced three-phase integral-slot windings are enumerated. Fractional slots require a slot-phase diagram or actual winding records.
+可补充完整型号、连续推力或法向气隙。	Add a full model number, continuous thrust or normal air gap.
+可补充完整型号、机座、总极数或定子槽数。	Add the full model, frame, total poles or stator slots.
+已排除不满足当前约束的记录或分支，请核对原始读数。	Incompatible records or branches were removed. Check original readings.
+个结构分支，同一记录的不同假设只计一条记录。	geometry branches. Variants from a single record count once.
+所列绕组是有条件的排布示例，不能据此确认原机层数、匝数或可制造性。	These conditional layout examples cannot confirm original layers, turns or manufacturability.
+）。按准确读数，至少可排除	). An accurate reading could eliminate at least
+400 V、50 Hz 常规型	400 V, 50 Hz standard
+690 V、50 Hz 水冷型	690 V, 50 Hz water-cooled
+同步磁阻，变频，电网侧 400 V	Synchronous reluctance, inverter, 400 V grid
+变频，电机端 365 V	Inverter, 365 V motor terminals
+输入为 380 V，仅列 400 V 目录样本作对照	Input is 380 V. The 400 V catalog data are for reference only.
+P 为额定轴功率（kW），	P is rated shaft power (kW),
+，乘留出倍率 P10～P90（	, times holdout ratio P10–P90 (
+个型号、	models,
+档功率，	power classes,
+整档留出相对误差 P90 为	P90 relative error by held-out class
+最小值～最大值	minimum to maximum
+个同组型号，	same-class models,
+按整档功率统计，未针对单一功率拟合	Power class statistics without a single-power fit
+样本不足 5 个，仅列实有端点	Fewer than 5 samples. Only observed endpoints shown.
+按 ABB	Based on ABB
+对照，	comparison,
+极，	poles,
+r/min，目录功率	r/min, catalog power
+，ηₙ = 1/(1 + 损耗比百分数/100)	, ηₙ = 1/(1 + loss ratio (%)/100)
+× (1 − 转差率百分数/100)	× (1 − slip (%)/100)
+，按区间端点取外包范围	, outer bounds from range endpoints
+。仅指基波位移因数	. Fundamental displacement factor only
+。按目录接法的电机端线电流	. Motor line current for catalog connection
+V/节折算	V/cell conversion
+仅适用于多旋翼无人机外转子，其他用途须另行核实。	Applies only to multirotor outrunners. Check other applications separately.
+厂标最大电流未注明端口和持续时间，不能据此设限流或推算额定值。	The manufacturer omitted the terminal and duration for maximum current. Do not derive current limits or ratings from it.
+电流口径或时长无法核对，未按电流筛选。	Unverified current convention or duration. Current filter omitted.
+单一厂家，	Single manufacturer,
+种机型、	motor types,
+个绕组版本，按	winding variants, using
+，电流测试条件不全	, incomplete current test conditions
+。取匹配样本的最小值至最大值。	. Shows minimum and maximum matching values.
+该参数应大于 0	Must exceed 0
+请核对比例与单位，须在 0 至 100% 内	Verify scale and units. Use 0 to 100%.
+绕组系数应在 0 至 1 之间	Winding factor must be between 0 and 1
+工作气隙面数须为 1 或 2	Active air gap count must be 1 or 2
+仅支持正向电动工况，请核对负值	Forward motoring only. Check negative values.
+输入或公式路径的范围没有交集。请核对原始读数、精度、端口和工况。	Input or equation ranges do not overlap. Verify original readings, precision, terminals and operating conditions.
+显示的是你录入的数值。当前没有独立的公式结果可供校核，其他路径仅作对照。	Showing your input. No independent equation is available for checking. Other methods are for comparison only.
+对同一工况下的输入和公式约束取交集，保留全部路径。	Intersect input and equation bounds at the same operating point. All methods are retained.
+输入为确定值，等级以输入正确且前提成立为条件。	Fixed inputs. Confidence assumes correct values and valid conditions.
+含区间输入，按边界传播。变量间若有关联，所得范围可能偏宽。	Includes ranges propagated from endpoints. Correlated variables may give overly wide bounds.
+只约束理论上限。显示的是上限本身的变化范围，不能代替实际运行值。	This constrains only a theoretical ceiling. Its range does not determine actual performance.
+依赖尚未确认的工况或离散选择。结果仅是候选，不作为硬约束。	An operating condition or discrete selection remains unconfirmed. Treat this as a candidate only.
+来自可比记录的观测值，多个版本单列。请核对完整型号与工作条件。	Observed values from comparable records. Check the full model and operating conditions for each variant.
+经验路径按各自适用条件展示。重叠的经验带取并集，分离的保留间隔。单点经验式不额外假设误差。	Each empirical method uses its own applicable conditions. Overlapping bands are merged and gaps retained. No additional error is assumed for point estimates.
+，不按独立证据加权。	, so these do not count as independent evidence.
+经验与样本只做对照，未收窄公式范围。	Empirical and sample references do not narrow equation ranges.
+部分参考值与主结果不重叠，已保留差异。	Some references disagree with the main result. Both are shown.
+限同心径向内转子、单边机械气隙。按同一规格的上游证据推算，只作结构参考。	One-sided mechanical air gap for concentric radial inner rotors only. Geometry reference derived from the same specification.
+工作气隙面数与定转子结构不符，请核对所选组合。	The active air gap count conflicts with the selected stator and rotor configuration.
+存在未完成或越界的输入，暂停经验和样本推断。请补齐上下限或清空该字段。	Estimates from empirical data and samples are paused. Complete both bounds or clear the offending field.
+名称含“	Name contains “
+名称命中，未确认对应型号或厂牌	Name match. Confirm the model or brand.
+请填写完整型号、连续推力或法向工作气隙。	Enter the complete model, continuous thrust or normal working air gap.
+请填写完整型号、机座、功率或尺寸，空白不作筛选条件。	Enter a complete model, frame, power or dimensions. Blank fields do not filter.
+条，	records,
+没有可比记录，请核对机型和字段口径。	No comparable records. Check motor type and parameter conventions.
+没有严格匹配，存在差异的记录仅供对照。	No exact matches. Records with differences are for comparison only.
+没有严格匹配，未记录项不能视为相符。	No exact matches. Missing fields remain unverified.
+同一设计族的变体分别列示，不能视为独立重复验证。	Related variants are listed separately but do not count as independent validation.
+区间含两端，不叠加点值容差。	Ranges include both endpoints. Point tolerance is excluded.
+槽数、极数和铭牌频率按原值比较。	Slots, poles and nameplate frequency are matched directly.
+样本参与检索，样本推断已关闭。	Sample search is enabled but estimates from samples are off.
+本次仅展示前 4 条符合取证条件的样本路径，可补充条件缩小范围。	Showing the first 4 eligible sample methods. Add filters to narrow results.
+部分点值使用 ±	Some point values use ±
+% 检索容差。	% search tolerance.
+仅反映该条记录，不能保证待测机相同。	Applies to this record only. The target motor may differ.
+条样本的独立记录，	individual sample records,
+推力、气隙与电流定义需配套核对。	Verify thrust, air gap and current definitions together.
+同机的槽数、极数及尺寸需配套核对。	Check slot count, pole count and dimensions on the same motor.
+现有信息不足以选取结构证据，请确认机型并补充型号、功率或尺寸。	Insufficient information for geometry evidence. Confirm motor type and add model, power or dimensions.
+结构或用途较特殊，未套用常规异步机的 50 Hz 气隙公式。	Nonstandard geometry or application. The 50 Hz induction motor gap equation is excluded.
+仅传播输入端点，未附加误差带。	Propagated from endpoints without an additional error band.
+极没有可用的留组模型，未跨极数借用。	poles lack a holdout model. Different pole counts are excluded.
+kW 内，未沿功率外推。	kW. No power extrapolation.
+该机座代码在本组没有观测，未沿机座外推。	Frame code absent from this group. No frame extrapolation.
+x = 机座数字段	x = numeric frame code
+，非实测轴高	, distinct from shaft height
+，下限取 min(y) ×	, lower bound min(y) ×
+，上限取 max(y) ×	, upper bound max(y) ×
+个机座。按机座留组的实值/预测值 P10–P90，仅作经验带，工况另核。	frames. P10–P90 actual/predicted ratios by held-out frame provide an empirical band. Verify operating conditions separately.
+的功率与机座经验带不重叠，请核对型号与规格。	power and frame bands are disjoint. Check model and specification.
+条手册记录。功率、机座和原表选例可能同源，不宜重复计权。	handbook records. Power, frame and handbook examples may share a source. Avoid duplicate weighting.
+回归带反映样本留组误差，不代表制造公差或保证覆盖率。	Regression bands reflect holdout error. They do not specify manufacturing tolerances or guarantee coverage.
+所选系列为三相，输入相数不符。	The selected series requires three phases. Check phase count.
+没有可行的正整数取值，请核对总极数和极对数。	No feasible positive integer. Check poles and pole pairs.
+完整型号与所选系列、极数或机座不符。	Model differs from the selected series, pole count or frame.
+外转子不套用常规内转子异步机的气隙经验式和 Y2 系列尺寸回归。	Outer rotors exclude standard inner rotor induction gap formulas and Y2 dimension regression.
+同一测量边界、正向稳态电动。	Same measurement boundary in steady forward motoring.
+同一绕组、同一接线的单相线性 RL 模型。	Linear single-phase RL model for the same winding and connection.
+同一工作点、正向直线运动，等效阻力包含外力和摩擦。	Same operating point and forward motion. Equivalent resistance includes external forces and friction.
+电机电流按推力常数的定义取值，不能代入母线电流。	Use motor current matching the force constant definition. Do not substitute bus current.
+同一功率边界，忽略短时储能释放。	Same power boundary, ignoring short-term energy release.
+电磁转矩对应与 Kt 口径一致的电机电流，尚未扣除机械损耗。	Electromagnetic torque uses the current convention for Kt before mechanical losses.
+同一开路测试的线间基波有效值与机械转速。Ke 使用 V/(kr/min)，机械转速用 r/min。	Use fundamental line-to-line RMS voltage and mechanical speed from one open-circuit test. Ke in V/(kr/min), speed in r/min.
+同一次空载试验的稳态直流母线输入功率，含驱动器损耗。	Steady DC bus input from one no-load test, including drive losses.
+仅限同一空载试验的表观转速常数，与厂家标称 Kv 分开记录。	Apparent speed constant from one no-load test, recorded separately from manufacturer Kv.
+同一母线端口，检查允许的最高电压。	Same bus terminals. Check maximum voltage.
+同一空载工况的电枢端直流输入，未计独立励磁或驱动器损耗。	DC armature input at one no-load point, excluding separate field and drive losses.
+限同一励磁水平的电枢电流，电磁转矩未扣机械损耗。	Armature current at the same field level. Electromagnetic torque excludes mechanical losses.
+有效环带半径按 mm 输入，面积换算为 m²。	Enter active radii in mm. Area is converted to m².
+以 mm 输入有效半径，假设每个工作面的切向应力均相同且均匀。	Enter active radii in mm. All faces have identical uniform shear stress.
+同一额定行、同一接法，使用电机轴端功率。	Same rating row and connection. Use shaft power.
+同一额定工作点的母线输入功率与轴功率，系统效率含驱动器损耗。	Bus input and shaft power at one rated point. System efficiency includes drive losses.
+平衡三相，线电压及线电流有效值。	Balanced three-phase RMS line voltage and current.
+单一交流供电端，功率因数为总功率因数。	Single AC supply with total power factor.
+效率与功率因数均不大于 1，只给出满足乘积的必要范围。	Efficiency and power factor cannot exceed 1. Bounds give only necessary conditions on their product.
+限稳态直流、单一供电端，独立励磁须另计。	Single steady DC supply. Account for separate field power independently.
+电机端基波频率与同步速，极对数取正整数。	Motor fundamental frequency and synchronous speed. Pole pairs are positive integers.
+正向电动模式，轴速不高于同步速。转差率在 0 与 1 之间。	Forward motoring. Shaft speed cannot exceed synchronous speed. Slip lies between 0 and 1.
+磁极总数须为正偶数，极对数须为正整数。	Total poles must be positive and even. Pole pairs must be positive integers.
+仅连接同一台电机的运行与额定轴功率，不将实测速度作为额定速度。	Relates operating and rated shaft power for one motor. Measured speed is separate from rated speed.
+单一供能路径、稳态直流，系统效率包含驱动器。	Single steady DC supply path. System efficiency includes the drive.
+电枢功率不含独立励磁，不等同总输入。	Armature power excludes separate field power and may differ from total input.
+稳态直流电动，轴端功率不超过电枢供能。	In steady DC motoring, shaft power cannot exceed armature input.
+仅限对称交流绕组，每极每相槽数可以是分数。	Balanced AC winding only. Slots per pole per phase can be fractional.
+回转半径为毫米，转动惯量为 kg·m²。	Radius of gyration in mm and moment of inertia in kg·m².
+仅净加速转矩，未含负载和摩擦转矩。	Net accelerating torque only, excluding load and friction.
+相同圆形裸导体并绕，直径为毫米。	Identical round conductors in parallel. Bare diameter in mm.
+范围较宽，未逐一检验所有整数值。	Wide range. Some integers were not checked individually.
+快速模式仅传播区间，不逐项展开离散组合。	Fast mode propagates intervals without enumerating discrete combinations.
+未展开全部离散组合，保留未经排除的区间。	Some combinations were not expanded. Unresolved ranges are retained.
+只排除已证明不相容的分支。连续区间取并集的外包络，离散量另列保留值。	Only proven conflicts are excluded. Continuous ranges use the outer envelope of their union. Retained discrete values are listed separately.
+个分支均与至少一条约束矛盾。请检查离散参数及工况。	branches violate at least one constraint. Check discrete inputs and conditions.
+，中间缺失的整数不能使用。	. Intermediate missing integers are infeasible.
+须提供有限、顺序正确的端点。	Enter finite endpoints in ascending order.
+按输入端点、物理边界及整数条件初始化。	Initialized from endpoints, physical limits and integer conditions.
+步骤较多，仅记录前 240 条区间收缩。	Only the first 240 range reductions are recorded.
+收缩达到迭代或数值限制。保留当前外包络，不代表已求得全部可行解。	Iteration or numerical limit reached. The current envelope is retained. Some feasible solutions may remain unresolved.
+正值变量的零下限是趋近边界，不表示零本身可以代入。	A zero lower bound on a positive variable is a limiting value. Zero itself is invalid.
+定子内外径比必须小于 1，端点 1 仅表示极限。	Stator ID/OD must be below 1. The endpoint 1 is a limit only.
+补充同一工作点的推力、直线速度或移动质量、加速度及等效阻力。	Add thrust and speed or moving mass, acceleration and equivalent drag at the same operating point.
+补充有效内外半径及平均切向应力，或同一工况的转速和轴转矩。	Add active inner and outer radii and mean shear stress, or speed and torque at one operating point.
+Kv 估算的理想空载转速不参与联合约束。可补充同一端口的电压与电流，或相电阻和相电感。	Ideal no-load speed from Kv is excluded from joint constraints. Add voltage and current at the same terminals or phase resistance and inductance.
+补充电枢电压和电流，或转速和轴转矩。	Add armature voltage and current or speed and shaft torque.
+补充实际工作点的转速、轴转矩和电源信息。	Add speed, shaft torque and supply data for the actual operating point.
+补充同一工况下的频率、轴速、输入功率或几何尺寸。	Add frequency, shaft speed, input power or dimensions for the same operating point.
+离散分支产生不连续区间，外包络中间存在不可取值，详见分支步骤。	Discrete branches produce disjoint ranges. Some values inside the envelope are infeasible. See branch steps.
+零转差是理想空载极限，带载时请核对轴速取整和频率。	Zero slip is an ideal no-load limit. Under load, check shaft speed rounding and frequency.
+联合范围是必要条件的外包络。各字段不能任意组合，区间收敛不等于已证明存在唯一解。	The joint range is an envelope of necessary conditions. Fields cannot be combined arbitrarily. Convergence alone cannot prove uniqueness.
+按当前输入与工况假设未找到一致区间。请核对误差范围、接法及额定与实测边界。	No consistent range for these inputs and assumptions. Check uncertainty bounds, wiring and measurement conditions against ratings.
+厂家上限 · 可单独填写	Manufacturer limits · Optional
+与 Kt 配套的电流	Current matching Kt
+用 S 时核对最高串数和满电电压。	For S check the maximum cell count and full-charge voltage.
+按厂家标注填写，区别于控制器限流。	Enter the manufacturer's value. The controller current limit is separate.
+保留原始数值，功率类型可暂不选。	Retain the original value. Power type can remain blank.
+最大电流对应的时长。未注明可留空。	Maximum current duration. Leave blank if unspecified.
+最大功率对应的时长。未注明可留空。	Maximum power duration. Leave blank if unspecified.
+已记录电流条件，最大电流尚未填写。	Current conditions recorded. Maximum current missing.
+已记录功率条件，最大功率尚未填写。	Power conditions recorded. Maximum power missing.
+相电流不能代入母线功率。若与 Kt 定义一致，可改选“与 Kt 配套的电流”。	Phase current cannot determine bus power. If conventions agree, select Current matching Kt.
+类型。资料未说明时可留空，仅保留该项上限。	type. If unspecified leave blank to retain only the limit.
+电流与功率的时长不同或未确认，分别核对两项限制。	Current and power durations differ or are unknown. Verify limits separately.
+× 最大电流为	× maximum current =
+W，与最大输入功率取较小值。需同一配置及	W, capped by maximum input power. Requires the same configuration and
+× 最大母线电流。仅按这两项约束估算。	× maximum bus current. Only these two constraints apply.
+V。最大输入功率 ÷ 电压	V. Maximum input power ÷ voltage
+，再与最大母线电流取较小值。	, capped by maximum bus current.
+，仅按功率约束估算。	, based on power alone.
+各上限不一定在同一工况达到，不能据此确定连续额定值。请核对螺旋桨、冷却与测试时长。	These limits may apply at different operating points. They do not establish continuous ratings. Check propeller, cooling and test duration.
+（数字段）	(numeric code)
+POLES 应填写正偶数，极对数请填 PP。	Enter a positive even POLES count. For pole pairs use PP.
+POLES 和 PP 不满足两倍关系。	POLES must equal twice PP.
+请补充型号关键词、额定功率、极数或机座。只选机型不足以识别相似电机。	Add a model keyword, rated power, pole count or frame. Motor type alone cannot identify similar machines.
+名称关键词命中，厂牌或型号字段仍需确认	Name keyword match. Verify brand or model.
+条，共	records, total
+没有可比记录。请核对机型、系列和参数口径，未披露的量不会作为命中。	No comparable records. Check type, series and conventions. Missing values do not count as matches.
+没有严格匹配。所列记录存在差异，仅供核对输入和原文。	No exact matches. Compare the records below with your inputs and the original sources.
+没有严格匹配。以下记录仅部分相符，缺项不能视为已验证。	No exact matches. Records below match only partially and missing fields remain unverified.
+同族变体分别列出，统计独立设计时合并计数。	Related variants appear separately but count as one independent design.
+手册选例只覆盖部分规格，未标出的频率或转速不作补填。	Handbook examples cover selected specifications only. Unlisted frequency and speed remain blank.
+，现有记录在该项上有差异。	. Records differ on this item.
+外转子不适用 Y2 系列的内转子尺寸模型。	The Y2 inner rotor dimension model excludes outer rotors.
+请明确选择 Y2 或 Y2-E，并提供总极数及额定轴功率或机座代码。	Select Y2 or Y2-E, then enter total poles and either rated shaft power or frame code.
+该系列为三相电机，输入相数不符。	This series requires three phases. Check phase count.
+极没有满足建模条件的系数，不跨极数借用。	poles lack coefficients. Other pole counts cannot be substituted.
+还需 PN（W）或 FRAME 机座代码。轴中心高不能替代机座。	Enter PN (W) or FRAME. Shaft height cannot replace the frame code.
+，不作外推。	. No extrapolation.
+机座数字段未出现在该组手册记录中，请核对系列及规格。	Frame number absent from this handbook group. Verify series and specifications.
+W，与输入不符，请先核对。	W, which differs from the input. Verify first.
+请核对功率和机座，暂不推算。	Verify power and frame before estimating.
+手册有同规格记录可核实，优先查看原表，不合并估值。	Matching handbook entry available. Check the original table. Estimates remain separate.
+经验带，保留原值，请核对规格。	empirical band. Original value retained. Verify specifications.
+kW 共	kW, total
+条，实录跨度（mm）	records, observed range (mm)
+经验带取按机座留组时实值与预测值之比的 P10–P90，不代表公差或保证覆盖率。	The empirical band uses P10–P90 actual/predicted ratios by held-out frame. It does not specify tolerances or guarantee coverage.
+模型没有使用转速、频率、冷却或厂牌，需另核对工况。	Speed, frequency, cooling and brand are absent from the model. Check operating conditions separately.
+小于 1.001	below 1.001
+个设计族，	design families,
+份标注资料，至少比对	documented sources, checking at least
+项，最大值与最小值之比	items, max/min ratio
+，部分样本缺	, some samples lack
+，有样本接近筛选边界	, some samples near the filter boundary
+，输入区间较宽	, wide input range
+。各项独立统计，不能拼成同一工作点。	. Independent statistics must not be combined as one operating point.
+按归一化对数距离排序，取最近至多 8 个设计族的最小值和最大值。	Ranked by normalized log distance. Bounds use the nearest eight design families at most.
+可补充额定轴功率和极数、频率，或输入定子内径和极数。已知系列、冷却方式时请一并核对。	Add rated shaft power, poles and frequency or enter stator ID and poles. Verify series and cooling if known.
+可补充额定转矩和定子内径，或用功率、转速对照同系列目录。	Add rated torque and stator ID or compare power and speed against the same series catalog.
+无人机外转子可尝试输入 Kv 和最高电池电压。用途、绕组和电流口径不同会影响可比性。	For drone outrunners enter Kv and maximum battery voltage. Application, winding and current definitions affect comparability.
+可补充电机外径和额定电压，查找尺寸相近的同类机。	Add motor OD and rated voltage to find similar machines.
+仅对照定转子组合相同的样本。可补充功率、转速或有效半径。	Only matching stator and rotor configurations are compared. Add power, speed or active radii.
+仅对照直线电机。可补充连续推力、峰值推力或机身尺寸。	Linear motors only. Add continuous thrust, peak thrust or body dimensions.
+设计初选经验，缺少该机型实测误差分布。	Preliminary sizing rule without measured error data for this type.
+叠长初选 ·	Preliminary stack length ·
+三相异步内转子，	Three-phase induction inner rotor,
+极。按不同设计目标分别试算	poles. Compare design goals separately.
+正弦永磁同步内转子，按额定轴转矩近似电磁转矩，忽略机械损耗。仅估算电磁有效长度	Sinusoidal PMSM inner rotor. Rated shaft torque approximates electromagnetic torque, ignoring mechanical losses. Active length only.
+个型号，按机座留组的相对误差中位数	models, median relative error by held-out frame
+%，P90 为	%, P90
+请先选定电机类型，避免跨机型推测。	Select a motor type first to avoid mixing motor types.
+请先处理输入或工况冲突，已暂停样本和经验推测。	Resolve input or operating conflicts to resume sample and empirical estimates.
+经验和样本均已关闭。可在“推断依据”中重新勾选。	Both empirical data and samples are off. Re-enable them in Estimate details.
+。极数尚未确认。	. Pole count unconfirmed.
+最大电磁转矩（Kv 估算）	Maximum electromagnetic torque (Kv estimate)
+Kt × 最大电流 =	Kt × maximum current =
+)。按理想 Kt 估算，	). Assuming ideal Kt,
+按理想互易关系换算。请确认 Kv 的反电势定义、换相方式与电机电流定义相配，厂家 Kt 优先。	Ideal reciprocal conversion requires matching Kv back EMF, commutation and motor current conventions. Prefer manufacturer Kt.
+补充 Kt，或提供电压与电流定义匹配的 Kv，可估算最大电磁转矩。	Enter Kt or Kv with compatible voltage and current definitions to estimate peak electromagnetic torque.
+最大母线电流仅限制输入功率，不能直接乘 Kt。	Maximum bus current limits input power only. Do not multiply it directly by Kt.
+要用最大电流求电磁转矩，请先核对峰值、有效值及相线定义，确认后选“与 Kt 配套的电流”。	Verify peak, RMS and phase/line definitions before deriving electromagnetic torque from maximum current. Then select Current matching Kt.
+% 试算	% trial
+× 最大母线电流	× maximum bus current
+按功率估算时，请先确认最大功率是直流输入还是轴端输出。	For power estimates confirm whether maximum power denotes DC input or shaft output.
+补充工作母线电压或最高电压，可按最大母线电流核对供电限制。	Add operating or maximum bus voltage to check supply limits against maximum bus current.
+填入带载转速，可计算指定转速下的轴转矩上界。空载转速不参与此项换算。	Enter loaded speed to derive the shaft torque ceiling at this speed. No-load speed is excluded.
+转速为零或区间含零时，不能用功率反算转矩。	When speed is zero or its range includes zero, power cannot determine torque.
+电流与功率时限不同或未确认，转矩限制分开列出。	Current and power durations differ or are unconfirmed. Torque limits appear separately.
+缺少同工况合计效率，输入功率仅给出理想上界。实际轴端输出还受损耗影响。	Without overall efficiency at this point, input power gives only an ideal ceiling. Losses reduce shaft output.
+合计效率仅适用于所选工况，峰值附近的效率需另行核对。	Overall efficiency applies only at the selected point. Check efficiency near peak output separately.
+轴转矩上界（效率估算）	Shaft torque ceiling (efficiency estimate)
+轴转矩上界（功率限制）	Shaft torque ceiling (power limit)
+r/min 下，取同一配置、相同时限内各转矩限制的较小值。仅适用于稳态正向驱动。	r/min. Use the lower torque limit for matching configurations and durations. Steady forward motoring only.
+区间表示上界随输入的变化范围，下端不代表保证出力。	The range describes changes in the upper limit. Output at the lower bound is not guaranteed.
+未计磁饱和、温升及高速电压限制。不能据此保证堵转、连续或全速域转矩。	Saturation, temperature rise and high-speed voltage limits are excluded. Stall, continuous and full-range torque remain unverified.

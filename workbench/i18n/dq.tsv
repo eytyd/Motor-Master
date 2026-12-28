@@ -1,0 +1,20 @@
+电流图谱	Id–Iq maps
+开路槽口模型	Open-circuit slot model
+物理槽口 · 0.8	Physical opening · 0.8
+齿肩磁密修正	Tooth shoulder correction
+齿部铁损算法	Tooth losses
+齿部峰值	Peak flux density
+沿齿高积分	Integrate along tooth
+每匝两端总长修正	End length change per turn
+修正的匝长不足以连接两侧线圈	Turn length is too short to connect the coil sides
+沿齿高积分需要带载磁路、铁心 B-H 曲线和多频铁损表。	To integrate along each tooth, select the loaded model, a B-H curve and a multi-frequency loss table.
+半圆端部参考匝长	Turn length with semicircular ends
+磁场等效槽口	Effective opening for the field
+未修正齿肩磁密需求	Initial shoulder flux demand
+齿肩极化参考	Shoulder polarization reference
+开路基波变化	Open-circuit fundamental change
+最低齿部磁密	Minimum tooth flux density
+按峰值折算的齿部铁损	Tooth loss at peak flux density
+曲线未覆盖齿肩极化参考，保持物理槽口。	The curve does not cover the shoulder reference. The physical opening is retained.
+匝长修正按每匝两端合计，留空取零。	The turn adjustment covers both ends. Leave blank for zero.
+齿肩修正用于开路磁场，槽漏电感单独估算。	The shoulder correction applies to the open-circuit field. Slot leakage is estimated separately.

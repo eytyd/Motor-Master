@@ -1,0 +1,19 @@
+EMPIR 19ENG06 HEFMAG magnetic ribbon measurements
+Carlo Stefano Ragusa, Samuel Dobák, Cinzia Beatrice and Fausto Fiorillo (2023).
+(EMPIR 19ENG06 HEFMAG) Data sets of measurements of magnetic loss and complex
+permeability on amorphous and nanocrystalline samples up to the MHz range.
+Zenodo, version 1.0.0. DOI 10.5281/zenodo.8292861
+https://zenodo.org/records/8292861
+
+Source data retained under CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+Motor Master changes include selecting four specimens at 24 common operating points
+each from the flux-metric files, converting their peak labels from mT to T, sorting
+the tables and computing power density in W/m³ from cycle energy density in J/m³
+and frequency in Hz. No interpolation, complex permeability or VNA data are included.
+These measurements apply to the specified transverse-anisotropy ribbon specimens.
+No endorsement by the authors or their institutions is implied.
+
+Source archive    EMPIR 19ENG06 HEFMAG dataset Co67 & Fmet.zip
+SHA-256    95c457de0ad4e28a1055772678cfcbbd5791d03efa7c18f73e80966a3004758a
+See docs/other-experiments.md and tools/rebuild-experiments.py for the checks.

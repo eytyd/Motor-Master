@@ -1,0 +1,173 @@
+制造商	Manufacturer
+冷却方式	Cooling method
+机座规格	Frame size
+轴中心高	Shaft center height
+机身外径	Body OD
+机身长度	Body length
+整机质量	Motor mass
+轴伸直径	Shaft extension diameter
+额定电流	Rated current
+额定轴转矩	Rated shaft torque
+额定效率	Rated efficiency
+额定功率因数	Rated power factor
+负载率	Load factor
+空载端电流	No-load terminal current
+轴转速	Shaft speed
+机械角速度	Mechanical angular velocity
+转矩峰峰值	Peak-to-peak torque
+转子动能	Rotor kinetic energy
+电机端基波频率	Terminal fundamental frequency
+极对数	Pole pairs
+磁极总数	Total poles
+同步转速	Synchronous speed
+相序	Phase sequence
+线电压有效值	RMS line voltage
+线电流有效值	RMS line current
+视在功率	Apparent power
+基波位移因数	Displacement factor
+总功率因数	Total power factor
+效率与功率因数乘积	Efficiency × power factor
+直流母线电压	DC bus voltage
+驱动器效率	Drive efficiency
+驱动器损耗	Drive loss
+开关频率	Switching frequency
+电机效率	Motor efficiency
+电机总损耗	Total motor losses
+定子铁心外径	Stator core OD
+定子内径	Stator bore
+转子外径	Rotor OD
+机械气隙	Mechanical air gap
+气隙中径	Mean gap diameter
+铁心叠压总长	Gross core stack length
+定子内外径比	Stator ID/OD ratio
+极距	Pole pitch
+定子槽距	Stator slot pitch
+槽形	Slot profile
+槽口宽度	Opening width
+总槽深	Total slot depth
+电工钢牌号	Electrical steel grade
+绕组型式	Winding type
+槽内线圈边层数	Coil side layers per slot
+每相每支路串联匝数	Series turns per phase path
+卡特系数	Carter coefficient
+盘面平均切向应力	Mean disc shear stress
+环境温度	Ambient temperature
+绕组平均温度	Mean winding temperature
+绕组温升	Winding temperature rise
+等效热阻	Equivalent thermal resistance
+等效热容	Equivalent heat capacity
+热时间常数	Thermal time constant
+工作周期	Duty cycle period
+负载持续率	Cyclic duration factor
+转频	Rotational frequency
+减速比	Gear ratio
+传动效率	Transmission efficiency
+负载轴转矩	Load shaft torque
+负载轴功率	Load shaft power
+负载惯量	Load inertia
+折算负载惯量	Reflected load inertia
+转差率	Slip
+正向基波转子频率	Forward-field rotor frequency
+气隙功率	Air-gap power
+励磁电抗	Magnetizing reactance
+励磁电感	Magnetizing inductance
+转子槽数	Rotor slots
+直轴电流	d-axis current
+交轴电流	q-axis current
+电流超前角	Current advance angle
+每极磁障层数	Flux barrier layers per pole
+最薄外缘磁桥厚度	Minimum outer bridge thickness
+单极磁钢机械包角	Magnet mechanical arc per pole
+磁钢总体积	Total magnet volume
+连续静止转矩	Continuous stall torque
+连续静止电流	Continuous stall current
+励磁绕组端电压	Field terminal voltage
+电枢端电压	Armature terminal voltage
+电枢电流	Armature current
+有效指令脉冲频率	Effective command frequency
+定子凸极数	Stator salient poles
+转子凸极数	Rotor salient poles
+极对长度	Pole pair length
+动子相对速度	Mover relative speed
+外部等效阻力	Equivalent external resistance
+最高电压	Maximum voltage
+最大电流	Maximum current
+最大功率	Maximum power
+电流类型	Current type
+功率类型	Power type
+电流持续时间	Current duration
+功率持续时间	Power duration
+转子气隙侧内径	Rotor ID at air gap
+单边机械气隙	Mechanical gap per side
+定子铁心内径	Stator core ID
+导体电流密度	Conductor current density
+交流端口	AC terminals
+冷却回路	Coolant circuit
+励磁回路	Field circuit
+电枢回路	Armature circuit
+厂家上限 · 可单独填写	Manufacturer limits · optional
+结构参数	Structural data
+交通对照	Transport examples
+产品资料	Product data
+设计研究	Design study
+手册选例	Handbook examples
+通用	General
+旋转电机	Rotating machines
+驱动系统	Drive systems
+径向内转子	Radial inner rotor
+交流绕组	AC windings
+电机与负载	Motor and load
+异步电机	Induction motor
+三相笼型异步电机	Three-phase cage induction motor
+笼型异步电机	Cage induction
+永磁同步	PMSM
+电励磁同步	Wound-field synchronous
+无刷直流	BLDC
+有刷直流	Brushed DC
+步进	Stepper
+开关磁阻	Switched reluctance
+同步磁阻电机	Synchronous reluctance motor
+跨机型	Multiple motor types
+轴向磁通	Axial flux
+文本	Text
+枚举	Choice
+代号	Designation
+等级	Class
+代码	Code
+个	pcs
+规格	Spec
+对	pairs
+片	sheets
+牌号	Grade
+条	bars
+齿	teeth
+永磁同步及伺服	PMSM and servo
+异步	Induction
+直线	Linear
+永磁无刷	Brushless PM
+同步磁阻	Synchronous reluctance
+未披露	Undisclosed
+水冷	Water cooled
+自然冷却	Natural cooling
+自然对流	Natural convection
+论文设计	Published design
+维修手册	Service manual
+基波绕组	Fundamental winding
+槽内导体	Slot conductors
+主尺寸	Main dimensions
+电枢反应	Armature reaction
+槽绕组	Slot winding
+损耗分配	Loss allocation
+静止	Standstill
+定子冲片外圆直径	Outside diameter of the stator lamination
+槽底至铁心外缘的背铁厚度	Back iron thickness from slot base to core rim
+有刷直流电机空载时的电枢端直流电压。	DC armature terminal voltage at no load for a brushed DC motor.
+用 S 时核对最高串数和满电电压。	When using S, check maximum series count and fully charged voltage.
+按厂家标注填写，区别于控制器限流。	Enter manufacturer rating separately from controller current limit.
+保留原始数值，功率类型可暂不选。	Keep the original value. Power type can remain unspecified.
+按厂家测试端口选择。	Select the manufacturer's measurement point.
+区分电源输入和轴端输出。	Distinguish electrical input from shaft output.
+最大电流对应的时长。未注明可留空。	Duration at maximum current. Leave blank if unspecified.
+最大功率对应的时长。未注明可留空。	Duration at maximum power. Leave blank if unspecified.
+与开路线间反电势同一次测试的机械转速。	Mechanical speed during the open-circuit line EMF test.
+外转子机取面向定子的工作内圆，含磁钢和护套，不用转子壳外径	For an outer rotor use the inner working diameter facing the stator including magnets and sleeve. Exclude the rotor shell OD.

@@ -1,0 +1,67 @@
+Modelica Standard Library 4.0.0
+Modelica.Magnetic.FluxTubes
+Copyright (c) 2005-2020, Modelica Association and contributors
+https://github.com/modelica/ModelicaStandardLibrary/tree/v4.0.0/Modelica/Magnetic/FluxTubes/Material
+https://github.com/modelica/ModelicaStandardLibrary/blob/v4.0.0/LICENSE
+
+Motor Master adaptations
+Five SoftMagnetic.ElectricSheet fits sampled with mu_rApprox at 0.01 T intervals.
+M330-50A ends at 1.78 T and the other four end at 2.08 T. These are sampling limits.
+Five HysteresisTableData electrical steels retain both original static branches.
+Seven HardMagnetic examples use H_cBRef and B_rRef. The remanence coefficient
+is converted to percent per degree Celsius. No intrinsic coercivity is supplied.
+
+BSD 3-Clause License
+
+Copyright (c) 1998-2020, Modelica Association and contributors
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+* Neither the name of the copyright holder nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Upstream files (SHA-256 of UTF-8 with LF line endings and no BOM)
+23516b1191641151fb9a797b72f5532cd58edc09a3459b71b935a0328a68ce18  LICENSE
+72a5ba9004272a6d50524b74355e7b14743844a8410bfeed3bf750c395ea6027  Modelica/Magnetic/FluxTubes/Material/HardMagnetic/BaseData.mo
+296648d2ddee665e9daad6659cc4013110f0f4bdabf81629f8aa9ea6d5b30dc4  Modelica/Magnetic/FluxTubes/Material/HardMagnetic/HardFerrite.mo
+3db2342de8ce704055f650c249d54a3241e587192aa2116e4e15be7746f1e662  Modelica/Magnetic/FluxTubes/Material/HardMagnetic/NdFeB.mo
+c50ed46e9447a8c603f49f355acfc63e7aa0032d7af2b1ed5bfb910dc03dfc5a  Modelica/Magnetic/FluxTubes/Material/HardMagnetic/PlasticHardFerrite.mo
+672f40aef565e56323b35ca915092d2c611af783872d190da7d530d9eddd4b30  Modelica/Magnetic/FluxTubes/Material/HardMagnetic/PlasticNdFeB.mo
+70f9423ab7b27360dc6dd0e2fcc5a1f1130956aca79a99072ae95db7446320a4  Modelica/Magnetic/FluxTubes/Material/HardMagnetic/PlasticSmCo.mo
+530a8cc95e1d1fdebdb09007925f4e01a38b76890cd49fc6e9925ce970f3e6ab  Modelica/Magnetic/FluxTubes/Material/HardMagnetic/Sm2Co17.mo
+ac283587a35edff47ee11734c8d1acd6ebafec3766dc3ca552926a748f06ef4b  Modelica/Magnetic/FluxTubes/Material/HardMagnetic/SmCo5.mo
+fcddaab2055c7106d76f83eae76668f722fc4368bce4499dbb5b9a0230fef4bf  Modelica/Magnetic/FluxTubes/Material/HardMagnetic/package.mo
+d93d5179b9f9d0115bad934883978bb1e851cf1c1274c9368332a86c6aa576b7  Modelica/Magnetic/FluxTubes/Material/HysteresisTableData/M270_50A.mo
+fcc8bc69469a0debf0efb836fa5a255a4c19f352979cfc0a1ca3b6b0cd8fe72b  Modelica/Magnetic/FluxTubes/Material/HysteresisTableData/M330_50A.mo
+6a822c8d5f1d7eb427a8b42c91094e63ad08c2f27b1104f3d1143a3d5a4a4a5c  Modelica/Magnetic/FluxTubes/Material/HysteresisTableData/M400_50A.mo
+071070cf4eca295e37f22c44b56fa20b02012671898da135f5073e5b45aaa19d  Modelica/Magnetic/FluxTubes/Material/HysteresisTableData/M400_50AP.mo
+e0d0441bb4f1609c364313716510618cb2e8e67380b34e5f52497049e54988e8  Modelica/Magnetic/FluxTubes/Material/HysteresisTableData/M800_65A.mo
+baadb345826ce0ee0449410e2921916895dde361dfeb499a4da81e3f3e756181  Modelica/Magnetic/FluxTubes/Material/HysteresisTableData/package.mo
+6974af15bba9ac8ff680a9934ada05380a5700ce6c3d5c6159f5fc8d2cb0178f  Modelica/Magnetic/FluxTubes/Material/SoftMagnetic/ElectricSheet/M330_50A.mo
+bd1c683ba0577f9b1cede97262773be63a72e57224ff811f2d19a71b14bd1bec  Modelica/Magnetic/FluxTubes/Material/SoftMagnetic/ElectricSheet/M350_50A.mo
+c27f8c9e7d174977b72b55f1ed79eb98315cf05be667d9c818744e00d2cc2af2  Modelica/Magnetic/FluxTubes/Material/SoftMagnetic/ElectricSheet/M530_50A.mo
+1a6a8d39f8af1742640d0654cbe89537aa21e489eebb146da6568710eb5fdd7d  Modelica/Magnetic/FluxTubes/Material/SoftMagnetic/ElectricSheet/M700_100A.mo
+43498a49da06722c4a90746dd069483178b6948474afb9890f5433c49da50db6  Modelica/Magnetic/FluxTubes/Material/SoftMagnetic/ElectricSheet/M940_100A.mo
+70a6916b358fffb81d3000d2cd3c46da34f4730a48910f69e3be6ddaef249d80  Modelica/Magnetic/FluxTubes/Material/SoftMagnetic/mu_rApprox.mo
+c6a98ceebdce44c3615ba06163d51db2ac2f42aa2d3606dafa08b675e464fb18  Modelica/Magnetic/FluxTubes/package.mo

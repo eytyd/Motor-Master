@@ -1,0 +1,13 @@
+内埋转子、定子或磁钢尺寸无效。	Invalid interior rotor, stator or magnet dimensions.
+内埋磁路需要有效的剩磁、回复磁导率与铁心曲线。	Enter valid remanence, recoil permeability and a steel curve for the IPM circuit.
+内埋主磁路超出铁心 B-H 曲线范围。	The main IPM circuit exceeds the range of the steel B-H curve.
+内埋磁路平衡未收敛。	The interior PM magnetic circuit did not converge.
+内埋绕组、匝长或相电阻无效。	Invalid IPM winding, turn length or phase resistance.
+请核对内埋电机的转速、电流及母线参数。	Check speed, current and bus settings for the interior PM motor.
+内埋电机在允许的磁密范围内未达到所需转矩。	The interior PM design cannot meet the requested torque within the flux density range.
+内埋初筛模型在四台电机的仿真对比中高估了转矩，选型前请复核。	The IPM estimates overpredicted torque in simulations of four motors. Verify torque before sizing.
+快速磁路模型与 Motor-CAD 对比的 4 台电机共 20 个带载点中，Ld、Lq 及电磁转矩的平均绝对百分比误差分别为 26.0%、6.3% 和 20.6%。数据仅适用于这批工况的初筛。	Compared with Motor-CAD at 20 load points on four motors, the screening circuit model had mean absolute percentage errors of 26.0% for Ld, 6.3% for Lq and 20.6% for electromagnetic torque. These results apply only to preliminary sizing at the sampled points.
+固定转子参数	Use specified rotor dimensions
+比较邻近转子尺寸	Explore nearby rotor dimensions
+内埋式仅支持三相正弦 FOC。	Interior PM designs require three-phase sinusoidal FOC.
+内埋式铁损请选择齿部峰值法。	Select the peak tooth flux method for interior PM iron loss.

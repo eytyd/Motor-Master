@@ -1,0 +1,1599 @@
+工业黄	Industrial yellow
+藏蓝橙	Navy & orange
+冰川蓝	Glacier blue
+朱砂红	Vermilion
+外观与标志	Appearance & logo
+切换整个工作台的标志和配色	Change the logo and colors across the workspace
+本机记住偏好	Preferences are saved on this device
+工程图和校核状态的颜色保持一致	Drawing and validation colors stay the same
+演示版	Demo
+开发预览	Preview
+本版未附外部电机样本与经验库	External motor samples and empirical data are omitted
+现有电机预估	Motor analysis
+多功能计算器	Calculators
+新电机设计	Manual design
+永磁方案	PM design
+参数与资料	Reference
+我的项目	My projects
+铭牌	Nameplate
+结构	Geometry
+绕组设置	Winding settings
+运行	Operation
+更多	More
+相参数与导线	Phase data & wire
+经验推测	Empirical estimate
+缺额定转速与电流	Rated speed and current missing
+外转子样本	Outrunner sample
+只有	Only
+和最高电压	and maximum voltage
+同类样本	Similar samples
+仅知外径与电压	Only diameter and voltage known
+无刷直流	Brushless DC
+额定电流与反电势	Rated current & back EMF
+外转子无刷	BLDC outrunner
+气隙与槽距	Air gap & slot pitch
+最大转矩	Maximum torque
+无人机无刷	Drone BLDC
+仅有厂家上限	Manufacturer limits only
+电池与空载试验	Battery & no-load test
+母线与电机常数	Bus & motor constants
+轴向磁通	Axial flux
+工作面比较	Active face comparison
+直线电机	Linear motor
+加速负载	Accelerating load
+先测什么	What to measure first
+额定转矩	Rated torque
+残缺铭牌	Incomplete nameplate
+缺转速	Speed unknown
+极数与效率约束	Pole count & efficiency limits
+槽极组合筛选	Slot and pole selection
+多路径校核	Cross-checks
+系统效率区间	System efficiency range
+功率与转矩矛盾	Inconsistent power and torque
+三相异步	Three-phase induction
+直流供电运行点	DC operating point
+永磁同步样机	PMSM prototype
+北美	North America
+直流至机械效率	DC-to-shaft efficiency
+极距	Pole pitch
+转子导条根数	Rotor bars
+额定轴功率	Rated shaft power
+额定转速	Rated speed
+额定电压	Rated voltage
+额定电流	Rated current
+额定频率	Rated frequency
+总极数	Total poles
+额定系统效率	Rated system efficiency
+额定效率	Rated efficiency
+额定输入功率	Rated input power
+额定输入有功功率	Rated active input power
+额定功率因数	Rated power factor
+机座规格	Frame size
+轴转矩	Shaft torque
+型号或关键词	Model or keyword
+额定转差率	Rated slip
+额定同步转速	Rated synchronous speed
+直流母线电压	DC bus voltage
+直流母线电流	DC bus current
+未确认	Unconfirmed
+代号	Code
+文本	Text
+枚举	Options
+牌号	Grade
+偶数	Even number
+整数	Integer
+范围不相交	No overlap
+候选	Candidates
+或	or
+机型	Model
+系列	Series
+电机类型	Motor type
+容差	Tolerance
+留组中位绝对误差	Median absolute error by held-out group
+计算书	Report
+字典	Glossary
+经验库	Empirical data
+样本库	Sample library
+可信度按证据与条件分级	Confidence reflects evidence and conditions
+不表示命中概率	It is not a probability
+硬约束取交集	Hard limits must all be met
+经验和样本留作对照	Empirical estimates and samples are shown for comparison
+小数仅作展示	Rounding is for display only
+计算使用保存的数值	Calculations use stored values
+条件估算	Conditional estimate
+转速试算	Speed estimate
+假设工况	Assumed conditions
+不代表实测能力	Actual performance may differ
+轴转矩上界	Shaft torque ceiling
+待处理	Needs review
+可信度	Confidence
+路径	Method
+来自	From
+输入	Input
+提示	Note
+演示假设	Demo assumptions
+非实测记录	Illustrative data
+请复核输入	Check inputs
+经验路径	Empirical method
+开	On
+关	Off
+样本路径	Sample method
+过约束	Overconstrained
+请检查下方校核路径	Review the checks below
+输入冗余	Redundant inputs
+已交叉核对	Cross-checked
+厂家上限与工况核对	Manufacturer limits & operating point
+下的理想空载转速	ideal no-load speed at this voltage
+仅供参考	For reference only
+未用于带载推算	Excluded from loaded estimates
+结果一览	Summary
+原始公式与参考范围	Source equations & reference ranges
+条路径	methods
+有参考值与主结果不重叠	Some reference ranges do not overlap the main result
+逐项结论	Detailed findings
+可信度与推导过程	Confidence & derivation
+公式使用标准单位	Equations use standard units
+效率与转差率按小数代入	Efficiency and slip are fractions
+每条路径内的步骤从	Step numbering for each method starts at
+开始编号	on each method
+证据适用性	Evidence applicability
+样本筛选	Sample filters
+连续量容差	Continuous variable tolerance
+含交通	Include traction
+排除交通	Exclude traction
+含论文设计	Include published designs
+排除论文设计	Exclude published designs
+对应项	Matches
+无	None
+差异与缺项	Differences & missing data
+独立计算器	Standalone calculators
+请核对输入	Check inputs
+新电机初选	Preliminary motor design
+从演示需求开始	Start from example requirements
+设计估算仅适用于所列工况和假设	Design estimates apply only to the stated conditions and assumptions
+需独立复核	Verify independently
+独立计算器和设计方案可使用不同的工作点	Calculators and designs may use different operating points
+引用输入按快照保存	Referenced inputs are saved as snapshots
+需核实测量位置及版本	Check the measurement location and revision
+当前草稿	Current draft
+未命名项目	Untitled project
+示例	Example
+文件中没有有效的	No valid
+项目	Project
+本机草稿	Local draft
+请导出保存	Export to save
+保存项目	Save project
+项目名称	Project name
+另存副本	Save a copy
+保存到本机	Save locally
+项目保存在本机	Saved on this device
+为避免清理数据时丢失项目	To avoid losing projects when clearing data
+请导出	Export a
+文件备份	file for backup
+请填写项目名称	Enter a project name
+本地存储不可写	Local storage is unavailable
+请导出项目文件	Export the project file
+已保存到我的项目	Saved to My projects
+关闭	Close
+已载入	Loaded
+个参数	parameters
+条结构样本	geometry samples
+条经验与统计记录	empirical and statistical records
+另含	plus
+种多旋翼电机绕组规格	multirotor winding options
+类电机	motor types
+个计算器	calculators
+条线规	wire sizes
+预估	Analysis
+计算器	Tools
+设计	Design
+方案	PM design
+资料	Reference
+工程工具	Engineering tools
+项目与资料	Projects & references
+使用说明	Help
+更换配色与标志	Change colors and logo
+新建项目	New project
+导入项目	Import project
+导出	Export
+换算	Convert
+节	cells
+串数无效	Invalid series count
+未参与推算	Excluded from estimates
+点击调整每节电压	Click to adjust cell voltage
+每节电压	Voltage per cell
+表示串联电芯数量	is the number of cells in series
+请按电池规格或该工况的实际单节电压换算	Use the battery specification or the measured cell voltage at this operating point
+修改后保留串数	The series count is retained
+只重算此项电压	Only this voltage is recalculated
+标称	Nominal
+满电	Full charge
+单节电压	Cell voltage
+取消	Cancel
+应用	Apply
+请填写有效的正数电压	Enter a positive voltage
+定子外圆	Stator OD
+定子内圆	Stator ID
+带载转速	Loaded speed
+对应电流	Corresponding current
+空载线电流	No-load line current
+空载线电压	No-load line voltage
+空载电枢电流	No-load armature current
+当前单位为百分数	Values are percentages
+例如	e.g.
+填	enter
+厂家标注的额定电流	Rated current specified by the manufacturer
+请另选类型	Select the correct type
+最大电流单独记录	Record maximum current separately
+额定轴输出功率与同工况直流母线输入功率之比	Rated shaft output divided by DC bus input at the same operating point
+计入驱动损耗	Includes drive losses
+百分数单位下	In percent
+额定工况下的母线直流输入功率	DC bus input power at rated conditions
+区别于轴功率	Separate from shaft power
+单位	Unit
+全部线规	All wire sizes
+按尺寸去重	Unique dimensions
+矩形槽	Rectangular slot
+默认	Default
+圆铜线	Round copper wire
+未指定	Unspecified
+下限	Lower bound
+上限	Upper bound
+选择或填写	Choose or enter
+留空	Leave blank
+星形	Star
+三角形	Delta
+双星形	Double star
+独立相	Independent phases
+切换为	Switch to
+确定值	Fixed value
+范围	Range
+单值	Single
+串数换算为估值	Converted cell voltages are estimates
+实测请用	For measurements use
+输入模式	Entry mode
+辅助输入	Assisted
+手动输入	Manual
+参数不足怎么推算	Estimating missing parameters
+灰底为公式推算	Gray denotes formula estimates
+橙色为参考范围	Orange denotes reference ranges
+点开可查依据	Click for details
+实测值优先	Measurements take priority
+灰底显示推算值	Gray fields show estimates
+可直接填入实测值	Enter measurements directly
+清空后恢复推算	Clear a field to restore its estimate
+与	and
+在显示精度内相同	match at displayed precision
+但未取整的数值不一致	but differ before rounding
+可推算	Can estimate
+为	is
+已填	Entered
+与输入相容	Consistent with inputs
+查看推导	Show derivation
+查看约束	Show constraints
+其余核对关系	Other checks
+请核对单位和工况	Verify units and operating point
+若有舍入误差	If rounding is involved
+可按读数精度填写范围	enter a range based on instrument precision
+可保留这些读数做校核	Keep these measurements for cross-checks
+无需反复填写能算出的参数	Leave derived quantities blank
+冲突路径	Conflicting methods
+推算值	Estimate
+填入实测值可校核	Enter a measurement to cross-check
+组参考	reference sets
+展开对照	Expand comparison
+假设	Assume
+极	poles
+参考	Reference
+推算	Estimated
+查看依据	Show basis
+冲突	Conflict
+反算	Back-calculate
+交叉核对相容	Consistent
+切换为确定值	Switch to a fixed value
+请选择要保留的读数	Select the reading to keep
+软件不会自动采用中点	No midpoint is chosen automatically
+保留下限	Keep lower bound
+保留上限	Keep upper bound
+重新输入	Re-enter
+转子位置	Rotor position
+已确认系列	Confirmed series
+定转子组合	Stator & rotor
+定子	Stator
+转子	Rotor
+个工作气隙面	active air gaps
+转子在外	Outer rotor
+定子在内	Inner stator
+定子在外	Outer stator
+转子在内	Inner rotor
+单边气隙	Radial air gap
+转子内径	Rotor ID
+定子外径	Stator OD
+定子内径	Stator ID
+转子外径	Rotor OD
+工况	Operating point
+驱动	Drive
+盘面	Disc
+可只填厂家上限	Manufacturer limits alone are sufficient
+估算最大转矩时请确认电流或功率类型	For maximum torque, specify the current or power definition
+电池串数选	Set the series cell count in
+持续时间用	Enter duration in
+轴转矩与电磁转矩分开填写	Record shaft and electromagnetic torque separately
+合计效率和母线参数在	Overall efficiency and bus parameters are on the
+页	tab
+表观常数与厂家	Record the apparent constant and manufacturer
+分开记录	separately
+相电阻和相电感在	Phase resistance and inductance are on the
+填工作环带的半径	Enter the active annulus radii
+气隙按单侧填写	Enter one air gap
+双面按两侧半径和平均切向应力相同估算	The double-sided model assumes identical radii and average shear stress on both faces
+铁心	Core
+轴和机壳尺寸与有效环带半径分开记录	Record shaft and housing dimensions separately from active radii
+须与电机电流定义一致	Match the motor current convention
+基波频率与母线电压分开录入	Enter fundamental frequency and bus voltage separately
+同一时刻填写推力与速度	Use thrust and velocity at the same instant
+已知质量	Given mass
+加速度和阻力也可推算推力	acceleration and drag can also determine thrust
+无阻力时填	For zero drag enter
+使用直线行程方向的单极极距	Use the single-pole pitch along the travel axis
+法向磁吸力与运动方向推力分开	Record normal attraction and axial thrust separately
+直流母线用于核算输入	The DC bus is used to calculate input
+对应的电机电流请在	Enter the corresponding motor current on the
+页填写	tab
+保持转矩用于静止通电状态	Holding torque applies to an energized stationary motor
+脉冲频率可在	Pulse frequency is on the
+采用电枢电压口径的转速常数	Use a speed constant based on armature voltage
+电枢端与励磁端参数在	Record armature and field data on the
+页分开填写	tab separately
+单相交流端参数按同一额定点填写	Use single-phase AC terminal readings at the same rated point
+起动和运行电容可在	Starting and running capacitors are on the
+页记录	tab
+关联参数	Related parameters
+定子槽数	Stator slots
+填写	Enter
+无人机等	Drones, etc.
+旧项目有	Legacy project has
+项输入未参与计算	inputs excluded
+旧字段的端口或工况需要核对	Check terminal and operating point definitions for legacy fields
+确认后请在对应输入框重新填写	Re-enter verified values in their respective fields
+同一额定点	Same rated point
+点	Click
+改填上下限	to enter bounds
+未知项留空	Leave unknowns blank
+取同一截面上的气隙侧工作面直径	Use the air-gap surface diameters at the same cross-section
+取气隙侧工作面直径	Use the air-gap surface diameter
+槽距和极距沿定子外圆计算	Slot and pole pitches use the stator OD
+槽距和极距沿定子内圆计算	Slot and pole pitches use the stator ID
+同一稳定电动工况	Same steady motoring condition
+直流母线和电机端分别记录	Record DC bus and motor terminals separately
+补充参数可参与样本匹配	Additional data can improve sample matching
+可用关系取决于机型和已知量	Applicable equations depend on motor type and known values
+已知参数	Known parameters
+优先显示	Show first
+厂家上限	Manufacturer limits
+额定工作点	Rated point
+反电势	Back EMF
+添加计算字段	Add calculation fields
+以此设计替代机	Design a replacement
+修正输入	Correct input
+复核	Review
+提高精度	Improve precision
+补测	Measure
+配套测量	Also measure
+查取原值	Retrieve original value
+优先查阅	Check first
+核对型号	Verify model
+暂无区间	No range yet
+公式	Equation
+请先核对输入错误或工况冲突	Resolve input errors and operating point conflicts
+再估算最大转矩	before estimating maximum torque
+请先处理输入和约束冲突	Resolve conflicting inputs and constraints first
+区间试算收窄	Estimated range reduction
+共影响	Affects
+项	items
+补齐后可推算	Can derive after completion
+等	etc.
+配合	with
+收起	Collapse
+全部建议与设置	All recommendations & settings
+推断目标	Target quantity
+可用条件	Available resources
+不限获取难度	Any difficulty
+仅铭牌和资料	Nameplate & documents
+可做外部观察	Visual inspection
+可做常规检测	Routine testing
+可做专项测试	Specialized testing
+测量优先级	Measurement priorities
+排序偏好	Sort by
+试算时保留原宽度	Retain this fraction of the original width
+调整单项获取难度	Set difficulty per measurement
+排序与试算方法	Scoring & trial method
+依据	Basis
+去核对	Review
+去填写	Enter value
+试算值仅用于比较测量优先级	Trial readings are only used to rank measurements
+依据中可查看假设读数	Details show assumed readings
+影响范围和每一项得分	affected values and individual scores
+按默认难度	Use default difficulty
+调整获取难度	Adjust difficulty
+可将已有记录调低	Reduce difficulty for available records
+或将不能测量的项目设为	or set inaccessible measurements to
+无法取得	Unavailable
+只影响本项目	This project only
+默认分级可在每项名称下查看	Default levels appear below each item
+获取难度	Difficulty
+恢复默认	Restore defaults
+应用设置	Apply settings
+先确认什么值得补测	Choose what to measure first
+出现冲突时优先复核输入	Resolve input conflicts first
+否则从选定目标出发	Otherwise start from the selected target
+对比公式能增加哪些结果	compare which results each equation unlocks
+测量能缩小多少范围	how much the range may shrink
+或能排除几组结构假设	or how many alternatives can be ruled out
+未知读数只能预判公式缺项	For unknown readings only missing variables are identified
+实际还须核实数值	Verify the actual values
+端口和适用条件	measurement points and applicable conditions
+模拟更精确的读数	Simulate a more accurate reading
+假设测后区间宽度保留为原来的	Assume the new interval retains
+分别在原区间低端	Recalculate at the lower end
+中央	middle
+高端重算	and upper end
+整数项试取低	For integers use low
+中	middle
+高合法值	and high valid values
+宽度缩减率	Width reduction
+新宽度	New width
+原宽度	Original width
+取有效试算的中位数	Use the median of valid trials
+偶数个取较低者	For an even count use the lower median
+试算采用快速约束传播	Trials use fast constraint propagation
+排除已检测到的冲突	Detected conflicts are excluded
+这些情景不代表测量分布或保证精度	Scenarios do not predict measurement distributions or guarantee accuracy
+权衡收益与获取难度	Balance benefit against difficulty
+排序分	Priority score
+预设收益分	Base benefit score
+难度系数	Difficulty factor
+收窄收益取最大中位缩减率并给额外受影响的目标少量加分	Use the largest median reduction and a small bonus for each additional target
+新增公式	New equations
+排除候选和精度收益取最高项	Use the highest gain from elimination or improved precision
+避免同源计分	Avoid double counting
+获取难度可以单独调整	Adjust difficulty individually
+超出可用条件的测量不参与排名	Unavailable measurements are excluded from ranking
+收窄分以	Range reduction starts at
+为起点	base points
+加上最大缩减百分数的	plus the largest percentage reduction times
+倍	times
+每多一个受益参数加	Each additional parameter adds
+分	points
+最多加	Maximum bonus
+合计封顶	Total cap
+新增公式从	New equations start at
+分起	points
+候选排除按可减少的比例计算	Candidate elimination is scored by the proportion removed
+详情见使用说明	See Help for details
+所有评分是用于排序的工程启发式规则	Scores are engineering heuristics for ranking
+评分与结果可信度	They are independent of confidence
+概率和实际费用相互独立	probability and actual cost
+收窄	Narrow
+当前范围	Current range
+假设读数	Assumed reading
+结果范围	Result range
+缩减	Reduction
+有效试算	Valid trials
+区间宽度缩减	Interval width reduction
+至	to
+测后范围试算	Estimated range after measurement
+依据当前约束范围	Based on current constraints
+连续读数试留	Continuous inputs retain
+的原宽度	of their original width
+以下均为情景假设	All scenarios below are hypothetical
+未写入项目	Project data is unchanged
+缺少足够的数值依据	Insufficient numerical evidence
+未估算收窄百分比	No range reduction estimated
+排序依据	Ranking basis
+如何获取	How to obtain
+已调整难度	Difficulty adjusted
+默认等级为	Default level
+可补齐的公式关系	Equations this completes
+实际能否求解取决于读数和工况	Solvability depends on readings and conditions
+若取得能区分分支的准确读数	If an accurate reading distinguishes alternatives
+现有	Current
+个候选中至少可排除	candidates, eliminating at least
+个	items
+优先级计算	Priority calculation
+收益	Benefit
+该分仅用于排序	For ranking only
+排序方法	Ranking method
+定位输入	Locate field
+传播已收敛	Converged
+无可行解	No feasible solution
+达到计算上限	Iteration limit reached
+等待更多参数	More inputs needed
+校核	Check
+联合约束后	After joint constraints
+查看步骤	Show steps
+联合求解	Joint solution
+传播与分支	Propagation & branches
+以本次已知量和原始公式区间为起点	Start with known values and initial equation ranges
+每一轮沿适用等式和边界双向传播	Each pass propagates equations and bounds in both directions
+离散分支排除不相容的组合	Inconsistent discrete combinations are eliminated
+下列步骤使用参数编号	Steps below use parameter IDs
+未产生额外的传播步骤	No further propagation steps
+分支排除记录	Excluded branches
+轮传播	passes
+保留	Retained
+组	sets
+保留配对	Retained pairs
+槽	slots
+参数	Parameters
+原始范围	Original range
+现有关系没有进一步收窄结果	The current equations cannot narrow results further
+可补充与当前工况对应的输入	Add inputs from the same operating point
+查看	View
+校核与出处	Checks & sources
+仍需确认	To confirm
+详情	Details
+当前没有整组候选	No complete candidate sets yet
+可输入总极数和定子槽数	Enter total poles and stator slots
+或载入	or load
+当前没有满足条件的整组候选	No complete candidate set meets the requirements
+可核对型号	Check the model
+极数	Poles
+机座及样本开关	frame and sample settings
+排除原因	Reason for exclusion
+测量建议	Suggested measurements
+联合约束	Joint constraints
+结构候选	Geometry candidates
+先选推断目标	Select a target first
+再查看还缺哪些数据	then check which inputs are missing
+需要哪项就点	Click the item you need
+已知范围可在	Check known ranges in
+中核对	for details
+槽极组合见	See slot and pole combinations in
+各组的适用条件或结果有差异	Groups differ in applicability or results
+区间不相交	Disjoint ranges
+仅分组对照	Compare groups separately
+可信度降为低	Confidence lowered to low
+样本与经验推测	Samples & empirical estimates
+仅供比较	For comparison only
+各区间独立	Ranges are independent
+不能组合成同一工作点或用作限值	Do not combine them into one operating point or treat them as limits
+可信度按证据分级	Evidence determines confidence
+未校准为概率	No probability calibration
+如何看可信度	Understanding confidence
+各项独立分级	Values are rated individually
+等级反映资料匹配程度和验证证据	Grades reflect source relevance and validation evidence
+不能解释为命中概率	They are not probabilities
+不同参数可能来自同一批样本	Several parameters may use the same samples
+请分别核对工况	Check each operating point separately
+中等	Medium
+匹配条件较完整	Good match to operating conditions
+回归经过留组验证	Regression validated on held-out groups
+或多个来源有足够相近且差异较小的样本	or sufficiently similar, consistent samples from multiple sources
+较低	Limited
+适用条件尚未全部确认	Some conditions remain unconfirmed
+或样本与验证范围受限	or samples and validation are limited
+目录回归的相对误差	Relative error of catalog regression
+超过	exceeds
+时停用该拟合	then the fit is disabled
+可用时改列同档统计	Show same-class statistics when available
+低	Low
+样本少	Few samples
+可比条件弱	Poor comparability
+离散较大	High dispersion
+关键条件靠假设	Key assumptions
+或只有设计初选经验	or preliminary design rules only
+分组不一致时各自列出	Inconsistent groups are shown separately
+不取平均	No averaging
+区间如何得到	How ranges are derived
+同类近邻取可比设计族的观测范围	Nearest neighbors use observed ranges from comparable design families
+目录统计使用分位数或端点	Catalog statistics use quantiles or endpoints
+回归使用整档功率或机座留出检验的倍率分位数	Regression uses ratio quantiles from testing on held-out power or frame groups
+和	and
+分别指第	refer to the
+和第	and
+百分位	percentiles
+不能保证新电机落在其中	New motors may lie outside the range
+额定转矩可能共享同一组转差率资料	Rated torque may use the same slip data
+经验	Empirical
+控制目录	Catalog settings
+回归和手册	regression and handbooks
+样本	Samples
+控制近邻与多旋翼电机	Nearest neighbors and multirotor motors
+只有一条样本	A single sample
+没有可比数据或输入冲突时	without comparable data or with conflicting inputs
+程序不会生造区间	cannot establish a range
+组依据	evidence sets
+分开查看	View separately
+同类近邻	Nearest neighbors
+个设计族	design families
+条	records
+端口与时长未知	Unknown terminals and duration
+分组对照	Compare groups
+有分歧	Disagreement
+多组	Multiple groups
+假设极数	Assumed pole count
+试算极数	Trial pole count
+只用于目录和手册	Used only for catalogs and handbooks
+未写入铭牌	Nameplate unchanged
+可信度说明	Confidence guide
+不参与公式计算	Excluded from equations
+点开可查样本	Click for samples
+条件与误差	conditions and errors
+其余	Other
+项推测	estimates
+可通过实测数据缩小估算范围	Use measurements to narrow the estimate
+查看补测建议	Show suggested measurements
+补充测量优先级	Measurement priorities
+目标	Target
+允许至	Available up to
+试算保留原宽度	Retained range width
+模拟低	Simulate low
+高位读数	and high readings
+按有效情景的区间宽度缩减率中位数比较	Compare the median width reduction across valid scenarios
+评分仅用于排序	Scores are for ranking only
+试算不代表实测精度	Trial results do not establish measurement accuracy
+自定义难度	Custom difficulty
+试算收窄	Estimated reduction
+多变量联合约束	Joint constraints
+传播	Propagation
+轮	passes
+保留分支	Retained branches
+排除	Excluded
+内部结构候选	Internal geometry candidates
+较高	High
+有条件	Conditional
+待核实	Unverified
+界限	Bound
+理想空载转速	Ideal no-load speed
+录入的空载转速	Entered no-load speed
+按	By
+电压估算	voltage estimate
+忽略压降和损耗	Ignores voltage drops and losses
+带载转速另算	Loaded speed is calculated separately
+轴功率上界	Shaft power ceiling
+最大轴功率	Maximum shaft power
+计算	Calculate
+另受	Also subject to
+电磁上界限制	electromagnetic limits
+固定上述条件比较转速	Compare speeds under these assumptions
+未验证转速可达性	Speed feasibility unverified
+查看所需参数	Show required inputs
+不同转速下的轴转矩上界	Shaft torque ceiling by speed
+试算	Trial
+上界	Upper bound
+违反	Violates
+超出上限	Over limit
+额定参数可留空	Ratings are optional
+请核对超限提示	Review limit warnings
+组范围	ranges
+参考范围	Reference range
+请分组查看适用条件	Check conditions for each group
+未写入输入	Inputs unchanged
+厂家标注	Manufacturer data
+等待补充已知量	Waiting for more inputs
+约束冲突	Conflicting constraints
+请展开下方校核项查看分歧	Expand the checks below for details
+条件推算	Conditional estimate
+厂家规格	Specifications
+实时推断	Live estimates
+结果	Results
+多路径	Multiple methods
+使用步骤	Procedure
+完整推导	Full derivation
+按依赖顺序显示每条路径	Each method is shown in dependency order
+公式使用内部标准单位	Equations use internal standard units
+效率和转差在公式中按小数代入	Efficiency and slip are substituted as fractions
+结果仅在所列前提成立时适用	Results apply only under the stated assumptions
+查看怎样收窄该参数	How to narrow this range
+已联合收紧	Jointly constrained
+参考有差异	Reference differs
+存在不相交的输入或公式区间	Input or equation ranges do not overlap
+参数与路径	Parameters & methods
+已按厂家上限单独核对	Manufacturer limits checked separately
+若有试验表	With a test table
+可填同一行的实测电压和电流计算输入功率	enter voltage and current from the same row to calculate input power
+已知量之间有可核对的关系	The known values allow cross-checks
+当前条件未产生新的公式结果	No additional formula results under these conditions
+请补充同一工况的已知量	Add data for the same operating point
+或查看结构与样本	or review geometry and samples
+输入校核	Input checks
+可补充完整型号	Add a complete model number
+连续推力及气隙等参数	continuous thrust and air gap
+请补充有效内外半径以试算盘面面积和等效作用半径	Enter active inner and outer radii to estimate disc area and effective radius
+可补充型号	Add the model number
+额定功率和可观察尺寸	rated power and observable dimensions
+尚无适用的结构或参考数据	No applicable geometry or reference data
+可信度怎样判断	How confidence is rated
+等级描述证据成立的条件	Grades describe when the evidence holds
+没有换算成概率	These are not probabilities
+输入误差	Input errors
+仪表校准和样本代表性仍需核实	instrument calibration and sample representativeness still need verification
+所用输入为确定值	Inputs are fixed values
+公式前提成立且没有已发现的冲突	Equation assumptions hold and no conflicts were detected
+含范围输入	Includes range inputs
+按端点传播得到保守边界	Endpoint propagation gives conservative bounds
+未假设区间内各值等概率	No uniform distribution is assumed
+来自候选极数等分支	From alternatives such as possible pole counts
+或仅能确定物理上限	or only a physical upper limit is known
+经验回归	Empirical regression
+经验公式	Empirical equation
+样本观测及依赖它们的推算	observations and derived estimates
+经验带无覆盖率保证	Empirical bands have no guaranteed coverage
+依赖发生冲突的已知项	Depends on conflicting inputs
+或有待解决的适用性提示	or unresolved applicability warnings
+输入与硬公式或多条硬路径没有交集	Inputs or hard constraints do not overlap
+软件不会求平均或覆盖输入	No averaging or overwriting of inputs
+共享输入	Shared inputs
+同族样本	related samples
+同一本手册的回归不按独立证据计票	and fits from one handbook count as related evidence
+多个参考区间若不相连	Disjoint reference ranges
+将分别列出	are listed separately
+极数等计数量只能使用其中合法的离散值	Counts such as poles must use valid discrete values
+点值容差	Point tolerance
+匹配容差	Match tolerance
+含交通对照	Include traction data
+请修正标出的输入后再核算	Correct the highlighted fields before recalculating
+项输入	inputs
+补充额定电流可求视在功率	Add rated current to derive apparent power
+若已有轴功率	If shaft power is known
+还能约束效率和功率因数的乘积	the efficiency and power factor product can also be constrained
+推断依据	Estimate details
+公式推算	Formula estimates
+结构推算	Geometry estimates
+结构与参考	Geometry & references
+相似样本	Similar samples
+补充另一条能够推算已知量的路径	Add a second way to calculate a known value
+就可以对照校核	for an independent cross-check
+填入已知值或范围	Enter known values or ranges
+查看公式结果和补测建议	to see results and suggested measurements
+选择机型并填入已知值	Select a motor type and enter known values
+公式算不出的参数可查看同类样本与经验范围	Check comparable samples and empirical ranges for missing results
+载入示例	Load example
+清空	Clear
+无匹配工具	No matching tools
+可反算的关系会自动识别未知量	Reversible equations detect the unknown automatically
+计算器与估算区分开保存输入	Calculators and analysis store separate inputs
+搜索公式或参数	Search equations or parameters
+填入示例	Use example
+从预估区选取	From analysis
+效率与功率因数填小数	Enter efficiency and power factor as fractions
+效率按所选单位输入	Enter efficiency in the selected unit
+功率因数填小数	Enter power factor as a fraction
+计算结果	Calculation results
+选取到预估区	Send to analysis
+通过	Passed
+载入绕组示例	Load winding example
+将替换当前机型的绕组参数和总极数	Replace winding data and pole count for this motor type
+保留负载	Keep load
+驱动与结构尺寸	drive and dimensions
+裸铜尺寸	Bare copper dimensions
+不含漆膜	Excludes enamel
+绕组铜线规格库	Copper wire catalog
+线规系列	Wire series
+查找尺寸或线号	Search by size or gauge
+如	e.g.
+按单股面积就近排序	Closest strand area first
+仅写入所选裸铜尺寸	Only the bare copper size changes
+已有股数保留	Strand count is retained
+到	to
+槽满率与选线	Slot fill & wire
+填写漆膜与槽绝缘厚度	Enter enamel and slot insulation thicknesses
+核算排布	Check packing
+规格依据	Specification basis
+宽	Width
+厚	Thickness
+规格	Size
+圆角	Corner radius
+直径	Diameter
+单股	Per strand
+选用	Select
+没有匹配的规格	No matching sizes
+可调整搜索或手动填写	Change the search or enter values manually
+绕组示例	Winding examples
+输入槽数	Enter slots
+总极数即可试排三相绕组	and total poles to preview a three-phase winding
+小写字母表示反绕	Lowercase denotes reverse winding
+导线与并绕	Wire & strands
+线相换算与铜耗	Line/phase conversion & copper loss
+按同一工况的有效值填写	Enter RMS values for the same operating point
+不得用母线电流代替相电流	Do not substitute bus current for phase current
+线圈与支路	Coils & paths
+按各线圈等匝	Assumes equal turns per coil
+各支路均流估算	and equal current in each path
+并绕股数在下方单独填写	Enter parallel strands separately below
+相电阻与电感	Phase resistance & inductance
+铜线规格库	Wire catalog
+相	Phase
+单层	Single layer
+双层	Double layer
+跨	Span
+槽距	slot pitches
+绕组计算	Winding calculations
+填写定子槽数与总极数	Enter stator slots and total poles
+或选一组绕组示例查看排布	or choose a winding example to preview the layout
+按机型填写已有绕组参数	Enter winding data for this motor type
+也可以先从铜线规格库选线	or start by selecting wire from the catalog
+输入并绕股数计算总截面积	Enter the number of strands to calculate total area
+打开铜线规格库	Open wire catalog
+绕组参数换算	Winding conversions
+查看计算关系	Show equations
+试排暂按	Preview assumes
+未写入设计	Design unchanged
+采用试排参数	Use preview settings
+裸铜	Bare copper
+机械	Mechanical
+试排通过	Fits
+待调整	Adjust
+已有推荐规格	Wire size recommended
+请核对槽型及绝缘输入	Check slot and insulation inputs
+槽满率	Slot fill
+查看选线	Wire selection
+导线规格	Wire size
+标称裸铜尺寸	Nominal bare copper dimensions
+绕组排布	Winding layout
+试排假设	Layout assumptions
+层	layers
+跨距	Coil pitch
+起始边序列	Starting sides
+大写正绕	Uppercase for forward
+小写反绕	Lowercase for reverse
+为单层回边槽	denotes a single-layer return slot
+基波绕组系数	Fundamental winding factor
+节距系数	Pitch factor
+分布系数	Distribution factor
+可选并联支路	Available parallel paths
+各次谐波系数	Harmonic factors
+次	order
+第	No.
+支路	paths
+支路未指定	Path count unspecified
+按等匝	Assumes equal turns
+等槽距的对称三相绕组试算	and uniform spacing in a balanced three-phase winding
+须另核支路均流	Verify current sharing
+端部空间	end-turn clearance
+绝缘	insulation
+温升及实际接线	temperature rise and connections
+比较径向永磁同步电机的直驱与减速方案	Compare direct and geared radial PMSM drives
+核对连续和峰值工况	Check continuous and peak loads
+用最大电流和	Use maximum current and
+估算最大电磁转矩	to estimate peak electromagnetic torque
+按功率核算时	When checking power
+填写负载轴连续转速作为目标转速	enter continuous load speed as target speed
+按轴向磁通永磁电机初选	Size an axial-flux PM motor
+比较不同定转子组合下的盘面负荷	Compare disc loading for different stator and rotor combinations
+按运动负载推算推力	Estimate thrust from the moving load
+机械功率与电流	mechanical power and current
+核对连续和峰值能力	Check continuous and peak capability
+根据步距角和细分数核对指令脉冲与带载能力	Check command pulses and load capability from step angle and microstepping
+按电枢电压和电机常数初选	Size from armature voltage and motor constants
+需另行核对励磁	Verify field excitation separately
+以直驱负载为起点	Start from a direct-drive load
+核对电机端供电能力与转速条件	Check motor supply and speed requirements
+按含漆尺寸试排单槽导线	Preview one slot using insulated wire sizes
+比较圆线和扁线	Compare round and rectangular wire
+更换规格会同步更新绕组设置	Changing size also updates winding settings
+按已知数据反算匝数	Derive turns from known data
+导线和电流	wire and current
+三相圆周绕组可查看分相	Three-phase circular windings show phase assignment
+绕向与谐波	winding direction and harmonics
+清空槽型	Clear slot
+清空绕组	Clear winding
+重置	Reset
+设计需求	Design requirements
+直线运动	Linear motion
+负载轴	Load shaft
+直驱初选	Direct-drive sizing
+工作点与约束	Operating point & limits
+确认绕组铜耗与连续设计点属同一工况	Confirm winding copper loss and continuous design point refer to the same operating condition
+复核时可改工作点	During review edit the operating point
+绕组和槽型	winding and slot
+带回永磁方案后重新计算	Return to PM design to recalculate
+示例参数仅供试算	Examples are for exploration
+可直接修改	Edit as needed
+传动和切向应力已填入演示假设	Transmission and shear stress use example assumptions
+可修改或删除	Edit or clear them
+各机型分别保存输入	Inputs are saved separately for each motor type
+未知项可留空	Leave unknowns blank
+请在相应页签修正冲突后再校核槽满率	Resolve conflicts in the corresponding tab before checking slot fill
+需求换算	Requirements conversion
+槽极与绕组候选	Slots, poles & winding candidates
+初选说明	Sizing notes
+约束核对	Constraint checks
+和任一电压即可估算理想空载转速	and any voltage to estimate ideal no-load speed
+也可单独填写空载试验或相绕组数据	Or enter no-load test or phase winding data alone
+填入推力和速度	Enter thrust and velocity
+或补充质量	or add mass
+加速度及阻力	acceleration and drag
+补充连续转速与转矩	Enter two of continuous speed, torque
+功率中的两项	and power
+或单独填写已知约束	or enter known limits alone
+参数字典	Parameter glossary
+结构样本	Geometry samples
+经验与统计	Empirical data & statistics
+可查询内置参数的名称	Look up parameter names
+单位和含义	units and definitions
+查询统一参数	Explore standard parameters
+设计经验和实物资料	design guidance and motor data
+来源	Source
+适用条件和公式可逐项展开	Expand each item for conditions and equations
+搜索名称	Search by name
+全部分类	All categories
+分类	Category
+找到	Found
+条记录	records
+继续显示	Show more
+字典中的推导路径	Derivations in the glossary
+字典展示关系说明	The glossary explains the relationships
+可自动求解的项目见当前计算器与预估结果	See calculators and analysis for automatically solved quantities
+冷却	Cooling
+切换版本或设备前	Before switching versions or devices
+请先导出	export a
+备份	backup
+已保存	Saved
+个项目	projects
+项已知量	known values
+打开	Open
+删除这个项目	Delete project
+还没有保存的项目	No saved projects
+点击顶部	Click the top
+即可建立第一个项目	to create your first project
+匝	turns
+未能复原带入的方案	Could not restore the linked design
+请重新核对手动输入	Check manual inputs again
+复核来源	Source design
+原工作点初算数据已失效	Estimates for the original point have expired
+需带回永磁方案复算	Return to PM design to recalculate
+将带入工作点	Transfer the operating point
+气隙	air gap
+绕组	Winding
+槽型与绝缘	slot geometry and insulation
+槽身高度已从总槽深扣除	Slot body height excludes
+槽口颈深	of slot neck depth
+将替换该机型当前复核稿	Replace the current review draft for this type
+最初的手动稿仍可恢复	The original manual draft can still be restored
+将替换该机型手动页的当前输入	Replace the current manual inputs for this type
+可用	Use
+恢复手动原稿	Restore manual draft
+找回	to recover it
+其他机型保持不变	Other motor types are unaffected
+带入新电机设计	Send to Manual design
+带入手动复核	Review manually
+已带入选中方案	Selected design imported
+可在三个页签中复核	Review it in the three tabs
+下图保留送来复核时的尺寸	The drawing retains the original dimensions
+修改后的截面在带回永磁方案时重新生成	Return to PM design to update the cross-section
+查看来源截面	Show source section
+工况或绕组已改动	Operating point or winding changed
+已移除沿用的初算值	Previous estimates removed
+请带回方案复算	Return to PM design to recalculate
+标有	Values marked
+初算	Estimate
+的数值来自所选方案	come from the selected design
+修改工况或绕组会清除未改动的估值	Changes to load or winding clear unedited estimates
+带修改回方案	Return with changes
+用手动参数生成	Generate from inputs
+查看永磁方案	View PM design
+将恢复本机型第一次带入前的手动参数	Restore settings from before the first transfer for this type
+替换本次复核修改	Replace the latest review changes
+永磁方案保持不变	PM design is unchanged
+恢复带入前草稿	Restore previous draft
+将恢复上次从手动页带入之前的永磁草稿和对照	Restore the PM draft and comparison from before the last transfer
+当前手动参数继续保留	Current manual inputs are retained
+请先核对手动参数	Check manual inputs first
+仅留在手动页的输入包括	Inputs retained only in Manual design
+还需填写	Still required
+本次没有通过初筛的组合	No combination passed the initial checks
+可进入永磁页继续修改	Continue editing in PM design
+当前永磁稿会保留一份	A copy of the current PM draft will be kept
+带修改回永磁方案	Return changes to PM design
+从手动参数生成方案	Generate from manual inputs
+本次入选	Selected
+套	designs
+保留已填的工况	Keep the operating point
+槽型和绕组条件	slot and winding settings
+查看方案	View designs
+带入并修改	Import and edit
+永磁电机	PM motor
+设计草稿	Design draft
+继续	Continue
+载入预估示例	Load analysis example
+示例将替换对应机型的预估输入	The example replaces analysis inputs for this motor type
+已编辑的设计方案和计算器保持不变	Edited designs and calculators are unchanged
+类型未确认	Type unknown
+未注明时长	Duration unspecified
+设计目标转速	Target design speed
+电驱合计效率	Overall drive efficiency
+请先选择要带入的量	Select values to transfer first
+已带入	Transferred
+选择要沿用的原机参数	Select original motor parameters to retain
+选择要带入的参数	Select parameters to transfer
+目标机型	Target motor type
+请核对工作点和电流定义	Verify operating conditions and current definitions
+设计将使用	The design will use
+只带入勾选的尺寸	Only selected dimensions are transferred
+同时带入定转子组合	Include stator and rotor configuration
+计算器与当前预估的结构不同	Calculator and analysis use different geometries
+气隙和直径未列入	Air gap and diameters omitted
+请选择匹配的电机结构	Choose a matching motor geometry
+仅在测量位置	Use only for the same measurement point
+负载及工况一致时引用	load and operating conditions
+勾选项将覆盖目标数值	Selections replace destination values
+后续编辑互不影响	Subsequent edits are independent
+电流和功率将一并带入相应的类型与时长	Current and power include their definitions and durations
+空项也会覆盖	Blank values also overwrite
+替换	Replace
+带入选中项	Transfer selected
+当前没有可带入的同类字段	No matching fields to transfer
+界限与经验值不会作为确认值带入	Limits and empirical values are excluded from confirmed inputs
+添加参数	Add parameters
+附加量仅在对应求解器支持时生效	Extra values apply only to supported solvers
+部分字段供专项计算器使用	Some fields are for specialized calculators
+按名称或代号查找	Find by name or code
+工业伺服和航模外转子可先填母线电压	For industrial servos and RC outrunners, start with bus voltage
+轴端功率	shaft power
+转速和最大外径	speed and maximum diameter
+点方案行可切换横截面	Click a row to view its cross-section
+在	in
+设为对照	Set baseline
+后改动参数看差异	then change inputs to compare
+锁定整套后清空个别固定框即可局部搜索	Lock all parameters and clear individual fields to search locally
+释放固定值时保留电流	Unlocking preserves current
+频率	frequency
+叠长上限和工艺设置	stack length limits and process settings
+示例会替换这页的条件	Examples replace the inputs on this page
+点撤销可恢复上一步	Undo restores the previous step
+截面与安装	Section & mounting
+中可比较矩形	compare rectangular
+梯形和圆底三种槽型	trapezoidal and round-bottom slots
+一字形和 V 形内埋式支持正弦 FOC 自动选型和电磁估算	Flat and V-shaped interior PM rotors support automatic sizing and electromagnetic estimates under sinusoidal FOC
+设计初筛尚未验证温升与机械强度	Initial screening does not verify temperature rise or mechanical strength
+材料与磁路	Materials & magnetics
+表贴式可录入磁钢参数	For surface magnets enter magnet properties
+粘贴铁心	paste the core
+两列或导入材料组合	columns or import a material set
+先锁定整套参数	First lock all parameters
+再应用材料或调整磁钢温度	then apply a material or change magnet temperature
+即可按相同截面和绕组比较气隙磁密	Compare air-gap flux density at fixed geometry and winding
+反电势与铜耗	back EMF and copper loss
+磁钢和绕组温度分别假设	Magnet and winding temperatures are independent assumptions
+内置材料为合成示例	Built-in materials are synthetic examples
+曲线外不外推	No extrapolation beyond the curve
+手动复核与改型	Manual review & revisions
+选中表贴方案后点	Select a surface PM design and click
+中核对工作点	check the operating point in
+绕组和槽满率	winding and slot fill
+修改后点	After editing click
+重新计算并和来源方案对照	to recalculate and compare with the original design
+也可以直接从手动页点	Alternatively in Manual design click
+两个页面的输入各自保留	The pages retain independent inputs
+确认带入时才更新对方	Updates require transfer confirmation
+每个方向保留一次恢复机会	Each direction keeps one restore point
+外观与文件	Appearance & files
+点右上角色块切换四套标志与配色	Click the top right color swatch to switch among four palettes and logos
+本机记忆	Saved locally
+永磁页的计算书列出本轮全部候选	The PM report includes all current candidates
+整机横截面与导出	The cross-section and exported
+只显示结构	show geometry only
+尺寸见设计明细	See Design details for dimensions
+项目文件同时保存各工作页的设计和对照	Project files include designs and comparisons for all pages
+建议另存项目文件备份	Export a separate project backup
+预估区只录入已知值	In analysis enter only known values
+额定参数和现场运行点分别计算	Ratings and measured operating points are calculated separately
+输入负号	For negative values
+零值或缺少前提时请看提示	zero or missing prerequisites check the prompts
+点字段右上方的	Click the field's top-right
+切换为范围	Switch to range
+填写下限和上限	Enter the lower and upper bounds
+可以粘贴	You can paste
+等区间	ranges
+数值框右侧可切换单位	Use the control on the right to change units
+点击任意结果展开依据	Click any result to show its derivation
+在预估的	In analysis open
+中记录相电阻	to record phase resistance
+相电感	phase inductance
+绕组接法	winding connection
+线圈和导线参数	coil and wire parameters
+机型不同	Motor types differ
+可用项也不同	in available fields
+中的槽数或极数可跳转修改	slot and pole counts link to their inputs
+端间电阻与相电阻分别填写	Enter terminal and phase resistance separately
+选择	Select
+可由槽极数试排三相线圈	to preview a three-phase layout from slots and poles
+点示例可查看单双层	Examples show single and double layers
+绕向	winding direction
+等电势支路和导线计算	equal-EMF paths and wire calculations
+大写表示正绕	Uppercase means forward winding
+单层的回边槽以	Single-layer return slots use
+标记	as a marker
+按各相等匝对称	Assumes balanced phases with equal turns
+同温电阻和均流支路试算	matched resistance at equal temperature and equal path currents
+线规库按裸铜尺寸计算截面	Wire area uses bare copper dimensions
+在新电机设计的同名页签填写槽身尺寸	In the corresponding Manual design tab enter slot body dimensions
+层数	layer count
+匝数	turns
+并绕股数以及单边的槽绝缘和漆膜厚度	strands, slot insulation per side and enamel thickness
+无绝缘时请明确填	If uninsulated enter
+槽楔	Slot wedge
+层间绝缘留空按	blank interlayer insulation defaults to
+计	by default
+可选填穿线所需的槽口净宽和电流密度上限	Optionally enter the clear slot opening and current density limit
+先核算理想排布	Check ideal packing first
+再按铜截面推荐	then select wire by copper area
+机械槽满率上限	Maximum mechanical fill
+是可调整的试算值	is adjustable for trial calculations
+才会修改导线	to change the wire
+投产前应按真实含漆尺寸和工艺复核	Verify actual insulated dimensions and process constraints before production
+参数不足时如何推算	Estimating missing parameters
+中点	click
+选择想知道的量	Select the target quantity
+当公式无法求解时	When equations cannot solve it
+完整版还会在	the full version also shows
+中列出可比型号范围	ranges for comparable models
+目录回归或手册初选区间	catalog regression or handbook sizing ranges
+点开每项可查看来源	Expand each item to see sources
+可信度与假设	confidence and assumptions
+控制近邻与无人机数据	Nearest neighbors and drone data
+按假设极数试算只影响目录和手册	Assumed pole counts affect only catalogs and handbooks
+橙色参考提示不会填入输入框	Orange reference values are not inserted into inputs
+也不参与公式	or used in equations
+设计带入或约束校核	design transfers or constraint checks
+没有可靠范围时可看下方补测建议	If no reliable range is available see measurement suggestions below
+已知大致范围时	If a rough range is known
+点击	click
+输入上下限	Enter bounds
+再查看	then check
+能否缩小范围	for possible reductions
+辅助输入会在空白框里用灰字显示公式推算值	Assisted entry shows formula estimates in gray in empty fields
+点击下方提示查看依据	Click the hint below for details
+可随时输入实测值核对	Enter measurements at any time to check
+手动输入模式只隐藏灰色预览	Manual entry hides only the gray previews
+保留右侧推算与校核	Estimates and checks remain on the right
+仅记录手动输入和明确带入的参数	Only manual entries and confirmed transfers are saved
+推算值不作为新的实测输入	Estimates never become new measurements
+多项输入能互相印证时显示冗余提示	A redundancy notice appears when inputs corroborate each other
+互相矛盾时请检查端口	If they conflict check measurement points
+单位及测量精度	units and measurement accuracy
+无刷机只有在确认额定电流为直流母线电流时	For brushless motors confirm rated current is DC bus current
+才和额定母线电压相乘求额定输入功率	before multiplying by rated bus voltage to obtain rated input power
+额定系统效率含驱动器	Rated system efficiency includes the drive
+开路反电势按线间基波有效值和同次试验的机械转速核算	Open-circuit back EMF uses fundamental line-to-line RMS voltage and mechanical speed from the same test
+厂家若标注相电压	If the manufacturer lists phase voltage
+峰值或其他定义	peak or another definition
+请先核实口径	verify the convention first
+与厂家	and manufacturer
+如何选择转子位置	Choosing rotor position
+径向电机可在预估和设计页选择内转子或外转子	Radial machines support inner or outer rotors in analysis and design
+橙色表示转子	Orange denotes the rotor
+藏蓝表示定子	navy denotes the stator
+内转子取定子内径与转子外径	Inner rotor uses stator ID and rotor OD
+外转子取转子内径与定子外径	Outer rotor uses rotor ID and stator OD
+取同截面的气隙侧工作面	Use air-gap surfaces at the same cross-section
+直径之差的一半是单边气隙	Half the diameter difference is the radial air gap
+只切换转子位置时	Changing only rotor position
+保留共用输入	retains shared inputs
+并分别记忆两套气隙尺寸	and stores both sets of air-gap dimensions
+旧项目沿用内转子假设	Legacy projects assume an inner rotor
+使用前请核实	Verify before use
+如何推算最大转矩	Estimating maximum torque
+无刷直流机可只填最大电流和	BLDC motors can use maximum current and
+电流类型需选	For current type select
+配套的电流	matching current
+缺少	Without
+时可按定义匹配的	use the consistently defined
+做理想估算	for an ideal estimate
+仅有最大功率时请选择功率类型	For maximum power alone select the power type
+填写带载转速求轴端上界	Enter loaded speed for a shaft torque ceiling
+母线电流不能直接乘	Do not directly multiply bus current by
+时限和工况应一致	Match durations and operating conditions
+峰值不能用作持续输出指标	Peak limits cannot establish continuous ratings
+只有厂家上限怎么办	Using manufacturer limits alone
+在无刷直流机的	For BLDC open the
+页直接填写最高电压	tab and enter maximum voltage
+最大电流或最大功率	current or power
+额定值可留空	Ratings can be blank
+按资料选择电流和功率类型	Match current and power definitions to the documentation
+两项时长各自填写	Enter both durations separately
+表示电池串数	denotes series cell count
+小写	lowercase
+表示秒	denotes seconds
+未确认端口时只记录上限	Unverified terminals allow limit recording only
+要核对实际负荷	To check actual load
+可另外录入同一试验行的母线电压和电流	enter bus voltage and current from one test row
+无刷电机与电池	Brushless motors & batteries
+知道	Use
+和电压就能估算理想空载转速	and voltage to estimate ideal no-load speed
+无需填额定转速	No rated speed required
+后填电池串数	then enter the series count
+或直接粘贴	or paste
+默认每节	Default per cell
+最高电压默认每节	Maximum voltage defaults to
+可按电芯和工况修改	Adjust for cell type and conditions
+已填电压切换单位会保留原电压	Switching units preserves the entered voltage
+遇到非整数串数请重新填写	Re-enter non-integer cell counts
+空载试验优先用实测母线电压和电流	Prefer measured bus voltage and current for no-load tests
+相电阻均取单相等效值	Use per-phase equivalent resistance
+怎样选择下一项测量	Choosing the next measurement
+里选择目标	select a target
+从	From
+调整可用的仪器条件	set available instruments
+排序偏好和单项难度	sort preference and individual difficulty
+查看预期收益	to see expected benefits
+再点	then click
+定位输入框	to locate the field
+联合约束可核查各轮收缩与排除过程	Joint constraints show range reductions and exclusions for each pass
+结构候选保留样本来源与条件假设	Geometry candidates retain sources and assumptions
+建议的读数不会自动填入	Suggested readings are not filled automatically
+怎样理解推断	Interpreting estimates
+公式按当前输入计算	Equations use current inputs
+候选和界限单独标注	Candidates and limits are labeled separately
+同一工况的公式取交集	Equations for the same operating point use the common range
+若无交集	If ranges do not overlap
+请在	open
+中检查冲突	to check conflicts
+不同路径共用的输入会列在可信度说明中	Confidence notes list inputs shared by multiple methods
+可信度是依据和适用条件的分级	Confidence grades reflect evidence and applicability
+不表示统计概率	They are not statistical probabilities
+系列回归仅用于已确认的	Series regression requires a confirmed
+和适用极数	and compatible pole count
+常规三相异步电机还可用	Standard three-phase induction motors can also use
+气隙经验式	empirical air-gap equation
+经验和样本只作参考	Empirical values and samples are for reference only
+经验带不能作为加工公差	Empirical bands are not manufacturing tolerances
+电机图标为固定图形	The motor icon is illustrative
+不表达真实槽极数或测绘尺寸	It does not show actual slot or pole counts or measured dimensions
+使用示例	Using examples
+首次展示	On first launch
+多路径区间演示	Multiple-method range example
+后即可录入自己的电机	then enter your own motor
+计算器也可以输入范围	Calculators also support ranges
+不同机型分别保留草稿	Each motor type keeps its own draft
+切回可以继续填写	Switch back to continue
+选择轴向磁通电机后可切换定转子组合	Axial flux motors support different stator and rotor arrangements
+直线电机按推力与速度计算	Linear motors use force and velocity
+初选结果需要独立校核	Verify preliminary sizing independently
+切换入口保留输入	Switching pages retains inputs
+已选字段复制为独立快照	Selected fields are copied as independent snapshots
+本机草稿会随编辑更新	The local draft updates as you edit
+保存项目生成独立记录	Saving a project creates a separate record
+桌面版和网页版分别保存数据	Desktop and web versions store data separately
+切换时请先导出	Before switching export the
+文件	file
+再到另一端导入	then import it on the other device
+支持导入	Import supports
+的项目文件	project files
+资料来源链接需要联网	Source links require an internet connection
+项目文件超出	Project file exceeds
+请选择由	Select a
+导出的	exported
+确认打开	Open
+并替换当前草稿	and replace the current draft
+已保存的项目不会被修改	Saved projects are unchanged
+读取失败	Read failed
+载入槽满率示例	Load slot fill example
+将替换当前机型的绕组	Replace this motor type's winding
+总极数及槽型参数	pole count and slot parameters
+保留其他工作点与约束	Retain other operating points and limits
+清空槽型与选线条件	Clear slot and wire selection settings
+清除槽型尺寸	Clear slot dimensions
+漆膜	enamel
+槽绝缘及筛选条件	slot insulation and filters
+保留层数	Retain layers
+股数和导线	strands and wire
+槽内排布	Slot packing
+清空绕组设置	Clear winding settings
+清空当前机型的绕组参数和总极数	Clear winding data and pole count for this type
+保留其余设计输入	Keep other design inputs
+外观已切换	Appearance changed
+本机未能记住偏好	Could not save preference locally
+新建空白项目	New blank project
+当前草稿将被替换	The current draft will be replaced
+需要保留时请先保存项目	Save the project first to keep it
+打开项目	Open project
+将替换当前草稿	Replace the current draft
+已保存的版本不受影响	Saved versions are unaffected
+删除本地项目	Delete local project
+将从本机移除这条保存记录	Remove this saved record from this device
+无法撤销	Cannot be undone
+预估输入已清空	Analysis inputs cleared
+撤销	Undo
+资料库原始记录和文献保留来源语言	Source records and publications retain their original language
+查询统一参数、设计经验和实物资料。来源、适用条件和公式可逐项展开。资料库原始记录和文献保留来源语言。	Explore parameters, design guidance and motor data. Expand items for sources, conditions and equations. Source records and publications retain their original language.
+切换整个工作台的标志和配色。本机记住偏好，工程图和校核状态的颜色保持一致。	Change the workspace logo and palette on this device. Drawing and validation colors stay the same.
+绕组设置 · 相参数与导线	Winding setup · Phase data and wire
+经验推测 · 缺额定转速与电流	Empirical estimate · Missing rated speed and current
+外转子样本 · 只有 Kv 和最高电压	Outrunner · Only Kv and maximum voltage known
+同类样本 · 仅知外径与电压	Similar samples · Only diameter and voltage known
+无刷直流 · 额定电流与反电势	BLDC · Rated current and back EMF
+外转子无刷 · 气隙与槽距	BLDC outrunner · Air gap and slot pitch
+无刷直流 · 最大转矩	BLDC · Maximum torque
+无人机无刷 · 仅有厂家上限	Drone BLDC · Manufacturer limits only
+无刷直流 · 6S 电池与空载试验	BLDC · 6S battery and no-load test
+无刷直流 · 母线与电机常数	BLDC · Bus and motor constants
+轴向磁通 · 工作面比较	Axial flux · Compare active faces
+直线电机 · 加速负载	Linear motor · Accelerating load
+先测什么 · 额定转矩	Measurement priorities · Rated torque
+残缺铭牌 · 缺转速	Incomplete nameplate · Speed unknown
+Y2 · 多路径校核	Y2 · Cross-checks
+Y2 · 三相异步	Y2 · Three-phase induction
+315 kW 残缺铭牌	315 kW incomplete nameplate
+北美 NEMA 铭牌	North American NEMA nameplate
+（偶数）	(even)
+（整数）	(integer)
+· 计算书.txt	· Report.txt
+可信度按证据与条件分级，不表示命中概率。	Confidence reflects evidence and conditions. It is not a probability.
+硬约束取交集，经验和样本留作对照。	Hard limits must all be met. Empirical estimates and samples are shown for comparison.
+小数仅作展示，计算使用保存的数值。	Rounding is for display only. Calculations use stored values.
+最大转矩 · 条件估算	Maximum torque · Conditional estimate
+转速试算（假设工况，不代表实测能力）	Speed scenarios (assumptions only, no measured performance)
+r/min　轴转矩上界	r/min · Shaft torque ceiling
+⚠ 待处理	⚠ Needs review
+· 可信度	· Confidence
+演示假设，非实测记录。请复核输入。	Demo assumptions only. Verify inputs against actual measurements.
+过约束 · 请检查下方校核路径。	Overconstrained · Review the checks below.
+输入冗余 · 已交叉核对	Redundant inputs · Cross-checked
+仅供参考，未用于带载推算。	For reference only. Excluded from loaded estimates.
+结果一览 · 原始公式与参考范围	Summary · Source equations and reference ranges
+逐项结论、可信度与推导过程	Findings, confidence and derivation
+公式使用标准单位，效率与转差率按小数代入。每条路径内的步骤从 #1 开始编号。	Equations use standard units. Enter efficiency and slip as fractions in equations. Step numbering restarts at #1 for each method.
+过约束 · 请核对输入	Overconstrained · Check inputs
+从演示需求开始，请复核输入。	Example requirements loaded. Check the inputs.
+设计估算仅适用于所列工况和假设，需独立复核。	Estimates apply only to the listed operating conditions and assumptions. Verify them independently.
+独立计算器和设计方案可使用不同的工作点。引用输入按快照保存，需核实测量位置及版本。	Calculators and designs can use different operating points. Copied inputs are snapshots. Verify measurement locations and revisions.
+永磁方案 · 当前草稿	PM design · Current draft
+· 示例	· Example
+文件中没有有效的 Motor Master 项目。	The file does not contain a valid Motor Master project.
+项目保存在本机。为避免清理数据时丢失项目，请导出 .motor.json 文件备份。	Projects are stored on this device. Export a .motor.json backup before clearing local data.
+本地存储不可写，请导出项目文件	Local storage is unavailable. Export the project file.
+个参数、	parameters,
+条结构样本、	geometry samples,
+条经验与统计记录，另含	empirical and statistical records, plus
+类电机　·	motor types ·
+个计算器　·	calculators ·
+V/节 =	V/cell =
+串数无效，未参与推算。	Invalid series cell count. Excluded from estimates.
+V/节	V/cell
+· 每节电压	· Voltage per cell
+S 表示串联电芯数量。请按电池规格或该工况的实际单节电压换算。修改后保留串数，只重算此项电压。	S is the number of cells in series. Use the specified or measured cell voltage at this operating point. Only this voltage is recalculated. The cell count stays the same.
+标称 3.7 V	Nominal 3.7 V
+满电 4.2 V	Full charge 4.2 V
+单节电压（V）	Cell voltage (V)
+（定子外圆）	(stator OD)
+（定子内圆）	(stator ID)
+Kf 对应电流	Current for Kf
+Kt 对应电流	Current for Kt
+当前单位为百分数，例如 92% 填 92。	Enter a percentage, e.g. 92 for 92%.
+厂家标注的额定电流。请另选类型，最大电流单独记录。	Enter the manufacturer's rated current and select its type. Record maximum current separately.
+额定轴输出功率与同工况直流母线输入功率之比，计入驱动损耗。百分数单位下 80% 填 80。	Rated shaft output divided by DC bus input at the same operating point, including drive losses. Enter 80 for 80% in percentage mode.
+额定工况下的母线直流输入功率，区别于轴功率。	DC bus input power at rated conditions, separate from shaft output.
+全部线规（按尺寸去重）	All wire sizes (unique dimensions)
+矩形槽（默认）	Rectangular (default)
+圆铜线（默认）	Round copper (default)
+· 切换为	· Switch to
+串数换算为估值，实测请用 V。	Cell counts give estimates. Use V for measurements.
+灰底为公式推算，橙色为参考范围。点开可查依据，实测值优先。	Gray denotes formula estimates and orange denotes reference ranges. Click for details. Measurements take priority.
+灰底显示推算值，可直接填入实测值。清空后恢复推算。	Gray fields show estimates. Enter a measured value to override an estimate or clear the field to restore it.
+在显示精度内相同，但未取整的数值不一致。	match at displayed precision but differ before rounding.
+，已填	, entered
+，与输入相容。	, consistent with inputs.
+请核对单位和工况。若有舍入误差，可按读数精度填写范围。	Verify units and operating conditions. For rounded readings, enter a range based on the measurement precision.
+可保留这些读数做校核，无需反复填写能算出的参数。	Retain these readings for cross-checks. Derived values can stay blank.
+。填入实测值可校核。	. Enter a measurement to cross-check.
+组参考 · 展开对照	reference sets · Compare
+极 ·	poles ·
+推算 · 查看依据	Estimate · Show basis
+冲突 · 反算	Conflict · Back-calculated
+请选择要保留的读数。软件不会自动采用中点。	Choose a reading to retain. The midpoint is never selected automatically.
+转子在外，定子在内	Outer rotor, inner stator
+定子在外，转子在内	Outer stator, inner rotor
+单边气隙 = （	Radial air gap = (
+转子内径 − 定子外径	rotor ID − stator OD
+定子内径 − 转子外径	stator ID − rotor OD
+可只填厂家上限。估算最大转矩时请确认电流或功率类型。电池串数选 S，持续时间用 s。	Manufacturer limits alone are sufficient. For maximum torque, specify the current or power type. Use S for cells in series and s for seconds.
+轴转矩与电磁转矩分开填写。带载转速、合计效率和母线参数在“驱动”页。	Enter shaft and electromagnetic torque separately. See Drive for loaded speed, overall efficiency and bus data.
+表观常数与厂家 Kv 分开记录。相电阻和相电感在“绕组设置”页。	Record the apparent constant separately from the manufacturer's Kv. See Winding settings for phase resistance and inductance.
+填工作环带的半径，气隙按单侧填写。双面按两侧半径和平均切向应力相同估算。	Enter the active annulus radii and the gap on one side. The two-sided model assumes identical radii and average shear stress on both faces.
+铁心、轴和机壳尺寸与有效环带半径分开记录。	Record core, shaft and housing dimensions separately from the active annulus radii.
+Kt 须与电机电流定义一致。基波频率与母线电压分开录入。	Match Kt to the motor current convention. Enter fundamental frequency and bus voltage separately.
+同一时刻填写推力与速度。已知质量、加速度和阻力也可推算推力，无阻力时填 0。	Enter simultaneous thrust and velocity readings. Thrust can also be derived from mass, acceleration and drag. Use 0 for no drag.
+使用直线行程方向的单极极距，法向磁吸力与运动方向推力分开。	Use single-pole pitch along the direction of travel. Record normal attraction and axial thrust separately.
+直流母线用于核算输入。Kf 对应的电机电流请在“工况”页填写。	The DC bus is used to calculate input. Enter the motor current corresponding to Kf on the Operating point tab.
+保持转矩用于静止通电状态。脉冲频率可在“运行”页填写。	Holding torque applies when stationary and energized. Enter pulse frequency on the Operation tab.
+采用电枢电压口径的转速常数。电枢端与励磁端参数在“运行”页分开填写。	Use a speed constant based on armature voltage. Enter armature and field data separately on the Operation tab.
+单相交流端参数按同一额定点填写。起动和运行电容可在“更多”页记录。	Use single-phase AC readings at the same rated point. Enter starting and running capacitance on the More tab.
+旧字段的端口或工况需要核对。确认后请在对应输入框重新填写。	Verify the terminal or operating point of legacy values, then re-enter them in the appropriate fields.
+同一额定点。点“单值”改填上下限，未知项留空。	Use one rated point. Click Single to enter bounds. Leave unknowns blank.
+取气隙侧工作面直径。槽距和极距沿定子外圆计算。	Use air-gap surface diameters. Slot and pole pitches use the stator OD.
+取气隙侧工作面直径。槽距和极距沿定子内圆计算。	Use air-gap surface diameters. Slot and pole pitches use the stator ID.
+同一稳定电动工况。直流母线和电机端分别记录。	Use one steady motoring condition. Record DC bus and motor terminals separately.
+反电势 Ke	Back EMF constant Ke
+请先核对输入错误或工况冲突，再估算最大转矩。	Resolve input errors or operating point conflicts before estimating maximum torque.
+，共影响	, affecting
+试算值仅用于比较测量优先级。依据中可查看假设读数、影响范围和每一项得分。	Trial values are only used to rank measurements. Click Basis to see assumptions, affected quantities and scores.
+可将已有记录调低，或将不能测量的项目设为“无法取得”。只影响本项目。默认分级可在每项名称下查看。	Lower the difficulty for available readings or mark inaccessible items as Unavailable. This applies to the current project only. Default levels appear below each item.
+· 默认	· Default
+1　先确认什么值得补测	1  Choose what to measure first
+出现冲突时优先复核输入。否则从选定目标出发，对比公式能增加哪些结果、测量能缩小多少范围，或能排除几组结构假设。未知读数只能预判公式缺项，实际还须核实数值、端口和适用条件。	Resolve conflicting inputs first. For the target quantity, compare the results each equation unlocks, the possible range reduction and the number of alternatives eliminated. Unknown readings can identify missing terms only. Verify the actual values, measurement points and applicable conditions.
+2　模拟更精确的读数	2  Simulate more accurate readings
+%，分别在原区间低端、中央、高端重算。整数项试取低、中、高合法值。宽度缩减率 = 1 − 新宽度 / 原宽度。取有效试算的中位数，偶数个取较低者。试算采用快速约束传播，排除已检测到的冲突。这些情景不代表测量分布或保证精度。	%. Repeat at the lower end, middle and upper end of the initial range. Use valid integers for discrete quantities. Width reduction = 1 − new width / original width. Take the median of valid trials, using the lower median for an even count. Fast constraint propagation eliminates detected conflicts. These scenarios do not predict a measurement distribution or guarantee accuracy.
+3　权衡收益与获取难度	3  Balance benefit against difficulty
+排序分 = 预设收益分 ÷ 难度系数。收窄收益取最大中位缩减率并给额外受影响的目标少量加分。新增公式、排除候选和精度收益取最高项，避免同源计分。获取难度可以单独调整，超出可用条件的测量不参与排名。	Priority = base benefit ÷ difficulty. Range benefit uses the largest median reduction with a small bonus for additional targets. Only the highest gain from added equations, eliminated candidates or improved precision counts. Adjust difficulty per measurement. Items beyond available resources are excluded.
+收窄分以 12 为起点，加上最大缩减百分数的 0.77 倍。每多一个受益参数加 3 分，最多加 12 分，合计封顶 92 分。新增公式从 44 分起，候选排除按可减少的比例计算。详情见使用说明。	Range reduction starts at 12 points plus 0.77 times the largest percentage reduction. Add 3 points per additional parameter, up to 12 extra points and a total of 92. New equations start at 44 points. Elimination scores depend on the fraction of candidates removed. See Help.
+所有评分是用于排序的工程启发式规则。评分与结果可信度、概率和实际费用相互独立。	Scores are engineering heuristics used only for ranking. They do not measure confidence, probability or cost.
+，区间宽度缩减	, width reduction
+，连续读数试留	, continuous readings retain
+% 的原宽度。以下均为情景假设，未写入项目。	% of the original width. The scenarios below do not change project data.
+缺少足够的数值依据，未估算收窄百分比。	Insufficient data to estimate the percentage reduction.
+· 排序依据	· Ranking basis
+已调整难度，默认等级为	Difficulty adjusted. Default level
+。实际能否求解取决于读数和工况。	. Solvability depends on readings and operating conditions.
+若取得能区分分支的准确读数，现有	An accurate reading distinguishing branches could reduce the current
+÷ 难度系数	÷ difficulty
+分。该分仅用于排序。	points. This score is for ranking only.
+联合求解 · 传播与分支	Joint solution · Propagation and branches
+以本次已知量和原始公式区间为起点。每一轮沿适用等式和边界双向传播，离散分支排除不相容的组合。下列步骤使用参数编号。	Starting from known values and initial equation ranges, each pass propagates applicable equations and bounds in both directions. Discrete branches eliminate incompatible combinations. Steps below use parameter IDs.
+· 保留	· Retained
+现有关系没有进一步收窄结果。可补充与当前工况对应的输入。	These equations cannot narrow the result further. Add inputs for the same operating point.
+当前没有整组候选。可输入总极数和定子槽数，或载入“槽极组合筛选”示例。	No complete candidate sets yet. Enter total poles and stator slots or load the Slot and pole selection example.
+当前没有满足条件的整组候选。可核对型号、极数、机座及样本开关。	No complete set meets the conditions. Check the model, pole count, frame and sample settings.
+排除原因 ·	Excluded because ·
+先选推断目标，再查看还缺哪些数据。需要哪项就点“去填写”。已知范围可在“联合约束”中核对，槽极组合见“结构候选”。	Select a target and review missing data. Click Enter value to fill a field. See Joint constraints for known ranges and Geometry candidates for slot and pole combinations.
+各组的适用条件或结果有差异，区间不相交。仅分组对照，可信度降为低。	Conditions or results differ and ranges do not overlap. Compare groups separately. Confidence is low.
+仅供比较。各区间独立，不能组合成同一工作点或用作限值。可信度按证据分级，未校准为概率。	For comparison only. Ranges are independent. Do not combine them into one operating point or use them as limits. Confidence reflects evidence, not statistical probability.
+各项独立分级。等级反映资料匹配程度和验证证据，不能解释为命中概率。不同参数可能来自同一批样本，请分别核对工况。	Each item is rated independently for source relevance and validation evidence. Grades do not express probability. Several parameters may share the same samples. Check operating conditions separately.
+匹配条件较完整，回归经过留组验证，或多个来源有足够相近且差异较小的样本。	Well-matched conditions with regression tested on held-out groups, or consistent samples from multiple sources.
+适用条件尚未全部确认，或样本与验证范围受限。目录回归的相对误差 P90 超过 30% 时停用该拟合，可用时改列同档统计。	Unconfirmed conditions or limited sample and validation coverage. Catalog fits are disabled if the 90th percentile relative error exceeds 30%. Same-class statistics are shown when available.
+样本少、可比条件弱、离散较大、关键条件靠假设，或只有设计初选经验。分组不一致时各自列出，不取平均。	Few comparable samples, high dispersion, assumptions about key conditions or only preliminary design rules. Inconsistent groups are shown separately without averaging.
+同类近邻取可比设计族的观测范围。目录统计使用分位数或端点。回归使用整档功率或机座留出检验的倍率分位数。P10 和 P90 分别指第 10 和第 90 百分位，不能保证新电机落在其中。额定转速、额定转矩可能共享同一组转差率资料。	Nearest neighbors use observations from comparable design families. Catalog statistics use quantiles or endpoints. Regression uses ratio quantiles from held-out power or frame classes. P10 and P90 are the 10th and 90th percentiles. New motors may lie outside this range. Rated speed and torque may share slip data.
+“经验”控制目录、回归和手册，“样本”控制近邻与多旋翼电机。只有一条样本、没有可比数据或输入冲突时，程序不会生造区间。	Empirical controls catalog, regression and handbook data. Samples controls nearest neighbors and multirotor motors. No range is shown for a single sample, missing comparable data or conflicting inputs.
+组依据 · 分开查看	evidence sets · View separately
+· 假设	· Assumed
+· 端口与时长未知	· Terminals and duration unknown
+只用于目录和手册，未写入铭牌。	Used for catalogs and handbooks only. The nameplate is unchanged.
+仅供参考，不参与公式计算。点开可查样本、条件与误差。	For reference only. Excluded from formula calculations. Click for samples, conditions and errors.
+排序分 = 预设收益分 / 难度系数。模拟低、中、高位读数，按有效情景的区间宽度缩减率中位数比较。评分仅用于排序，试算不代表实测精度。	Priority = base benefit / difficulty. Trials use low, middle and high readings and compare the median width reduction of valid scenarios. Scores are for ranking only. Trials do not establish measurement accuracy.
+轮　保留分支	passes · Retained branches
+按 Kv × 电压估算，忽略压降和损耗。带载转速另算。	Estimated from Kv × voltage, ignoring voltage drops and losses. Loaded speed is calculated separately.
+，轴功率上界	, shaft power ceiling
+）计算	) calculated
+，另受	, also limited by
+N·m 电磁上界限制	N·m electromagnetic ceiling
+。固定上述条件比较转速，未验证转速可达性。	. Compare speeds under the same conditions. Speed feasibility remains unverified.
+不同转速下的轴转矩上界 · 试算	Shaft torque ceiling by speed · Trial
+· 请核对超限提示	· Review limit warnings
+· 条件估算	· Conditional estimate
+·　可信度	· Confidence
+仅供参考，未写入输入	For reference only. Inputs unchanged.
+·　厂家标注	· Manufacturer data
+· 完整推导	· Full derivation
+按依赖顺序显示每条路径。公式使用内部标准单位，效率和转差在公式中按小数代入。结果仅在所列前提成立时适用。	Each method appears in dependency order. Equations use standard units with efficiency and slip as fractions. Results apply only under the stated assumptions.
+· 已联合收紧	· Jointly constrained
+· 参考有差异	· Reference differs
+已按厂家上限单独核对。若有试验表，可填同一行的实测电压和电流计算输入功率。	Manufacturer limits checked separately. To calculate input power, enter measured voltage and current from the same test row.
+当前条件未产生新的公式结果。请补充同一工况的已知量	No further results under these conditions. Add inputs from the same operating point
+，或查看结构与样本。	or review geometry and samples.
+可补充完整型号、连续推力及气隙等参数。	Add the full model number, continuous thrust and air gap.
+可补充型号、额定功率和可观察尺寸。	Add model number, rated power and observable dimensions.
+等级描述证据成立的条件，没有换算成概率。输入误差、仪表校准和样本代表性仍需核实。	Grades reflect the conditions under which evidence applies. Verify input errors, instrument calibration and how representative the samples are.
+所用输入为确定值，公式前提成立且没有已发现的冲突。	Inputs are fixed, equation assumptions hold and no conflicts were detected.
+含范围输入。按端点传播得到保守边界，未假设区间内各值等概率。	Includes range inputs. Endpoint propagation gives conservative bounds without assuming a uniform distribution.
+来自候选极数等分支，或仅能确定物理上限。	Based on alternatives such as pole count or limited to an upper physical bound.
+经验回归、经验公式、样本观测及依赖它们的推算。经验带无覆盖率保证。	Fits, empirical equations, sample observations and estimates based on them. Empirical bands do not guarantee coverage.
+依赖发生冲突的已知项，或有待解决的适用性提示。	Depends on conflicting inputs or unresolved applicability warnings.
+输入与硬公式或多条硬路径没有交集。软件不会求平均或覆盖输入。	Inputs and hard constraints do not overlap. The software preserves inputs without averaging them.
+共享输入、同族样本、同一本手册的回归不按独立证据计票。多个参考区间若不相连，将分别列出。极数等计数量只能使用其中合法的离散值。	Shared inputs, related samples and fits from one handbook do not count as independent evidence. Disjoint reference ranges are listed separately. Counts such as pole count require valid discrete values.
+补充额定电流可求视在功率。若已有轴功率，还能约束效率和功率因数的乘积。	Enter rated current to derive apparent power. With shaft power, this also constrains efficiency times power factor.
+补充另一条能够推算已知量的路径，就可以对照校核。	Add another way to derive a known value to cross-check it.
+填入已知值或范围，查看公式结果和补测建议。	Enter known values or ranges to see results and suggested measurements.
+选择机型并填入已知值。公式算不出的参数可查看同类样本与经验范围。	Select a motor type and enter known values. Check similar samples and empirical ranges for quantities the equations cannot determine.
+可反算的关系会自动识别未知量。计算器与估算区分开保存输入。	Reversible equations detect the unknown automatically. Calculators and analysis store inputs separately.
+效率按所选单位输入，功率因数填小数	Use the selected unit for efficiency and a decimal fraction for power factor
+12 槽 14 极	12 slots, 14 poles
+12 槽 10 极	12 slots, 10 poles
+36 槽 4 极	36 slots, 4 poles
+将替换当前机型的绕组参数和总极数。保留负载、驱动与结构尺寸。	Replace the winding settings and total poles for this motor type. Load, drive and geometry are retained.
+裸铜尺寸 · 不含漆膜	Bare copper dimensions · No enamel
+如 0.8、20 或 4×1.6	e.g. 0.8, 20 or 4×1.6
+仅写入所选裸铜尺寸，已有股数保留。到“槽满率与选线”填写漆膜与槽绝缘厚度，核算排布。	Only bare conductor dimensions change. Strand count stays the same. Check packing in Slot fill & wire after entering enamel and slot insulation thickness.
+宽 × 厚	Width × thickness
+圆角 mm	Radius (mm)
+直径 mm	Diameter (mm)
+单股 mm²	Strand (mm²)
+没有匹配的规格，可调整搜索或手动填写。	No matching wire sizes. Adjust the search or enter the size manually.
+输入槽数、总极数即可试排三相绕组。小写字母表示反绕。	Enter slots and total poles to preview a three-phase layout. Lowercase means reverse winding.
+按同一工况的有效值填写。不得用母线电流代替相电流。	Enter RMS values from the same operating point. Do not substitute bus current for phase current.
+按各线圈等匝、各支路均流估算。并绕股数在下方单独填写。	Assumes equal turns per coil and equal current in each path. Enter parallel strands separately below.
+填写定子槽数与总极数，或选一组绕组示例查看排布。	Enter stator slots and total poles or choose a winding example to preview the layout.
+也可以先从铜线规格库选线，输入并绕股数计算总截面积。	Alternatively, select wire from the catalog and enter parallel strands to calculate the total area.
+，未写入设计。	. Design unchanged.
+% · 机械	% · Mechanical
+，标称裸铜尺寸	, nominal bare copper dimensions
+层　跨距	layers · Coil pitch
+大写正绕，小写反绕，- 为单层回边槽。	Uppercase is forward, lowercase reverse. A dash marks a single-layer return slot.
+（支路未指定）	(parallel paths unspecified)
+按等匝、等槽距的对称三相绕组试算。须另核支路均流、端部空间、绝缘、温升及实际接线。	Assumes a balanced three-phase winding with equal turns and uniform spacing. Verify current sharing, end-turn clearance, insulation, temperature rise and connections separately.
+比较径向永磁同步电机的直驱与减速方案，核对连续和峰值工况。	Compare direct and geared radial PMSM drives at continuous and peak loads.
+用最大电流和 Kt 估算最大电磁转矩。按功率核算时，填写负载轴连续转速作为目标转速。	Estimate peak electromagnetic torque using maximum current and Kt. For power checks, use continuous load shaft speed as the target.
+按轴向磁通永磁电机初选，比较不同定转子组合下的盘面负荷。	Size an axial-flux PM motor and compare disc loading for different stator and rotor arrangements.
+按运动负载推算推力、机械功率与电流，核对连续和峰值能力。	Estimate thrust, mechanical power and current from the moving load. Check continuous and peak capability.
+按电枢电压和电机常数初选，需另行核对励磁。	Size from armature voltage and motor constants. Verify field excitation separately.
+以直驱负载为起点，核对电机端供电能力与转速条件。	For a direct drive, check supply and speed requirements at the motor terminals.
+按含漆尺寸试排单槽导线，比较圆线和扁线。更换规格会同步更新绕组设置。	Compare round and rectangular wire packing using insulated dimensions. Selecting wire updates winding settings.
+按已知数据反算匝数、导线和电流。三相圆周绕组可查看分相、绕向与谐波。	Derive turns, wire size and current from known data. View phase assignment, winding direction and harmonics for three-phase circular windings.
+复核时可改工作点、绕组和槽型，带回永磁方案后重新计算。	Edit the operating point, winding or slot geometry. Return to PM design to recalculate.
+示例参数仅供试算，可直接修改。	Try editing these example inputs.
+传动和切向应力已填入演示假设，可修改或删除。	Transmission and shear stress use example assumptions. Edit or clear them as needed.
+各机型分别保存输入。未知项可留空。	Inputs are stored separately for each motor type. Leave unknowns blank.
+填 Kv 和任一电压即可估算理想空载转速。也可单独填写空载试验或相绕组数据。	Enter Kv and any voltage to estimate ideal no-load speed. Alternatively, enter no-load test or phase winding data alone.
+填入推力和速度，或补充质量、加速度及阻力。	Enter thrust and velocity or supply mass, acceleration and drag.
+补充连续转速与转矩、功率中的两项，或单独填写已知约束。	Enter any two of continuous speed, torque and power, or enter known constraints only.
+可查询内置参数的名称、代号、单位和含义。	Look up parameter names, symbols, units and definitions.
+查询统一参数、设计经验和实物资料。来源、适用条件和公式可逐项展开。	Explore parameters, design guidance and motor data. Expand items for sources, conditions and equations.
+搜索名称、代号、型号或关键词	Search by name, symbol, model or keyword
+字典展示关系说明。可自动求解的项目见当前计算器与预估结果。	The glossary explains relationships. See calculators and analysis results for equations solved automatically.
+项目保存在本机。切换版本或设备前，请先导出 JSON 备份。	Projects are saved on this device. Export a JSON backup before changing versions or devices.
+项已知量 ·	known values ·
+还没有保存的项目。点击顶部“保存项目”即可建立第一个项目。	No saved projects. Click Save project at the top to create your first project.
+未能复原带入的方案，请重新核对手动输入。	Could not restore the linked design. Check manual inputs again.
+原工作点初算数据已失效，需带回永磁方案复算。	Original estimates have expired. Return to PM design to recalculate.
+将带入工作点、气隙、绕组、槽型与绝缘。槽身高度已从总槽深扣除 0.8 mm 槽口颈深。	Transfer the operating point, air gap, winding, slot geometry and insulation. Slot body height excludes 0.8 mm of slot neck depth.
+将替换该机型当前复核稿。最初的手动稿仍可恢复。	This replaces the current review draft for this type. You can still restore the original manual draft.
+将替换该机型手动页的当前输入，可用“恢复手动原稿”找回。其他机型保持不变。	This replaces the current manual inputs for this type. Click Restore manual draft to recover them. Other motor types are unaffected.
+已带入选中方案，可在三个页签中复核	Design imported. Review it in the three tabs.
+下图保留送来复核时的尺寸。修改后的截面在带回永磁方案时重新生成。	This drawing preserves the original dimensions. Return to PM design to regenerate the cross-section after editing.
+工况或绕组已改动。已移除沿用的初算值，请带回方案复算。	Operating point or winding changed. Previous estimates removed. Return to PM design to recalculate.
+标有“初算”的数值来自所选方案，修改工况或绕组会清除未改动的估值。	Values marked Estimate come from the selected design. Editing load or winding clears unedited estimates.
+将恢复本机型第一次带入前的手动参数，替换本次复核修改。永磁方案保持不变。	Restore inputs from before the first transfer for this type and replace the latest review changes. PM design is unchanged.
+将恢复上次从手动页带入之前的永磁草稿和对照。当前手动参数继续保留。	Restore the PM draft and comparison from before the last manual transfer. Current manual inputs are retained.
+当前永磁稿会保留一份，可用“恢复带入前草稿”找回。	The current PM draft will be retained. Click Restore previous draft to recover it.
+套 ·	designs ·
+保留已填的工况、槽型和绕组条件	Keep the operating point, slot and winding settings
+永磁电机 · 设计草稿	PM motor · Design draft
+示例将替换对应机型的预估输入。已编辑的设计方案和计算器保持不变。	This example replaces analysis inputs for the corresponding motor type. Designs and calculators are unchanged.
+带载转速 → 设计目标转速	Loaded speed → Target speed
+直流至机械效率 → 电驱合计效率	DC-to-shaft efficiency → Overall drive efficiency
+，只带入勾选的尺寸。	, using only selected dimensions.
+同时带入定转子组合“	Include the stator and rotor configuration “
+计算器与当前预估的结构不同，气隙和直径未列入。请选择匹配的电机结构。	Calculator and analysis geometries differ. Air gap and diameters are omitted. Choose a matching motor geometry.
+仅在测量位置、负载及工况一致时引用。	Transfer only when measurement location, load and operating conditions match.
+勾选项将覆盖目标数值，后续编辑互不影响。	Selected values replace the destination inputs. Subsequent edits are independent.
+电流和功率将一并带入相应的类型与时长，空项也会覆盖。	Current and power include their definitions and durations. Empty fields also replace destination values.
+当前没有可带入的同类字段。候选、界限与经验值不会作为确认值带入。	No matching fields available. Candidates, limits and empirical estimates cannot be transferred as confirmed inputs.
+附加量仅在对应求解器支持时生效。部分字段供专项计算器使用。	Additional parameters apply only to supported solvers. Some fields are for specialized calculators.
+工业伺服和航模外转子可先填母线电压、轴端功率、转速和最大外径。点方案行可切换横截面，在“设为对照”后改动参数看差异。锁定整套后清空个别固定框即可局部搜索。释放固定值时保留电流、频率、叠长上限和工艺设置。示例会替换这页的条件，点撤销可恢复上一步。在“截面与安装”中可比较矩形、梯形和圆底三种槽型。一字形和 V 形内埋式支持正弦 FOC 自动选型和电磁估算。设计初筛尚未验证温升与机械强度。	For an industrial servo or RC outrunner, start with bus voltage, shaft power, speed and maximum diameter. Select a row to view the cross-section. Click Set baseline before changing inputs to compare results. Lock all parameters and clear individual fields to refine the search. Unlocking preserves current, frequency and stack length limits and manufacturing settings. Examples replace current inputs. Click Undo to restore them. Section & mounting offers rectangular, trapezoidal and round-bottom slots. Flat and V-shaped interior PM rotors support automatic sizing and electromagnetic estimates under sinusoidal FOC. Initial screening does not verify temperature rise or mechanical strength.
+表贴式可录入磁钢参数，粘贴铁心 B、H 两列或导入材料组合。先锁定整套参数，再应用材料或调整磁钢温度，即可按相同截面和绕组比较气隙磁密、反电势与铜耗。磁钢和绕组温度分别假设。内置材料为合成示例，曲线外不外推。	For surface PM motors, enter magnet properties and paste B and H columns for core steel, or import a material set. Lock all parameters before applying materials or changing magnet temperature. This keeps the same geometry and winding for comparisons of air-gap flux density, back EMF and copper loss. Magnet and winding temperatures are independent assumptions. The example is synthetic. The solver never extrapolates beyond the curve.
+选中表贴方案后点“带入手动复核”，在“新电机设计”中核对工作点、绕组和槽满率。修改后点“带修改回方案”重新计算并和来源方案对照。也可以直接从手动页点“用手动参数生成”。两个页面的输入各自保留，确认带入时才更新对方。每个方向保留一次恢复机会。	Select a surface PM design and click Review manually to check its operating point, winding and slot fill in Manual design. Click Return with changes to recalculate and compare with the original. You can also click Generate from inputs in Manual design. Both pages retain their inputs until you confirm a transfer. One restore point is kept in each direction.
+点右上角色块切换四套标志与配色，本机记忆。永磁页的计算书列出本轮全部候选，整机横截面与导出 SVG 只显示结构，尺寸见设计明细。项目文件同时保存各工作页的设计和对照。建议另存项目文件备份。	Click the color swatch at the top right to choose one of four palettes and logos. The choice is saved locally. The PM report includes all current candidates. The cross-section and exported SVG show geometry only. See Design details for dimensions. Project files retain designs and comparisons across pages. Export a separate backup.
+预估区只录入已知值。额定参数和现场运行点分别计算，输入负号、零值或缺少前提时请看提示。点字段右上方的“单值”切换为范围，填写下限和上限。可以粘贴 5.4~5.6 等区间。数值框右侧可切换单位。点击任意结果展开依据。	Enter only known data in Motor analysis. Ratings and measured operating points are calculated separately. Check prompts for negative values, zero or missing prerequisites. Click Single at the top right of a field to enter bounds, or paste a range such as 5.4~5.6. Change units on the right of the field. Click a result to view its derivation.
+在预估的“绕组设置”中记录相电阻、相电感、绕组接法、线圈和导线参数。机型不同，可用项也不同。点“关联参数”中的槽数或极数可跳转修改。端间电阻与相电阻分别填写。选择“新电机设计 → 绕组设置”，可由槽极数试排三相线圈。点示例可查看单双层、跨距、绕向、等电势支路和导线计算。大写表示正绕，小写反绕，单层的回边槽以 - 标记。按各相等匝对称、同温电阻和均流支路试算。线规库按裸铜尺寸计算截面。	Use Winding settings in Motor analysis for phase resistance and inductance, connection, coil and wire data. Available fields depend on the motor type. Click slots or poles in Related parameters to edit them. Enter terminal and phase resistance separately. In Manual design → Winding settings, enter slots and poles to preview a three-phase layout. Examples show layers, coil pitch, winding directions, equal-EMF paths and conductor sizing. Uppercase is forward, lowercase reverse. A dash marks a single-layer return slot. Estimates assume balanced turns, resistance at equal temperatures and equal current sharing. The wire catalog uses bare copper area.
+在新电机设计的同名页签填写槽身尺寸、层数、匝数、并绕股数以及单边的槽绝缘和漆膜厚度。无绝缘时请明确填 0。槽楔、层间绝缘留空按 0 计。可选填穿线所需的槽口净宽和电流密度上限。先核算理想排布，再按铜截面推荐。机械槽满率上限 80% 是可调整的试算值。点“选用”才会修改导线。投产前应按真实含漆尺寸和工艺复核。	On the corresponding Manual design tab, enter slot body dimensions, layers, turns, parallel strands, insulation per side and enamel thickness. Enter 0 for no insulation. Empty wedge and interlayer fields default to 0. Clear slot opening and current density limit are optional. The solver first checks ideal packing and then recommends wire by copper area. The 80% mechanical fill limit is adjustable. Click Select to change wire. Verify actual insulated dimensions and process tolerances before production.
+在“现有电机预估”中点“参数不足怎么推算”，选择想知道的量。当公式无法求解时，完整版还会在“样本与经验推测”中列出可比型号范围、目录回归或手册初选区间。点开每项可查看来源、可信度与假设。“经验”控制目录、回归和手册，“样本”控制近邻与无人机数据。按假设极数试算只影响目录和手册。橙色参考提示不会填入输入框，也不参与公式、设计带入或约束校核。没有可靠范围时可看下方补测建议。已知大致范围时，点击“单值”输入上下限，再查看“联合约束”能否缩小范围。	In Motor analysis click Estimating missing parameters and choose the target. If equations cannot solve it, the full version shows comparable models, catalog regression or handbook sizing ranges in Samples & empirical estimates. Expand each for sources, confidence and assumptions. Empirical controls catalogs, regression and handbooks. Samples controls nearest neighbors and drone data. Assumed pole counts affect only catalog and handbook data. Orange references are excluded from inputs, equations, design transfers and constraints. If no reliable range is available, check measurement suggestions. For a rough range, click Single to enter bounds, then check Joint constraints for possible reductions.
+辅助输入会在空白框里用灰字显示公式推算值。点击下方提示查看依据，可随时输入实测值核对，清空后恢复推算。手动输入模式只隐藏灰色预览，保留右侧推算与校核。仅记录手动输入和明确带入的参数，推算值不作为新的实测输入。多项输入能互相印证时显示冗余提示，互相矛盾时请检查端口、工况、单位及测量精度。	Assisted entry shows formula estimates in gray in blank fields. Click a hint for details. Enter measurements to cross-check, or clear the field to restore the estimate. Manual entry hides gray previews but keeps estimates and checks visible on the right. Only entered and explicitly transferred values are recorded. Estimates do not become new measurements. Redundancy means several inputs corroborate each other. For conflicts, verify measurement points, conditions, units and precision.
+无刷机只有在确认额定电流为直流母线电流时，才和额定母线电压相乘求额定输入功率。额定系统效率含驱动器。开路反电势按线间基波有效值和同次试验的机械转速核算。厂家若标注相电压、峰值或其他定义，请先核实口径。Ke 与厂家 Kv 分开记录。	For a brushless motor, multiply rated current by rated bus voltage only after confirming it is DC bus current. Rated system efficiency includes the drive. Open-circuit back EMF uses fundamental line-to-line RMS voltage and mechanical speed from one test. Verify manufacturer conventions for phase voltage, peak values or other definitions. Record Ke separately from manufacturer Kv.
+径向电机可在预估和设计页选择内转子或外转子。橙色表示转子，藏蓝表示定子。内转子取定子内径与转子外径，外转子取转子内径与定子外径。取同截面的气隙侧工作面，直径之差的一半是单边气隙。只切换转子位置时，保留共用输入，并分别记忆两套气隙尺寸。旧项目沿用内转子假设，使用前请核实。	In Motor analysis and Manual design choose an inner or outer rotor for radial motors. Orange denotes rotor and navy denotes stator. For an inner rotor use stator ID and rotor OD. For an outer rotor use rotor ID and stator OD. Measure the air-gap surfaces at the same section. The radial gap is half the diameter difference. Switching rotor position retains common inputs and stores both air-gap geometries separately. Verify the inner rotor assumption for legacy projects.
+无刷直流机可只填最大电流和 Kt，电流类型需选“与 Kt 配套的电流”。缺少 Kt 时可按定义匹配的 Kv 做理想估算。仅有最大功率时请选择功率类型，填写带载转速求轴端上界。母线电流不能直接乘 Kt。时限和工况应一致，峰值不能用作持续输出指标。	For BLDC, enter maximum current and Kt using the current convention matching Kt. If Kt is missing, an equivalent Kv convention can supply an ideal estimate. With maximum power only, select the power type and enter loaded speed for a shaft torque ceiling. Do not multiply bus current directly by Kt. Match durations and conditions. Peak values cannot establish continuous ratings.
+在无刷直流机的“驱动”页直接填写最高电压、最大电流或最大功率。额定值可留空。按资料选择电流和功率类型，两项时长各自填写。单位 S 表示电池串数，小写 s 表示秒。未确认端口时只记录上限。要核对实际负荷，可另外录入同一试验行的母线电压和电流。	Enter maximum voltage, current or power on the BLDC Drive tab. Ratings are optional. Select current and power definitions from the documentation and enter durations separately. S denotes cells in series and s denotes seconds. If terminals are unconfirmed only limits are recorded. To check actual load, enter bus voltage and current from the same test row.
+知道 Kv 和电压就能估算理想空载转速。无需填额定转速。选择 S 后填电池串数，或直接粘贴 6S。默认每节 3.7 V，最高电压默认每节 4.2 V。点击 V/节 可按电芯和工况修改。已填电压切换单位会保留原电压，遇到非整数串数请重新填写。空载试验优先用实测母线电压和电流。相电感、相电阻均取单相等效值。	Kv and voltage determine ideal no-load speed without a rated speed. Choose S and enter series cells or paste 6S. Defaults are 3.7 V per cell and 4.2 V per cell for maximum voltage. Click V/cell to adjust. Switching units preserves the entered voltage. Re-enter any non-integer series count. Prefer measured bus voltage and current for no-load tests. Use per-phase equivalent resistance and inductance.
+在“测量建议”里选择目标，从“全部建议与设置”调整可用的仪器条件、排序偏好和单项难度。点击“依据”查看预期收益，再点“去填写”定位输入框。联合约束可核查各轮收缩与排除过程。结构候选保留样本来源与条件假设，建议的读数不会自动填入。	Select a target in Suggested measurements. Use All recommendations & settings to set available instruments, sort preference and difficulty per measurement. Click Basis for expected benefits, then Enter value to locate the field. Joint constraints shows reductions and exclusions for each pass. Geometry candidates retain sources and assumptions. Suggested readings are never entered automatically.
+公式按当前输入计算，候选和界限单独标注。同一工况的公式取交集。若无交集，请在“输入校核”中检查冲突。不同路径共用的输入会列在可信度说明中。可信度是依据和适用条件的分级，不表示统计概率。	Equations use current inputs. Candidates and bounds are labeled separately. Equations for the same operating point use their common range. If ranges do not overlap, review Input checks. Confidence notes list shared inputs. Grades reflect evidence and applicable conditions without assigning statistical probabilities.
+系列回归仅用于已确认的 Y2、Y2-E 和适用极数。常规三相异步电机还可用 50 Hz 气隙经验式。经验和样本只作参考。经验带不能作为加工公差。	Series regression requires a confirmed Y2 or Y2-E series and compatible pole count. Standard three-phase induction motors can also use the 50 Hz empirical air-gap equation. Empirical data and samples are for reference only. Empirical bands are unsuitable as manufacturing tolerances.
+电机图标为固定图形，不表达真实槽极数或测绘尺寸。	The motor icon is illustrative. It does not represent measured geometry or actual slot and pole counts.
+首次展示 Y2 多路径区间演示，非实测记录。点击“清空”后即可录入自己的电机。计算器也可以输入范围。不同机型分别保留草稿，切回可以继续填写。选择轴向磁通电机后可切换定转子组合。直线电机按推力与速度计算，初选结果需要独立校核。	The initial Y2 example demonstrates multiple methods with ranges. Click Clear to enter your motor data. Calculators also accept ranges. Each motor type keeps a separate draft. Axial flux motors support multiple stator and rotor arrangements. Linear motors use thrust and velocity. Verify preliminary designs independently.
+切换入口保留输入。已选字段复制为独立快照。本机草稿会随编辑更新，保存项目生成独立记录。桌面版和网页版分别保存数据，切换时请先导出 .motor.json 文件，再到另一端导入。支持导入 v0.1 至 v0.13 和 v1.0.0 的项目文件。资料来源链接需要联网。	Switching pages preserves inputs. Transferred fields are independent snapshots. The local draft updates as you edit. Saving creates a separate record. Desktop and web versions store data separately. Export a .motor.json file before switching, then import it on the other device. Legacy projects from v0.1 through v0.13 and v1.0.0 are supported. Source links require internet access.
+·　字典	· Glossary
+·　经验	· Empirical
+·　样本	· Samples
+无刷直流 · 气隙与槽距 · 示例	BLDC · Air gap and slot pitch · Example
+项目文件超出 2 MB。	Project file exceeds 2 MB.
+请选择由 Motor Master 导出的 .motor.json 文件。	Choose a .motor.json file exported by Motor Master.
+确认打开“	Open “
+”并替换当前草稿？已保存的项目不会被修改。	” and replace the current draft? Saved projects are unchanged.
+将替换当前机型的绕组、总极数及槽型参数，保留其他工作点与约束。	Replace the winding, pole count and slot geometry for this motor type. Retain other operating points and constraints.
+清除槽型尺寸、漆膜、槽绝缘及筛选条件，保留层数、匝数、股数和导线。	Clear slot dimensions, enamel, slot insulation and filters. Retain layers, turns, strands and wire.
+· 槽内排布.svg	· Slot packing.svg
+清空当前机型的绕组参数和总极数，保留其余设计输入。	Clear winding data and pole count for this motor type. Retain other design inputs.
+· 绕组排布.svg	· Winding layout.svg
+外观已切换，本机未能记住偏好。	Appearance changed. The preference could not be saved.
+当前草稿将被替换。需要保留时请先保存项目。	This replaces the current draft. Save the project first to keep it.
+将替换当前草稿，已保存的版本不受影响。	This replaces the current draft. Saved versions are unaffected.
+将从本机移除这条保存记录，无法撤销。	This permanently removes the saved record from this device.

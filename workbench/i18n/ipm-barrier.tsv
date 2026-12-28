@@ -1,0 +1,36 @@
+# Rectangular end barriers and magnet translation
+内端磁障长度	Inner barrier length
+外端磁障长度	Outer barrier length
+磁钢向外偏移	Outward magnet shift
+实际内端磁障	Effective inner barrier
+实际外端磁障	Effective outer barrier
+请检查 V 形内端、外端磁障长度与磁钢偏移量。	Check both V-pocket barrier lengths and the magnet shift.
+磁钢偏移超出磁槽。向外偏移不能超过外端磁障，向内不能超过内端磁障。	Magnet shift exceeds the pocket. Keep the outward or inward shift within the available barrier length at that end.
+两端磁障占满磁槽，请缩短磁障或增大磁极覆盖率。	No magnet fits in the pocket. Shorten the barriers or increase pole coverage.
+内转子，单层对称内埋磁钢，沿厚度方向平行充磁。三相 Y 接双层绕组，正弦 FOC。外磁桥厚按磁槽外角到转子外圆的最薄处计算。	Single-layer inner rotor with symmetric magnets magnetized through the thickness. Three-phase, two-layer Y winding with sinusoidal FOC. The outer bridge is the shortest distance from the pocket corner to the rotor surface.
+以基波稳态磁路估算磁桥漏磁与凸极效应。退磁、温升和转子强度需独立校核。	The steady-state fundamental circuit estimates bridge leakage and saliency. Verify demagnetization, heating and rotor strength separately.
+磁极覆盖率限定磁槽外形。初筛将两端空气磁导并联，磁钢偏移引起的局部差异请用二维有限元复核。	Pole coverage sets the pocket envelope. Screening treats end air permeances in parallel. Check the local effects of magnet shift in 2D FEM.
+磁障长度沿磁钢长边量取，留空为零。磁槽尺寸不变时，增加磁障会缩短磁钢。正偏移将磁钢移向外磁桥，负偏移移向中柱。	Measure barriers along the magnet. Blank means zero. Longer barriers shorten the magnet in a fixed pocket. A positive shift moves it toward the outer bridge, a negative one toward the center post.
+# V end shapes and second layer
+磁障端壁斜角	Barrier wall angle
+磁桥圆角半径	Bridge fillet radius
+V 形层间距	V layer spacing
+双层 V 形内埋	Double V-IPM
+最窄中柱宽度	Minimum center post width
+外层磁钢单片宽度	Outer magnet width per piece
+内层磁钢单片宽度	Inner magnet width per piece
+请检查磁障端壁斜角和圆角半径。	Check the barrier wall angle and fillet radius.
+请先设置内端或外端磁障长度。	Set at least one barrier length first.
+斜壁或圆角超出磁障，请增大磁障长度或减小斜角和半径。	The angled wall or fillet does not fit. Increase the barrier length or reduce the angle or radius.
+请检查 V 形层间距。	Check the V layer spacing.
+磁障曲线分段无效。	Invalid barrier curve resolution.
+第二层磁槽与轴干涉或槽宽不足，请调整层间距、磁钢厚度或 V 形夹角。	The inner pocket touches the shaft or is too narrow. Adjust layer spacing, magnet thickness or V angle.
+斜角从垂直于磁钢长边的端壁量起，向轴侧收窄。靠气隙侧可加圆角。层间距留空或填零为单层，正值为双层 V 形磁槽之间的法向铁心厚度。	The angle tilts the end wall from a right angle to the magnet edge, narrowing the barrier toward the shaft. The fillet rounds the corner facing the air gap. Leave spacing blank or zero for one layer. A positive value sets the normal iron thickness between the two V pockets.
+内转子，对称内埋磁钢沿厚度方向平行充磁。三相 Y 接双层绕组，正弦 FOC。外磁桥厚限定磁槽包络与转子外圆的最小距离。	Symmetric inner-rotor magnets are magnetized through their thickness. The three-phase, two-layer Y winding uses sinusoidal FOC. Outer bridge thickness sets the minimum clearance between the pocket envelope and the rotor surface.
+双层 V 形共用夹角、磁极覆盖率、磁钢厚度和端部参数。初筛将两层磁势串联，层间漏磁和局部饱和需用二维有限元复核。	Both V layers share the angle, pole coverage, magnet thickness and end settings. Screening places the two magnetic sources in series. Check interlayer leakage and local saturation with 2D FEM.
+斜壁和圆角在原磁槽内切出。初筛按实际最小桥厚和磁障面积估算磁导。	The angled walls and fillets stay inside the pocket envelope. Screening estimates permeance using the actual minimum bridge thickness and barrier area.
+名义外磁桥厚	Nominal outer bridge
+名义中柱宽度	Nominal center post width
+极弧 / 名义桥厚 / 夹角	Arc / nominal bridge / angle
+磁极覆盖率 / 最薄桥厚	Pole coverage / min. bridge
+已有四台单层电机的误差统计不适用于此结构。请用二维有限元复核，并与同几何工况的试验或仿真对照。	Error statistics for four single-layer machines do not cover this rotor. Check it with 2D FEM and compare against tests or simulations with matching geometry and load.

@@ -1,0 +1,20 @@
+{
+  "name": "motor-master",
+  "version": "1.1.0-beta.7",
+  "private": true,
+  "description": "Offline motor design workbench for PMSM, BLDC, induction and synchronous reluctance machines",
+  "license": "GPL-3.0-only",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node workbench/build.cjs && node workbench/release/examples.cjs",
+    "test": "node tools/test.cjs smoke",
+    "test:all": "node tools/test.cjs all",
+    "test:experiments": "node workbench/test-experimental-materials.cjs && node workbench/test-hefmag-data.cjs && node workbench/test-open-experiments.cjs && node workbench/test-experiment-pack.cjs && node tools/check-experiment-matrix.cjs",
+    "test:materials": "node tools/check-material-matrix.cjs && node tools/check-modelica-matrix.cjs",
+    "build:materials": "node workbench/material-pack.cjs --build",
+    "test:ui": "node tools/test.cjs ui",
+    "verify": "node tools/verify.cjs"
+  }
+}

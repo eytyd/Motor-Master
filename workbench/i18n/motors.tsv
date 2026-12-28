@@ -1,0 +1,1642 @@
+快速初算	Quick estimate
+铁心	Core
+曲线	curve
+矩形槽	Rectangular
+梯形槽	Trapezoidal
+圆底槽	Round bottom
+比较三种槽型	Compare slot types
+轴端功率	Shaft power
+轴端转矩	Shaft torque
+正弦	Sinusoidal
+六步	Six-step
+比较两种驱动	Compare drives
+内转子	Inner rotor
+外转子	Outer rotor
+比较内外转子	Compare rotor positions
+表贴式	Surface-mounted
+内埋	Interior PM
+一字形	Flat
+形	shape
+含壳体余量	With housing allowance
+无框	Frameless
+裸机	Bare motor
+综合取舍	Balanced
+低铜耗	Low copper loss
+短叠长	Short stack
+电压余量	Voltage margin
+假设磁钢温度	Assumed magnet temp.
+转子背铁厚度	Rotor back iron
+定子轭厚度	Stator yoke thickness
+槽身底宽	Slot base width
+槽楔占高	Wedge height
+带载最低母线	Min. loaded bus voltage
+电机轴限速	Motor speed limit
+转子工作直径上限	Max. rotor air-gap diameter
+带载母线	Loaded DC bus
+带载转速	Loaded speed
+最大外径	Max. outer diameter
+相电流有效值上限	Max. RMS phase current
+母线平均限流	Avg. bus current limit
+基波上限	Max. fundamental freq.
+叠长上限	Max. stack length
+定子槽数	Stator slots
+槽	slots
+总极数	Pole count
+极	poles
+每线圈匝数	Turns per coil
+匝	turns
+每相并联支路	Parallel paths per phase
+路	paths
+每匝并绕股数	Strands per turn
+股	strands
+单股裸径	Bare wire diameter
+线圈跨距	Coil span
+铁心最大外径	Max. core OD
+定子气隙圆直径	Stator air-gap diameter
+轴	Shaft
+支座直径	support diameter
+中心通孔直径	Through-bore diameter
+单边气隙	Radial air gap
+磁钢厚度	Magnet thickness
+磁极覆盖率	Pole arc ratio
+有效叠长	Active stack length
+槽深	Slot depth
+含槽口	incl. opening
+槽身宽度	Slot body width
+槽口净宽	Clear opening width
+外磁桥厚	Outer bridge thickness
+内侧间距	Inner spacing
+形夹角	included angle
+工作温度下剩磁	Br at operating temp.
+假设绕组温度	Assumed winding temp.
+电流密度上限	Max. current density
+机械槽满率上限	Max. mechanical fill
+单边漆厚	Enamel per side
+单边槽绝缘	Slot liner per side
+层间绝缘	Layer insulation
+可用电压比例	Voltage utilization
+逆变器效率	Inverter efficiency
+其余电机损耗	Other motor losses
+无效	Invalid
+未知的设计选项	Unknown design option
+请填写	Enter
+应在	must be in
+范围内	range
+取整数	integer only
+转矩与转速换算的功率超出本模板的试算范围	Power derived from torque and speed is outside this template's range
+最低母线电压不能超过带载母线电压	Minimum bus voltage cannot exceed the loaded bus voltage
+三相对称绕组的槽数须为	For balanced three-phase windings the slot count must be divisible by
+的整数倍	as a whole number
+请填偶数个总极数	Enter an even pole count
+通孔直径必须小于轴或支座直径	The through bore must be smaller than the shaft or support
+固定叠长超过叠长上限	Locked stack length exceeds the limit
+目标转速超过电机轴限速	Target speed exceeds the shaft speed limit of
+固定铁心外径超过允许外径	Locked core OD exceeds the allowed diameter
+内埋截面目前只支持内转子	Interior PM sections currently require an inner rotor
+母线供电不足	Insufficient bus power
+按所填损耗和驱动效率	Given the losses and drive efficiency
+在	at
+时未计铜耗已需	the current before copper losses is already
+极在目标转速需	poles at target speed require
+超过	exceeds
+若保留极数	For this pole count
+转速至多	the maximum speed is
+转子气隙侧工作直径超限	Air-gap rotor diameter exceeds its limit
+轴径	Shaft diameter
+气隙圆与外径不相容	air-gap and outer diameters are incompatible
+转子背铁与轴空间冲突	Rotor back iron overlaps the shaft
+定子轭与轴空间冲突	stator yoke and shaft do not fit
+槽身尺寸超出模板范围	Slot body dimensions are outside the template range
+初估齿或轭磁密超过模板筛选值	Estimated tooth or yoke flux density exceeds the screening limit
+电流密度超限	Current density exceeds limit
+工作点不适用	Invalid operating point
+铁心外径加两侧装配余量超过最大外径	Core OD plus both assembly clearances exceeds maximum OD
+基波频率超限	Fundamental frequency exceeds limit
+基波绕组系数低于自动筛选值	Fundamental winding factor is below the screening threshold
+叠长超限	Stack length exceeds limit
+反电势已超过可用电压	Back EMF exceeds available voltage
+净槽面积	Net slot area
+槽口或试排不满足	opening or wire placement check failed
+请提供电机参数和工作点	Provide motor parameters and an operating point
+请选择正弦	Select sinusoidal
+或	or
+六步换相	six-step commutation
+带载转速须大于零	Loaded speed must be positive
+零速保持须给定转矩	A holding torque is required at zero speed
+请填写正的轴输出功率	Enter a positive shaft output power
+带载母线电压须大于零	Loaded bus voltage must be positive
+总极数须为正偶数	Pole count must be positive and even
+反电势常数	Back EMF constant
+须大于零	must be positive
+并与驱动方式匹配	and match the selected drive
+热态相电阻须为非负数	Hot phase resistance cannot be negative
+单位	Unit
+交轴电感须为非负数	q-axis inductance cannot be negative
+可用电压比例须大于	Voltage utilization must exceed
+且不超过	and cannot exceed
+逆变器效率须大于	Inverter efficiency must exceed
+等效轴侧附加损耗须为非负数	Equivalent additional shaft losses cannot be negative
+相电流有效值上限须为非负数	RMS phase current limit cannot be negative
+母线平均电流上限须为非负数	Average bus current limit cannot be negative
+基波频率上限须为非负数	Fundamental frequency limit cannot be negative
+工作点超出计算范围	Operating point outside calculation range
+请核对单位和数值	Check units and values
+缺少交轴电感	Missing q-axis inductance
+无法确定带载电压和余量	Loaded voltage and margin are unknown
+相电流超限	Phase current exceeds limit
+母线电流超限	Bus current exceeds limit
+驱动电压超限	Drive voltage exceeds limit
+开路磁路仅适用于内转子或外转子的径向表贴式永磁机	The open-circuit model requires a radial surface PM machine with an inner or outer rotor
+三相磁路的槽数须为正的	For three phases the slot count must be a positive multiple of
+的倍数	multiple
+气隙圆	Air-gap diameter
+气隙	Air gap
+磁钢	Magnet
+齿和轭尺寸须为正数	tooth and yoke dimensions must be positive
+极弧覆盖率须在	Pole coverage must be between
+至	to
+之间	inclusive
+工作温度下剩磁和磁体回复相对磁导率须为正数	Operating remanence and relative recoil permeability must be positive
+曲线至少需两组	curve requires at least two pairs of
+从原点起两列均须严格递增	Both columns must increase strictly from zero
+气隙圆内的齿轭或磁钢与背铁径向尺寸相冲突	The teeth and yoke or the magnets and back iron exceed the radial space available
+开路磁路计算超出数值范围	Open-circuit magnetic calculation out of range
+请核对长度	Check lengths
+磁性参数和单位	magnetic properties and units
+开路磁路所需的齿或轭磁密超出铁心	Open-circuit tooth or yoke flux density is outside the core
+曲线范围	curve range
+未作外推	No extrapolation
+开路磁路的磁势平衡未收敛	Open-circuit MMF balance did not converge
+请核对	Check
+曲线斜率和单位	curve slope and units
+选用本机材料组合	Choose a local material set
+保存到本机	Save locally
+删除	Delete
+导入文件	Import file
+导出组合	Export set
+取消	Cancel
+确认	Confirm
+磁体参数	Magnet properties
+合成示例	Synthetic example
+无对应真实牌号	No actual grade
+载入示例	Load example
+组合名称	Set name
+来源说明	Source
+记录磁体和铁心的资料来源	Record magnet and core data sources
+版本或测量条件	version or test conditions
+剩磁	Remanence
+温度系数	Temp. coefficient
+回复相对磁导率	Recoil permeability
+磁体温度	Magnet temp.
+温度修正剩磁	Adjusted Br
+铁心磁化曲线	Core magnetization curve
+查看低场段	Low-field view
+和	and
+两列数据	two columns
+可粘贴或导入	Paste or import
+先	first
+后	then
+从原点起逐行递增	Increase from zero in both columns
+超出曲线范围不外推	No extrapolation beyond the curve
+组合	Set
+仅含材料	contains materials only
+磁体温度随设计保存	Magnet temperature is saved with the design
+使用快速模型	Use quick model
+应用并重算	Apply and recalculate
+磁化曲线	Magnetization curve
+横轴磁场强度	horizontal axis field strength
+纵轴磁通密度	vertical axis flux density
+磁体与铁心材料	Magnet and core materials
+校正两列数据后显示曲线	Correct both columns to display the curve
+查看全曲线	Full curve
+点	points
+低场段	low field
+材料库格式错误	Invalid library format
+材料库内容错误	Invalid library data
+本机材料	Local materials
+本机材料库不可用	Local library unavailable
+本机材料已变动	Local materials changed
+请重新核对后操作	Review before continuing
+已从本机删除	Deleted locally
+当前编辑内容仍保留	Edits retained in this dialog
+已保存到本机	Saved locally
+本机材料库写入失败	Could not save to local library
+请检查存储空间或导出组合文件	Check available storage or export the material set
+覆盖	Overwrite
+确定	Confirm
+本机的	local
+吗	now
+正在读取材料文件	Reading material file
+请选择不超过	Select a file up to
+的文件	in size
+未导入	Import failed
+已载入材料组合	Material set loaded
+磁体温度沿用当前设计	The current magnet temperature was retained
+已替换铁心曲线	Core curve replaced
+请核对磁体参数	Check magnet properties
+名称及来源	name and source
+文件读取失败	Could not read file
+请检查文件和编码	Check the file and encoding
+导出失败	Export failed
+请检查文件保存位置	Check the destination
+无法读取本机材料库	Cannot read local library
+仍可导入和导出组合文件	You can still import and export material sets
+表贴永磁演示组合	Surface PM example
+合成	synthetic
+手工构造的磁体参数与铁心磁化曲线	Synthetic magnet parameters and core magnetization curve
+仅供演示	For demonstration only
+请提供铁心	Provide core
+曲线的两列数据	curve data in two columns
+曲线最多支持	curve supports up to
+个数据点	points
+第	No.
+行	row
+请按	Use
+的顺序填写两列	column order
+两列均须填写有限数值	Both columns must contain finite numbers
+单位分别为	with units of
+须在	must be between
+首个数据点须为原点	The first point must be the origin
+两列都须严格递增	Both columns must increase strictly
+不能重复或回退	No duplicate or decreasing values
+曲线至少需要原点和一个正值点	curve requires the origin and at least one positive point
+请提供单个材料组合	Supply a single material set
+个字符的单行材料组合名称	characters for the single-line set name
+个字符的材料来源说明	characters for the material source
+剩磁线性温度系数	Linear Br temp. coefficient
+磁体回复相对磁导率	Relative recoil permeability
+温度修正后的剩磁超出	Adjusted remanence is outside
+请核对磁体温度与系数单位	Check magnet temperature and coefficient units
+磁场强度	Field strength
+磁通密度	Flux density
+磁感应强度	Magnetic induction
+磁密	Flux density
+文本须为不超过	text must use up to
+个字符的两列数据	characters in two columns
+行超过	row exceeds
+个数据点上限	point limit
+材料	Material
+须为不超过	must contain up to
+个字符的文本	characters of text
+格式错误	Invalid format
+请检查文件内容	Check the file contents
+请选择径向永磁同步或无刷直流电机	Select a radial PMSM or BLDC motor
+需在手动页选定一个数值	requires a single value on the manual design page
+不能将范围自动取中点	The midpoint of a range is not selected automatically
+按表贴	Assuming surface magnets
+三相	Three-phase
+接	connection
+双层圆线和直驱试算	double-layer round wire and direct drive
+请在永磁页补充最大外径	Enter maximum OD in PM Design
+并核对磁路及工艺假设	and check magnetic and manufacturing assumptions
+沿用带入复核时的铁心外径	Retain the core OD from the review
+叠长和安装条件	stack length and mounting conditions
+手动页已清空的可选尺寸和绕组参数重新搜索	Cleared optional dimensions and winding parameters will be optimized again
+减速传动的负载轴工况不能直接用作电机轴工况	Load shaft conditions after gearing cannot directly represent motor shaft conditions
+本次只使用直驱路线	Only direct drive is considered here
+减速器参数留在手动设计	Gearbox settings stay in Manual Design
+当前生成器只支持三相	The generator currently supports only three phases
+双层圆线和自动分相	double-layer round wire and automatic phasing
+不会替换已有接法或自定义绕组	Existing connections and custom windings will not be overwritten
+此处需要正向电动工况	A forward motoring point is required
+零速保持和制动需另行计算	Holding and braking require separate calculations
+连续转矩	Continuous torque
+功率与转速不一致	power and speed are inconsistent
+请确定两项	Specify two values
+清空第三项	clear the third
+请补全带载母线的上下限并核对顺序	Complete and check both limits of the loaded bus voltage range
+已给转子工作直径	Rotor air-gap diameter provided
+请再提供定子气隙圆直径或单边气隙	Also enter the stator air-gap diameter or radial gap
+定转子工作直径与气隙不一致	Rotor and stator diameters are inconsistent with the gap
+已清空的必填工艺项使用模板默认值	Cleared mandatory process fields use template defaults
+相电流	Phase current
+热态相电阻	Hot phase resistance
+反电势和损耗由新方案重新计算	back EMF and losses will be recalculated for the new design
+手动页的实测值和专项约束仍保存在原页	Measured values and specific constraints remain on the manual page
+一字形和	Flat and
+形内埋磁钢仅支持内转子	interior magnets require an inner rotor
+内埋式总极数须为	Interior PM pole count must be an even number in
+的偶数	even
+请核对定子内径	Check the stator bore
+轴径与轴孔	shaft diameter and bore
+外磁桥厚度须大于零	Outer bridge thickness must be positive
+内埋磁钢的极弧系数须大于	Interior magnet pole arc ratio must exceed
+且小于	and be less than
+相邻极之间须留出铁心	Leave iron between adjacent poles
+形夹角须大于	included angle must exceed
+形两片磁钢之间的中间磁桥宽度须大于零	central bridge width between the magnets must be positive
+轴与外磁桥之间的径向空间不足	Insufficient radial clearance between shaft and outer bridge
+请减小轴径	Reduce shaft diameter
+磁桥厚度或磁钢厚度	bridge or magnet thickness
+形磁钢超出极弧包络	magnet exceeds the pole arc envelope
+请增大夹角或减小极弧系数	Increase the angle or decrease the pole arc ratio
+请核对磁钢的尺寸和极弧范围	Check magnet dimensions and pole arc
+一字形磁钢与轴干涉	Flat magnet intersects the shaft
+请减小极弧系数	Reduce the pole arc ratio
+轴径或磁钢厚度	shaft diameter or magnet thickness
+中间磁桥与磁钢厚度占满了	Center bridge and magnet thickness occupy the entire
+形极宽	pole width
+请减小中间磁桥宽度	Reduce center bridge width
+增大夹角或极弧系数	increase angle or pole arc ratio
+形磁钢内端与轴干涉	magnet inner tips overlap the shaft
+请确认开槽定子的内外转子位置	Check rotor position relative to the slotted stator
+请选择矩形槽	Choose rectangular
+梯形槽或圆底槽	trapezoidal or round-bottom slots
+定子槽数须为	Stator slot count must be
+的整数	integer
+开槽尺寸要求轴径小于定子气隙圆	Shaft diameter must be less than stator air-gap diameter
+气隙圆小于铁心外径	which must be smaller than core OD
+槽深必须大于槽口颈深	Slot depth must exceed neck depth
+槽身上宽和槽底宽必须为正数	Slot top and base widths must be positive
+圆底槽的槽深扣除	Round-bottom slot depth less the
+槽口颈深后	neck depth
+不得小于槽宽的一半	cannot be less than half the slot width
+槽楔高度应非负且小于扣除槽口颈深后的槽身高度	Wedge height must be nonnegative and below slot depth minus neck depth
+槽口净宽应在零与槽身上宽之间	Slot opening must be between zero and the slot top width
+槽口净宽达到或超过气隙圆上的槽距弦长	Opening reaches or exceeds the slot pitch chord at the air gap
+槽深和定子轭厚超过气隙圆至轴或支座之间的径向空间	Slot and yoke exceed radial clearance from the gap to the shaft or hub
+槽肩	Slot shoulder
+圆底槽圆弧	Slot bottom arc
+槽底	Slot base
+达到或越过相邻槽的齿距边界	touches or crosses the neighboring slot boundary
+达到或越过定子气隙圆	touches or crosses the stator air-gap circle
+达到或越过铁心外径	touches or crosses the core OD
+形内埋	interior PM
+一字形内埋	Flat IPM
+表贴	Surface PM
+永磁电机横截面	PM motor cross section
+请选择已通过工作点初筛的表贴永磁方案	Select a surface PM design that passed the operating point checks
+候选的工况	Operating conditions
+几何或绕组参数不完整	geometry or winding data are incomplete
+请重新生成方案	Generate designs again
+候选与当前工作点不一致	The candidate does not match the current operating point
+按直驱带入轴端	Transfer direct-drive shaft
+转矩	Torque
+功率	Power
+转速及带载直流母线	speed and loaded DC bus
+电压范围	voltage range
+电压	Voltage
+保留原方案	Original design retained
+后续修改各自独立	Further edits are independent
+相电流有效值	RMS phase current
+热态相电阻和母线至轴端合计效率均为初算值	hot phase resistance and DC-to-shaft efficiency are preliminary estimates
+修改工况或绕组后需重新核对	Recheck after changing the operating point or winding
+磁钢按	Magnet temperature
+计算	Calculate
+开路磁通来自铁心	Open-circuit flux uses the core
+材料和温度随复核来源保存	Materials and temperature are saved with the review
+带回永磁方案时沿用	and reused on return to PM Design
+转子工作面直径上限	Max. rotor air-gap diameter
+线间基波	Line-to-line fundamental
+和平均切向应力均为初算值	and average tangential stress are estimates
+应力按轴端转矩	Stress is inferred from shaft torque
+转子工作直径和	rotor diameter and
+叠长反算	stack length
+允许负荷仍需验证	Allowable loading still needs verification
+六步换相的导通线间平台常数与基波	The six-step line plateau voltage constant and fundamental
+定义不同	have different definitions
+保留在永磁方案中	retained in PM Design
+仅在永磁方案中校核	checked only in PM Design
+工业伺服	Servo
+航模外转子	Outrunner
+无框力矩	Frameless
+转子位置	Rotor position
+驱动方式	Drive
+磁钢布置	Magnet layout
+安装形式	Mounting
+排序偏好	Rank by
+定子槽型	Stator slot type
+磁路模型	Magnetic model
+定子轭厚	Stator yoke thickness
+槽底半径	Slot base radius
+几何尺寸	Dimensions
+转子背铁厚	Rotor back iron
+电磁转矩	Electromagnetic torque
+基波频率	Fundamental frequency
+开路线间基波有效值	Open-circuit L–L fundamental RMS
+导通线间反电势平台	Conducting L–L EMF plateau
+所需线间有效值	Required L–L RMS
+导通线间平均需求	Mean conducting L–L demand
+可用电压	Available voltage
+相电流峰值	Peak phase current
+导通平台电流	Plateau current
+母线平均电流	Avg. bus current
+母线输入功率	DC input power
+三相直流铜耗	Three-phase DC copper loss
+理想占空比	Ideal duty cycle
+换相次数	Commutations
+次	times
+每支路串联匝数	Series turns per path
+并绕股数	Parallel strands
+基波绕组系数	Fundamental winding factor
+机械槽满率	Mechanical slot fill
+铜电流密度	Copper current density
+估算平均匝长	Est. mean turn length
+相电阻	Phase resistance
+极下气隙磁密	Under-pole gap flux density
+齿部磁密初估	Est. tooth flux density
+较薄轭部磁密初估	Est. flux density in thinner yoke
+每极基波磁通	Fundamental flux per pole
+导通线间平台常数	Conducting L–L plateau constant
+估算交轴电感	Est. q-axis inductance
+线间直流电阻	L–L DC resistance
+热态线间直流电阻	Hot L–L DC resistance
+带载工作点	Operating point
+最低母线	Min. bus voltage
+绕组与铜耗	Winding and copper loss
+开路磁路	Open-circuit magnetic model
+线性磁路估算	Linear magnetic estimate
+定子轭磁密	Stator yoke flux density
+转子背铁磁密	Rotor back iron flux density
+开路磁势平衡	Open-circuit MMF balance
+每极	per pole
+磁钢净磁势	Net magnet MMF
+气隙磁势降	Air-gap MMF drop
+铁心磁势降	Core MMF drop
+其中	including
+定子齿	Stator teeth
+定子轭	Stator yoke
+转子背铁	Rotor back iron
+二分求解次数	Bisection iterations
+上端点	Upper limit
+通过所列初筛	Passed listed checks
+同一绕组	Same winding
+电流密度	Current density
+所需电压	Required voltage
+相对电压余量	Relative voltage margin
+内埋式限于截面及磁钢几何干涉检查	Interior PM designs are checked for geometry and magnet interference only
+未按表贴磁路预测电气性能	No electrical prediction with the surface PM model
+外磁桥厚按磁体外角到转子外圆的最薄处计算	Outer bridge thickness is the minimum distance from a magnet corner to the rotor OD
+等匝双层	Equal turns in two layers
+直驱	Direct drive
+电动稳态	Steady motoring
+取	uses
+无弱磁	no field weakening
+六步取理想	Six-step assumes ideal
+两相导通	two-phase conduction
+平台按理想梯形波基波折算	Plateau voltage is derived from an ideal trapezoidal fundamental
+未计换相重叠和纹波	Commutation overlap and ripple are neglected
+材料组合	Material set
+来源	Source
+按	at
+线性修正为	linearly adjusted to
+定转子共用一条铁心	Stator and rotor share a single core
+分段线性插值	piecewise linear interpolation
+不外推	no extrapolation
+按开路磁势平衡估算磁通	Flux is estimated from open-circuit MMF balance
+未求解带载电枢反应	The model excludes loaded armature reaction
+铁损或不可逆退磁	iron losses and irreversible demagnetization
+磁钢相对磁导率	Magnet relative permeability
+气隙修正	Air-gap factor
+漏磁折减	Leakage factor
+叠压系数	Stacking factor
+按矩形极下磁密取基波	The fundamental is derived from rectangular pole flux density
+齿部与轭部初筛阈值	Tooth and yoke screening limits
+需按实际材料曲线复核	Verify against actual material curves
+电感为气隙近似乘	Inductance is the air-gap estimate times
+未解局部饱和	Local saturation excluded
+铜线电阻率取	Copper resistivity
+平均匝长按两倍叠长	Mean turn length includes twice the stack length
+两段跨距弦长各乘	two span chords each times
+及	and
+余量估计	allowance
+槽口颈深	Slot neck depth
+线规自动搜索	Wire search range
+国标圆线	GB round wire
+按所列排列方式检查含漆外形	Placement checks include enamel
+母线按	Bus voltage
+校核	verified
+固定轴功率	For fixed shaft power
+转速与效率时	speed and efficiency
+母线电流最大值与电压最小余量均在下端点	bus current peaks and voltage margin is lowest at the lower limit
+定点估算	single-point estimate
+绕组温度	Winding temperature
+和逆变器效率	and inverter efficiency
+为输入假设	are assumed inputs
+未定限值的项目不参与筛除	Unspecified limits do not filter candidates
+未计算真实温升	The model excludes actual temperature rise
+转子强度	rotor strength
+轴承	bearings
+退磁	demagnetization
+总长和寿命	overall length and service life
+不能据此确认连续额定能力	Continuous rating remains unverified
+参数化概念初筛	Parametric concept screening
+内埋几何	Interior PM geometry
+表贴永磁	Surface PM
+每侧径向装配预留	Radial assembly allowance per side
+截面只画铁心及内部结构	Section shows core and internal parts only
+方案	Design
+选中	selected
+本次搜索没有找到满足所列条件的候选	No candidates met the criteria in this search
+输入数据	Input data
+切换功率或转矩输入	Switch power and torque inputs
+改用转矩	Use torque
+改用功率	Use power
+定点	Fixed
+不限	No limit
+自动	Auto
+必填	Required
+设计条件	Design inputs
+撤销	Undo
+材料与磁路	Materials & magnetics
+需补充材料	Add material data
+修正剩磁	Adjusted Br
+只校核截面	Geometry check only
+功率和转速仅在未指定叠长时用于试选尺寸	Power and speed guide sizing only if stack length is unspecified
+填值即固定	Enter a value to lock it
+留空自动搜索	Leave blank for auto sizing
+限值留空表示不限	Blank limits are ignored
+修改后自动重算	Edits recalculate automatically
+槽极与边界	Slots, poles & limits
+截面与安装	Section & mounting
+绕组与工艺	Winding & process
+磁路与驱动假设	Magnetic & drive assumptions
+释放固定值	Unlock values
+更新截面	Update section
+生成方案	Generate designs
+叠长	Stack length
+结构	Topology
+转子	Rotor
+驱动	Drive
+铜耗	Copper loss
+几何候选	Geometry candidates
+方案对比	Compare designs
+几何初筛	Geometry check
+次电气核算	electrical checks
+个组合通过初筛	passed
+收起	Show less
+更多候选	Show more
+选择	Select
+选中方案	Select design
+槽身试排	Slot packing
+导出单槽	Export slot
+铁心外径	Core OD
+中心通孔	Through bore
+磁钢厚	Magnet thickness
+裸径	Bare wire Ø
+每相支路	paths per phase
+最低电压下母线电流	Bus current at min. voltage
+定子	Stator
+绕组	Winding
+磁极	Pole
+点图定位参数	Click a part to find its input
+初筛	screening
+已通过初筛	Passed initial checks
+温升和强度待核	Check temperature rise and strength
+内埋式	Interior PM
+仅检查几何	Geometry only
+不推算电气性能	No electrical predictions
+永磁方案	PM Design
+三相径向永磁机	Three-phase radial PM motor
+参数化初筛	Parametric screening
+恢复带入前草稿	Restore prior draft
+示例	Examples
+搜索范围与依据	Search scope and assumptions
+每侧外径预留	OD allowance per side
+轴套和铜包仅示意	Hub and copper are schematic
+图中不含壳体和端盖	Housing and end caps excluded
+按槽极模板	Sizing uses slot and pole templates
+工作面直径和切向应力试选尺寸	air-gap diameter and shear stress
+搜索整数匝	Search integer turns
+支路和股数	paths and strands
+按每组可排入的最大裸径试算	Use the largest bare wire that fits each combination
+已复核	Checked
+个电气组合	electrical combinations
+排序优先考虑	Ranking prioritizes
+保留不同结构	while retaining different layouts
+未入选原因	Reasons for rejection
+按筛选步骤计次	counted at each screening step
+当前相对对照	Change from reference
+电压余量变化	Voltage margin change
+个百分点	percentage points
+气隙磁密	Gap flux density
+反电势	Back EMF
+需求工况已改变	Operating requirements changed
+对照	Reference
+恢复	Restore
+取消对照	Clear reference
+本次搜索未找到符合当前条件的方案	No design met the current criteria in this search
+可以释放部分固定值	Try unlocking some inputs
+或改变尺寸	or changing dimensions
+叠长和驱动条件再试	stack length and drive settings
+请核对设计条件	Check design inputs
+仅预览几何	Geometry preview only
+未通过工作点筛选	Operating point check failed
+横截面	Cross section
+设计明细	Design details
+绕组与单槽	Winding & slot
+放大	Zoom
+导出	Export
+几何检查	Geometry check
+更新对照	Update reference
+设为对照	Set reference
+锁定整套参数	Lock all inputs
+锁定截面	Lock section
+带入手动复核	Review manually
+点击定位参数	Click to find input
+当前没有可撤销的修改	No changes to undo
+电机截面	Motor section
+机型待确认	Motor type unknown
+三相异步电机	Three-phase induction motor
+单相异步电机	Single-phase induction motor
+永磁同步电机	Permanent magnet synchronous motor
+无刷直流电机	Brushless DC motor
+轴向磁通电机	Axial flux motor
+直线电机	Linear motor
+有刷直流电机	Brushed DC motor
+其他同步电机	Other synchronous motor
+步进电机	Stepper motor
+单定子单转子	Single stator, single rotor
+双定子单转子	Dual stator, single rotor
+双转子单定子	Dual rotor, single stator
+驱动与电机常数	Drive and motor constants
+转速常数	Speed constant
+按厂家给出的空载转速常数估计	Estimate from the manufacturer's no-load speed constant
+核对母线电压定义	Check the bus voltage definition
+驱动方式和占空比	drive type and duty cycle
+额定电压	Rated voltage
+无刷驱动系统额定母线电压	Rated DC bus voltage of the brushless drive
+计算额定输入功率时需使用同一额定点的直流母线电流	Use DC bus current at the same rated point to calculate rated input power
+空载电压	No-load voltage
+空载运转时驱动器直流母线上的电压	Drive DC bus voltage at no load
+与空载电流和空载转速同时测得	measured together with no-load current and speed
+空载输入功率	No-load input power
+空载运转时驱动器直流输入功率	DC input power to the unloaded drive
+包含驱动器损耗	includes drive losses
+交流空载电压	No-load AC voltage
+同一空载试验点的端电压有效值	RMS terminal voltage at the same no-load point
+平衡三相机填线电压	Use line-to-line voltage for balanced three-phase machines
+空载视在功率	No-load apparent power
+单相或平衡三相的空载端口视在功率	No-load apparent input power for single-phase or balanced three-phase machines
+计算有功功率还需要该点的功率因数	Active power also requires the power factor at that point
+空载电枢电压	No-load armature voltage
+有刷直流电机空载时的电枢端直流电压	DC armature terminal voltage at no load for a brushed DC motor
+空载电枢功率	No-load armature power
+同一空载工况下的电枢直流输入功率	DC armature input power under the same no-load conditions
+独立励磁回路另计	Account for separate excitation separately
+表观空载转速常数	Apparent no-load speed constant
+同一空载工况的转速与母线电压之比	No-load speed divided by bus voltage at the same point
+受占空比	Affected by duty cycle
+压降和损耗影响	voltage drop and losses
+和厂家	and the manufacturer's
+分开记录	recorded separately
+相电感	Phase inductance
+单相绕组的等效电感	Equivalent inductance of one phase winding
+核对频率	Check frequency
+电流和转子位置	current and rotor position
+勿直接代入线间值	Do not directly use line-to-line values
+电气时间常数	Electrical time constant
+同一相绕组在线性	For the same phase winding in a linear
+模型下的时间常数	model, the time constant equals
+相电感除以相电阻	phase inductance divided by phase resistance
+转矩常数	Torque constant
+须与电机电流的相	Match the current convention for phase
+线	line
+峰值或有效值定义一致	peak or RMS values
+电机电流	Motor current
+与	and
+的定义一致	must use the same convention
+不能用母线电流替代	Bus current cannot be substituted
+尚未扣除机械损耗	Mechanical losses have not been deducted
+不能直接作为轴转矩	Do not use directly as shaft torque
+空载转速	No-load speed
+实测值与按	The measurement and the
+推算的理想空载转速可能不同	ideal no-load speed estimate can differ
+空载电流	No-load current
+无刷直流机取空载母线电流	For BLDC use no-load DC bus current
+有刷直流机取空载电枢电流	For brushed DC use no-load armature current
+交流机取端口线电流有效值	For AC use RMS line current
+电枢转速常数	Armature speed constant
+电枢转矩常数	Armature torque constant
+励磁电流	Field current
+励磁电压	Field voltage
+转子励磁电流	Rotor field current
+直轴电感	d-axis inductance
+交轴电感	q-axis inductance
+按线电流有效值定义	Based on RMS line current
+起动电容	Start capacitor
+运行电容	Run capacitor
+整步角	Full-step angle
+保持转矩	Holding torque
+静止通电工况	Energized at standstill
+不可用作连续运行转矩	Do not use as continuous running torque
+细分数	Microsteps
+倍	×
+指令脉冲频率	Command pulse frequency
+脉冲	pulses
+设定相电流峰值	Peak phase current setting
+指令机械转速	Commanded speed
+按驱动脉冲换算	Derived from drive pulses
+需另核失步	Check for missed steps separately
+额定电流类型	Rated current type
+额定工作点与型号	Rated point and model
+核对额定电流所在端口	Check where rated current is measured
+只有直流母线电流可与额定母线电压相乘	Multiply rated bus voltage only by DC bus current
+直流母线电流	DC bus current
+配套的电流	matching current
+开路反电势	Open-circuit back EMF
+每	per
+机械转速下的开路线间基波有效值	of mechanical speed, open-circuit line fundamental RMS
+请核对接法与温度	Verify connection and temperature
+开路线间反电势	Open-circuit line EMF
+开路试验中测得的线间基波有效值	RMS line-to-line fundamental measured at open circuit
+勿填相电压	Do not enter phase voltage
+峰值或直流母线电压	peak voltage or DC bus voltage
+反电势测试转速	Back EMF test speed
+与开路线间反电势同一次测试的机械转速	Mechanical speed during the open-circuit line EMF test
+有效外半径	Active outer radius
+工作环带的外半径	Outer radius of active annulus
+不含机壳	excluding housing
+有效内半径	Active inner radius
+工作环带内半径	Inner radius of active annulus
+须小于外半径	must be less than outer radius
+单侧轴向气隙	Axial gap per side
+填写一侧气隙	Enter the gap on one side
+双面结构不相加	Do not add both gaps
+工作气隙面数	Active gap faces
+面	faces
+根据定子与转子的组合确定	Determined by stator and rotor configuration
+平均切向应力	Mean shear stress
+假设每个有效工作面上的切向应力均匀	Uniform tangential stress assumed over each active face
+单面环带面积	Annular area per face
+等效作用半径	Effective radius
+工作点推力	Operating thrust
+同一时刻	At the same instant
+沿运动方向的推力	thrust along the direction of travel
+直线速度	Linear speed
+机械功率	Mechanical power
+工作点推力乘以同一时刻的速度	Thrust times speed at the same instant
+有效行程	Active stroke
+推力常数	Thrust constant
+按厂家指定的电机电流定义	Use the manufacturer's motor current convention
+总移动质量	Total moving mass
+动子	Mover
+负载及所有随动部件的总质量	load and all moving parts combined
+加速度	Acceleration
+等效阻力	Equivalent resistance force
+匀速无阻力或不加速时请显式填写对应的	At constant speed or without resistance, explicitly enter the corresponding
+惯性推力	Inertial force
+连续推力	Continuous thrust
+峰值推力	Peak thrust
+法向工作气隙	Normal air gap
+单极极距	Pole pitch
+法向磁吸力	Normal magnetic force
+导线与电流密度	Conductor and current density
+按相同圆线计算裸铜截面	Bare copper area assumes identical round wires
+并绕股数是每匝的股数	Strands in parallel are counted per turn
+导体电流取一条支路的有效值	Conductor current is the RMS current in one path
+电阻记录	Resistance records
+电刷两端的实测值填端间直流电阻	Enter the measurement across both brushes as terminal DC resistance
+相电阻仅用于保留单独的绕组记录	Phase resistance is kept only as a separate winding record
+电阻与电感	Resistance and inductance
+相电阻和相电感取同一相的等效值	Use equivalent resistance and inductance of the same phase
+端间直流电阻单独记录	Record terminal DC resistance separately
+相数与接法	Phases and connection
+接法与线圈	Connection and coils
+跨距按槽距数填写	Enter span in slot pitches
+并联支路数按每相计	Parallel paths are counted per phase
+串联匝数按每条支路计	Series turns are counted per path
+用同一绕组的	Use the same winding's
+参考电阻和材料温度系数换算工作温度下的相电阻	reference resistance and material coefficient to estimate phase resistance at operating temperature
+厂家上限	Manufacturer limits
+最大转矩与工作点	Maximum torque and operating point
+配合最大电机电流估算电磁转矩	Use with maximum motor current to estimate electromagnetic torque
+按功率推算轴端上界时	To estimate a shaft torque limit from power
+请填写带载转速	enter loaded speed
+三项任选两项	Enter any two of three
+按线间基波有效值定义	Based on line-to-line fundamental RMS voltage
+开路测试转速单独填写	Enter the open-circuit test speed separately
+空载试验	No-load test
+空载电压和电流取自同一时刻的直流母线	Measure no-load DC bus voltage and current simultaneously
+额定电流类型不明时可留空	Leave blank if rated current type is unknown
+仅用直流母线电流计算输入功率	Use only DC bus current to calculate input power
+系统效率含驱动器损耗	System efficiency includes drive losses
+上宽	Top width
+槽宽	Slot width
+圆底	Round bottom
+底宽	Base width
+净宽	Clear width
+槽高	Slot height
+裸铜	Bare copper
+槽腔	Slot cavity
+漆层	Enamel
+槽绝缘	Slot insulation
+层间	Interlayer
+槽楔	Wedge
+双层	Double layer
+单层	Single layer
+试排未通过	Packing failed
+显示	Show
+根	wires
+槽型	Slot type
+形槽	slot
+槽身上宽	Slot top width
+槽身总高	Total slot height
+槽绝缘单边厚	Liner thickness per side
+层间绝缘厚	Interlayer thickness
+漆膜单边厚	Enamel per side
+推荐线规	Recommended gauges
+槽满率与选线	Slot fill and wire selection
+须为正数	must be positive
+不能为负	cannot be negative
+请核对数值和单位	Check values and units
+机械槽满率上限须大于	Mechanical fill limit must exceed
+槽内层数须为	Layers per slot must be
+匝数	Turns
+导体数及股数须为正整数	conductors and strands must be positive integers
+槽内层数	Layers per slot
+槽楔占满槽身	Wedge fills the entire slot
+请核对尺寸	Check dimensions
+每槽有效导体数应等于槽内层数乘以每线圈匝数	Active conductors per slot must equal layers per slot times turns per coil
+每槽总股数超出计算范围	Strand count per slot exceeds calculation range
+请补充支路电流或可推算该电流的参数	Enter path current or the parameters needed to derive it
+暂不推荐受电流密度限制的规格	Gauges subject to current density limits cannot be recommended yet
+当前并绕股数由其他参数反推	Parallel strands inferred from other inputs
+请确认并填入股数	Confirm and enter the strand count
+再推荐新尺寸	before requesting new sizes
+已填写的每匝总铜截面与电流密度会约束选线	Entered copper area per turn and current density constrain wire selection
+需要自由选线时	For unrestricted selection
+请清空对应输入	clear those inputs
+含漆导线占用超过机械槽满率上限	Insulated wire exceeds the mechanical slot fill limit
+超过设定的电流密度上限	Exceeds the specified current density limit
+当前排列方式未能容纳全部导线	The current layout does not fit all wires
+尺寸超出截面计算范围	Dimensions outside area calculation range
+当前扁线请补齐宽	For rectangular wire enter width
+厚和圆角半径	thickness and corner radius
+直角填	For square corners enter
+当前圆线直径为范围	Round wire diameter is a range
+需填单值才可核算当前排布	Use a single value to check packing
+请填写大于	Enter positive
+的槽宽和槽高	slot width and height
+槽内层数应为	Layers per slot must be
+槽壁绝缘厚度	Slot liner thickness
+槽楔高度及层间绝缘厚度须为非负数	wedge height and interlayer insulation cannot be negative
+净槽口宽度须大于	Clear opening width must exceed
+无穿口要求时可留空	Leave blank if insertion through the opening is not required
+圆底槽总高应至少等于槽宽的一半	Round-bottom slot height must be at least half its width
+槽楔和上下槽绝缘已占满槽高	Wedge and liners consume the entire slot height
+层间绝缘已占满剩余槽高	Interlayer insulation consumes all remaining slot height
+槽壁绝缘过厚	Slot liner too thick
+净槽宽不足	Insufficient clear slot width
+无法计算有效槽面积	Cannot calculate usable slot area
+请核对尺寸和单位	Check dimensions and units
+请先核对槽型和绝缘	Check slot type and insulation first
+每槽实际线股总数须为正整数	Actual strand count per slot must be a positive integer
+双层槽的线股须能在两层均分	Strands must split evenly across both layers
+请核对含漆导线的外形尺寸及圆角半径	Check insulated dimensions and corner radius
+含漆导线的最小外形尺寸超过净槽口宽度	Minimum insulated wire dimension exceeds opening width
+圆线直排	Round, aligned
+圆线横向错排	Round, rows staggered
+圆线纵向错排	Round, columns staggered
+扁线宽边横排	Rectangular, wide side horizontal
+扁线宽边竖排	Rectangular, wide side vertical
+线股数超出试算范围	Strand count outside trial range
+超出排布试算行数	Too many rows for packing trial
+请核对线径和槽尺寸	Check wire and slot dimensions
+按当前槽型和绝缘试排	With this slot profile and insulation
+最多排入	maximum capacity
+少于所需的	below the required
+含漆导线无法在净槽内按所需层数排布	Insulated wires cannot fit in the usable area with the required layer count
+圆线	Round wire
+扁线	Rectangular wire
+试算示例	Example
+单槽尺寸	Slot dimensions
+总高含槽楔	Total height includes wedge
+上宽取槽身最上端	Top width is measured at the top of the slot body
+槽楔留空按	Blank wedge height defaults to
+计	by default
+仅需穿过槽口时填写绝缘后的净宽	Enter the insulated opening width only if wires must pass through the opening
+匝数与绝缘	Turns and insulation
+按等匝满槽计算	Assumes equal turns throughout
+漆膜与槽绝缘填单边厚度	Enter enamel and liner thickness per side
+无绝缘填	Without insulation enter
+层间绝缘留空按	Blank interlayer insulation defaults to
+选线条件	Wire criteria
+上限留空按	Blank limit defaults to
+试算	Trial
+可按工艺修改	Adjust to your process
+填写电流密度上限时还需支路电流	A current density limit also requires path current
+当前导线	Current wire
+与绕组设置共用	Shared with winding settings
+只想限制电流密度时	To limit current density only
+请用上方的上限框	use the limit above
+铜线规格库	Copper wire catalog
+全部线规	All gauges
+按统一单边漆厚	Initial screening uses uniform enamel thickness
+等匝和理想排线初筛	equal turns and ideal placement
+请按所选线规的最大含漆尺寸	Check maximum insulated dimensions
+公差	tolerances
+嵌线工艺及温升复核	insertion method and temperature rise
+裸铜槽满率	Copper fill
+槽内裸铜面积	Copper area in slot
+槽身毛面积	Gross slot area
+已扣槽楔	wedge deducted
+含漆导线面积	Insulated wire area
+槽内总股数	Strands per slot
+含漆尺寸	Insulated size
+试排容量	Packing capacity
+排列方式	Arrangement
+未排入	Not fitted
+取上界	Upper bound
+全槽	Full slot
+槽内裸铜	Slot copper
+漆膜	Enamel
+含漆导线	Insulated wire
+剩余净面积	Remaining usable area
+自动推荐	Recommendations
+先校核含漆占比	Check insulated fill
+槽口和逐层排布	opening and layer packing first
+再按单股裸铜截面积从大到小列出每类前三项	Then list the three largest bare strand areas per type
+同尺寸合并显示	Identical sizes grouped
+裸铜尺寸	Bare size
+含漆	Insulated
+裸铜占比	Copper fill
+机械占比	Mechanical fill
+已用	In use
+选用	Select
+未找到满足条件的	No matching
+可检查槽口	Check opening
+股数	strands
+绝缘厚度或改选线规	insulation thickness or another gauge
+填写槽型尺寸	Enter slot dimensions
+绝缘厚度	insulation thickness
+匝数和并绕股数	turns and strand count
+自动试排圆线及扁线	Try round and rectangular wire automatically
+无需先填线径	No initial wire diameter required
+已有绕组参数会自动带入	Existing winding inputs are reused
+可以先载入试算示例查看含漆导线如何排入槽内	Load the example to see how insulated wires fit
+待补充	Incomplete
+推荐预览	Suggested layout
+尚未写入	Not applied
+推算线径	Inferred diameter
+净槽截面	Net slot area
+槽满率	Slot fill
+试排通过	Packing passed
+待调整	Adjust
+机械上限	Mechanical limit
+未限制槽口	Opening unrestricted
+双层等面积试排	Two equal-area layers
+单层试排	Single layer
+面积明细与计算依据	Area breakdown and method
+裸铜占含楔全槽的	Bare copper as a fraction of gross slot including wedge
+每槽股数	Strands per slot
+每槽有效导体数	Active conductors per slot
+支路数不重复计入	Parallel paths are not counted twice
+先扣槽楔	Subtract the wedge first
+再沿四壁法向扣槽绝缘	then offset all four walls inward by liner thickness
+圆底半径取上宽的一半	Slot base radius is half the top width
+扁线按圆角计算截面	Rectangular wire area accounts for rounded corners
+槽口按含漆短边校核	The insulated short side must fit the opening
+容量仅代表已试排列	Capacity is specific to the tested pattern
+尚未采用	Not applied
+裸铜占含楔全槽	Copper fraction including wedge
+未找到满足条件的规格	No gauges meet the criteria
+推荐	Recommended
+机械	Mechanical
+槽极与接法	Slots, poles and connection
+轴向电机按单个定子盘计	For axial machines use one stator disc
+填写总极数	Enter the total number of poles
+须为正偶数	must be positive and even
+相数	Phase count
+相	phase
+圆周排布支持三相	Circular layouts support three phases
+绕组接法	Winding connection
+按平衡三相换算	Based on balanced three-phase operation
+星形	Star
+三角形	Delta
+各相独立	Isolated phases
+双星形	Double star
+仅记录	record only
+层	layers
+为单层	single layer
+为双层	double layer
+槽距	slot pitches
+齿绕线圈通常跨	Tooth coils usually span
+个槽距	slot pitch
+自定义绕组序列	Custom winding sequence
+按槽号依次输入	Enter in slot order
+反绕用小写	Lowercase for reverse
+单层回边槽用	Mark return slots in single-layer windings with
+留空自动分相	Leave blank for automatic phasing
+线圈与支路	Coils and paths
+每相并联支路数	Parallel paths per phase
+总线圈数	Total coils
+只	coils
+每支路串联线圈数	Series coils per path
+每极每相槽数	Slots per pole per phase
+可填已知值核对	Enter a known value to check
+允许绝对差	Absolute tolerance
+导线与并绕	Conductors and strands
+导线截面	Conductor section
+圆铜线	Round copper
+扁铜线	Rectangular copper
+单股裸线直径	Bare strand diameter
+裸线宽边	Bare width
+裸线窄边	Bare thickness
+圆角半径	Corner radius
+有圆角时按裸铜实际值	Use actual bare copper corner radius
+每匝总铜截面	Total copper area per turn
+支路电流	Path current
+线相换算与铜耗	Line and phase values, copper loss
+线电流	Line current
+线电压	Line voltage
+相电压	Phase voltage
+端间直流电阻	Terminal DC resistance
+同温	Same temperature
+第三端开路	third terminal open
+绕组铜耗	Winding copper loss
+各相合计的直流电阻损耗	Total DC resistive loss in all phases
+基波绕组系数应在	Fundamental winding factor must be between
+到	and
+绕组序列只接受	Winding sequence accepts only
+及其小写字母	and lowercase equivalents
+空格和	spaces and
+当前相数可核算等匝线圈和导线	Coils and wires can be checked for this phase count
+圆周相带排布仅支持三相	Circular phase belts require three phases
+接近整距	Near full pitch
+各相有向线圈边基波矢量和的模	Magnitude of the fundamental vector sum of signed coil sides per phase
+每相线圈边数	coil sides per phase
+按各线圈等匝计算	Equal turns assumed for all coils
+输入绕组系数与所示排布的	Entered winding factor and the layout's
+不一致	do not agree
+请核对绕向	Check winding direction
+节距	pitch
+匝数或斜槽	turns or skew
+输入绕组系数与排布计算值相符	Entered winding factor matches the layout
+绝对差在	Absolute difference within
+内	tolerance
+跨距	Span
+按默认三相	Using the default three phases
+双层或近整距补足缺项试排时未找到可用方案	no layout was found by defaulting to two layers or near-full pitch
+绕组排布目前仅支持三相	Winding layout supports three phases only
+定子槽数需为	Stator slot count must be
+支持	supports
+总极数需为	Total pole count must be
+每槽仅支持单层或双层	Only one or two layers per slot are supported
+对称三相单层绕组需要槽数为	A balanced three-phase single-layer winding requires a slot count of
+可尝试双层	Try two layers
+每个电磁重复单元的槽数不能被三相均分	Slots per electromagnetic repeat cannot be divided evenly across three phases
+请调整槽数或极数	Adjust slot or pole count
+按接近整距的跨距	Trial with a near-full pitch of
+槽试算	slots
+线圈跨距需为	Coil span must be
+单位为槽距	in slot pitches
+单层等跨距无法覆盖全部槽位	Single-layer coils of equal span cannot cover every slot
+请更改跨距或改用双层	Change the span or use two layers
+起始边和回边的基波相位重合	Fundamental phases of outgoing and return sides coincide
+线圈电势抵消	Coil EMFs cancel
+请改变跨距	Change the span
+绕组序列应为文本	Winding sequence must be text
+请按槽号输入	In slot order enter
+个字符	characters
+大写正向	uppercase for forward
+小写反向	lowercase for reverse
+仅回边槽用	For return-only slots use
+占位	as a placeholder
+双层每槽均须有起始边	Every slot needs an outgoing side in a two-layer winding
+单层绕组在第	Single-layer winding at slot
+槽出现重叠的线圈边	has overlapping coil sides
+单层绕组须恰好覆盖所有槽	Single-layer windings must cover each slot exactly once
+请检查起始边和回边	Check outgoing and return sides
+三相线圈数量不相等	Unequal number of coils across phases
+请核对绕组序列	Check winding sequence
+三相有向线圈电势分布未相差	Signed phase EMF distributions are not separated by
+请核对相别与正反绕向	Check phase assignments and winding directions
+自定义排布的相序与默认排布相反	Custom phase sequence is reversed relative to the default
+同相线圈的基波合成电势为零	Fundamental EMFs sum to zero within a phase
+请检查绕向	Check winding directions
+每相	Per phase
+个等匝线圈无法按所选支路数等电势分组	equal-turn coils cannot form equal-EMF groups for this path count
+可选	Available
+请补齐绕组参数范围并核对顺序	Complete and order the winding parameter range
+该绕组参数	This winding parameter
+须为	must be
+非负值	nonnegative
+正值	positive
+须填单个正整数	requires a single positive integer
+扁线尺寸和圆角半径请填单值	Enter single values for rectangular wire dimensions and corner radius
+仅支持单层和双层满槽绕组	Only fully occupied single- and double-layer windings are supported
+三相异步电机的相数应为	Phase count for a three-phase induction motor must be
+所选机型为三相异步电机	Selected motor is a three-phase induction motor
+相数为	Phase count is
+扁线裸宽应不小于裸厚	Bare width must be at least the thickness
+扁线圆角半径不能超过短边的一半	Corner radius cannot exceed half the smaller dimension
+扁线截面积超出试算范围	Rectangular wire area exceeds calculation range
+导体总截面积	Total conductor area
+裸宽	Bare width
+裸厚	Bare thickness
+截面积用	area in
+扁线截面需要裸宽	Rectangular wire area requires bare width
+裸厚和圆角半径	bare thickness and corner radius
+直角请明确填	Enter zero-radius corners as
+裸线直径	Bare wire diameter
+直径用	diameter in
+按每匝全部并绕裸导体计算	Includes all parallel bare strands per turn
+假设线圈等匝	Assume equal turns per coil
+各支路均流	equal path currents
+电流用有效值	use RMS current
+假设各相电流有效值和热态电阻相同	Assumes equal RMS phase currents and hot resistances
+忽略附加交流损耗	Additional AC losses neglected
+按满槽	Assumes full slot occupancy
+槽内层数相同计算	and equal layer counts
+各支路等分	Equally divided among paths
+并绕股数不计入匝数	Strands do not add turns
+线相换算仅在确认三相且接法为	Line and phase conversions require three phases connected in
+时启用	to enable
+平衡三相正弦有效值	Balanced three-phase sinusoidal RMS
+端间电阻	Terminal resistance
+按同温	at equal temperatures
+各相电阻相同	equal phase resistances
+第三端开路的直流测量值换算	derived from a DC test with the third terminal open
+绕组计算超出数值范围	Winding calculation out of range
+请核对单位	Check units
+正值与零乘数不相容	A positive value is incompatible with a zero multiplier
+没有可行的	No feasible
+正偶数	positive even number
+单层或双层取值	single- or double-layer value
+正整数	positive integer
+推算结果应为正值	The derived value must be positive
+输入不相容	Incompatible inputs
+结合其他已知条件收窄	Narrowed using other known values
+已核对	Verified
+总线圈数不能按已知相数	Total coils do not divide evenly for these phases
+并联支路和串联线圈数整分	parallel paths and series coils
+线圈跨距不能超过总槽数的一半	Coil span cannot exceed half the slot count
+请核实并填写相数	Confirm and enter the phase count
+线相换算按三相对称绕组计算	Conversion assumes a balanced three-phase winding
+独立相	Isolated phases
+接法	Connection
+待指定	Unspecified
+轴向	Axial
+单工作面	One active face
+跨	Span
+接法待定	Connection TBD
+每线圈	Per coil
+每支路	Per path
+试排	Trial layout
+外圈上层	Outer ring, top
+内圈下层	Inner ring, bottom
+内圈上层	Inner ring, top
+外圈下层	Outer ring, bottom
+单层槽边	Single-layer side
+从	From
+槽顺时针读	read clockwise
+为回边	return side
+仅示磁极交替	Alternating poles only
+绕组展开图	Developed winding
+可横向滚动	Scroll horizontally
+各槽的线圈边与跨距	Coil sides and span by slot
+箭头表示各相的参考方向	Arrows show phase reference directions
+左列为上层	Left column is top layer
+右列为下层	right column is bottom layer
+深灰底为重复槽号	Dark gray marks repeated slots
+连接跨过末槽的回边	to show return sides beyond the last slot
+交叉处不相连	Crossings are not connections
+每项按参考电流的去边槽号	Each entry gives the outgoing
+回边槽号列出	and return slot for the reference current
+同相各支路并联在同一对端点间	Parallel paths in each phase share both terminals
+列出一种可行排序	One feasible order is shown
+支路数未指定	Path count unspecified
+按相列出各线圈	Coils shown by phase
+给出各次空间谐波的绕组系数幅值	Winding factor magnitudes for spatial harmonics
+实际反电势还取决于对应的磁场谐波	Actual back EMF also depends on the corresponding field harmonics
+并为星点	form the star point
+引出	lead out
+分别相接	connect in pairs
+形成三个线端	to form three line terminals
+各相首末端单独引出	Bring out each phase separately
+双星形仅记录	Double star is recorded only
+未划分两套星点或生成端接方案	The two neutral points and terminations are not generated
+未指定接法	Connection unspecified
+暂不连接各相端点	Phase terminals remain separate
+槽电角度	Electrical slot angle
+每相线圈数	Coils per phase
+节距系数	Pitch factor
+分布系数	Distribution factor
+电磁重复单元	Electromagnetic repeats
+槽极最小公倍数	LCM of slots and poles
+可选并联支路	Available parallel paths
+待核实	Verify
+绕组排布	Winding layout
+相序按线圈起始边排列	Phase sequence follows outgoing coil sides
+不表示实际转子位置	Rotor position is schematic
+图示为单个定子盘	One stator disc shown
+双定子须另核对两面的观察方向和接线	For dual stators check viewing directions and connections on both faces
+线圈展开图	Coil development
+分相线圈与接线	Phase coils and connections
+谐波绕组系数	Harmonic winding factors
+优先	Preferred
+补充	Supplementary
+仅列优先系列以外的中间尺寸	Only intermediate sizes outside the preferred series
+标称裸铜直径	Nominal bare copper diameter
+按第	Generated using the
+条优先数系生成	preferred number series
+含漆外径及公差另查产品资料	See product data for insulated OD and tolerances
+美制	American
+号	gauge
+理论裸线直径	Theoretical bare wire diameter
+线号	Wire gauge
+计算截面时保留原精度	Full precision used for area calculations
+英制	British
+按旧英制线规的分段步长和	Using stepped British wire gauge increments and
+英寸换算	inch conversion
+适用于旧图纸核对	For checking older drawings
+相同线号与	The same gauge as
+直径不同	has a different diameter
+裸铜宽	Bare copper width
+厚	thickness
+宽厚比	Width-to-thickness ratio
+取表	per table
+名义圆角	nominal corner radius
+特殊半径按实物核对	Verify nonstandard radii on actual wire
+截面按宽	Section based on width
+铁心 B-H 曲线	Core B-H curve
+PMSM · 正弦 FOC	PMSM · Sinusoidal FOC
+BLDC · 120° 六步	BLDC · 120° six-step
+内埋 · 一字形	IPM · Flat
+内埋 · V 形	IPM · V
+无框 / 裸机	Frameless / bare
+轴 / 支座直径	Shaft / support diameter
+槽深（含槽口）	Slot depth (incl. opening)
+V 形夹角	V angle
+，取整数	, integer only
+三相对称绕组的槽数须为 3 的整数倍。	For a balanced three-phase winding the slot count must be divisible by three.
+母线供电不足。按所填损耗和驱动效率，在	Insufficient bus power. Given the losses and drive efficiency, at
+V 时未计铜耗已需	V the current before copper losses is already
+Hz，超过	Hz, exceeding
+Hz。若保留极数，转速至多	Hz. For this pole count the maximum speed is
+轴径、气隙圆与外径不相容	Shaft, air-gap and outer diameters are incompatible
+槽深、定子轭与轴空间冲突	Slot depth and yoke leave too little shaft clearance
+净槽面积、槽口或试排不满足	Slot area, opening or wire placement check failed
+请选择正弦 FOC 或 120° 六步换相。	Select sinusoidal FOC or 120° six-step commutation.
+带载转速须大于零，零速保持须给定转矩。	Loaded speed must be positive. Enter torque for holding at zero speed.
+反电势常数 Ke 须大于零，并与驱动方式匹配。	Back EMF constant Ke must be positive and match the selected drive.
+热态相电阻须为非负数，单位 Ω。	Hot phase resistance in Ω cannot be negative.
+交轴电感须为非负数，单位 H。	q-axis inductance in H cannot be negative.
+可用电压比例须大于 0 且不超过 1。	Voltage utilization must be above 0 and at most 1.
+逆变器效率须大于 0 且不超过 1。	Inverter efficiency must be above 0 and at most 1.
+等效轴侧附加损耗须为非负数，单位 W。	Equivalent additional shaft losses in W cannot be negative.
+工作点超出计算范围，请核对单位和数值。	Operating point out of range. Check units and values.
+缺少交轴电感，无法确定带载电压和余量。	Loaded voltage and margin require q-axis inductance.
+三相磁路的槽数须为正的 3 的倍数，总极数须为正偶数。	Slot count must be a positive multiple of 3 and pole count must be positive and even.
+气隙圆、气隙、磁钢、齿和轭尺寸须为正数，极弧覆盖率须在 0 至 1 之间。	Air-gap diameter, gap length, magnet, tooth and yoke dimensions must be positive. Pole coverage must be between 0 and 1.
+铁心 B-H 曲线至少需两组 [B(T), H(A/m)]，从原点起两列均须严格递增。	Enter at least two [B(T), H(A/m)] pairs, starting at zero and increasing strictly in both columns.
+开路磁路计算超出数值范围，请核对长度、磁性参数和单位。	Open-circuit calculation out of range. Check lengths, magnetic properties and units.
+开路磁路所需的齿或轭磁密超出铁心 B-H 曲线范围，未作外推。	Required open-circuit tooth or yoke flux density exceeds the core B-H curve. No extrapolation was used.
+开路磁路的磁势平衡未收敛，请核对 B-H 曲线斜率和单位。	Open-circuit MMF balance did not converge. Check the B-H slope and units.
+合成示例 · 无对应真实牌号	Synthetic example · No actual grade
+20 ℃ 剩磁 Br（T）	Br at 20 °C (T)
+温度系数 α（%/℃）	Temp. coeff. α (%/°C)
+回复相对磁导率 μr	Relative recoil μr
+磁体温度（℃）	Magnet temp. (°C)
+可粘贴或导入 CSV、TSV 两列数据，先 B（T）后 H（A/m）。从原点起逐行递增，超出曲线范围不外推。	Paste or import CSV or TSV pairs with B (T) first and H (A/m) second. Start at zero and increase both columns. Values outside the curve are not extrapolated.
+组合 JSON 仅含材料，磁体温度随设计保存。	The JSON file contains materials only. Magnet temperature is stored with the design.
+点 ·	points ·
+本机材料（	Local materials (
+本机材料已变动，请重新核对后操作。	Local materials changed. Review the list before continuing.
+已从本机删除，当前编辑内容仍保留。	Deleted locally. Current edits remain in this dialog.
+本机材料库写入失败，请检查存储空间或导出组合文件。	Could not save to the local library. Check available storage or export the set.
+本机的“	local set “
+”吗？	”?
+正在读取材料文件…	Reading material file…
+请选择不超过 1 MB 的文件。	Select a file up to 1 MB.
+已载入材料组合，磁体温度沿用当前设计。	Material set loaded. Magnet temperature retained from the current design.
+已替换铁心曲线，请核对磁体参数、名称及来源。	Core curve replaced. Check magnet properties, name and source.
+文件读取失败，请检查文件和编码。	Could not read file. Check the file and encoding.
+导出失败，请检查文件保存位置。	Export failed. Check the destination.
+无法读取本机材料库，仍可导入和导出组合文件。	Cannot read the local library. You can still import and export material sets.
+表贴永磁演示组合（合成）	Surface PM example (synthetic)
+手工构造的磁体参数与铁心磁化曲线，仅供演示，无对应真实牌号。	Synthetic magnet data and core curve for demonstration only. No actual grade.
+请提供铁心 B-H 曲线的两列数据。	Enter two columns of core B-H data.
+B-H 曲线最多支持	The B-H curve supports up to
+B-H 第	B-H row
+行，	,
+请按 B、H 的顺序填写两列。	Use two columns in B, H order.
+两列均须填写有限数值，单位分别为 T 和 A/m。	Both columns require finite values in T and A/m respectively.
+B 须在 0～3 T，H 须在 0～10000000 A/m。	B must be 0–3 T and H must be 0–10,000,000 A/m.
+首个数据点须为原点 0、0。	The first point must be (0, 0).
+B、H 两列都须严格递增，不能重复或回退。	B and H must increase strictly, without duplicates or decreases.
+B-H 曲线至少需要原点和一个正值点。	The B-H curve needs at least the origin and one positive point.
+请填写 1～80 个字符的单行材料组合名称。	Enter a single-line material set name of 1–80 characters.
+请填写 1～500 个字符的材料来源说明。	Describe the material source in 1–500 characters.
+20 ℃ 剩磁	Remanence at 20 °C
+温度修正后的剩磁超出 0.1～1.6 T，请核对磁体温度与系数单位。	Adjusted Br is outside 0.1–1.6 T. Check magnet temperature and coefficient units.
+B-H 文本须为不超过	Two-column B-H text is limited to
+材料 JSON 须为不超过	Material JSON is limited to
+材料 JSON 格式错误，请检查文件内容。	Invalid material JSON. Check file contents.
+需在手动页选定一个数值，不能将范围自动取中点。	requires one value on the manual design page. The midpoint of a range is not selected automatically.
+按表贴、三相 Y 接、双层圆线和直驱试算。请在永磁页补充最大外径，并核对磁路及工艺假设。	Assumes surface magnets, three-phase wye, double-layer round wire and direct drive. Enter maximum OD in PM Design and check the magnetic and manufacturing assumptions.
+沿用带入复核时的铁心外径、轴、磁钢、叠长和安装条件。手动页已清空的可选尺寸和绕组参数重新搜索。	The core OD, shaft, magnets, stack and mounting are retained from the review. Cleared optional dimensions and winding inputs will be recalculated.
+本次只使用直驱路线，减速器参数留在手动设计。	Only direct drive is considered. Gearbox settings stay in Manual Design.
+当前生成器只支持三相 Y 接、双层圆线和自动分相，不会替换已有接法或自定义绕组。	This generator supports three-phase wye, double-layer round wire and automatic phasing only. Existing connections and custom windings are preserved.
+此处需要正向电动工况，零速保持和制动需另行计算。	A forward motoring point is required. Holding and braking need separate calculations.
+连续转矩、功率与转速不一致。请确定两项，清空第三项。	Continuous torque, power and speed are inconsistent. Specify two and clear the third.
+已给转子工作直径，请再提供定子气隙圆直径或单边气隙。	Rotor diameter provided. Enter either the stator air-gap diameter or the radial gap.
+已清空的必填工艺项使用模板默认值，请核对。	Cleared mandatory process fields use template defaults. Review before proceeding.
+相电流、热态相电阻、反电势和损耗由新方案重新计算。手动页的实测值和专项约束仍保存在原页。	The new design recalculates phase current, hot phase resistance, back EMF and losses. Measured values and specific constraints stay on the manual page.
+一字形和 V 形内埋磁钢仅支持内转子。	Flat and V-shaped interior magnets require an inner rotor.
+内埋式总极数须为 2 至 720 的偶数。	Interior PM machines need an even number of poles from 2 to 720.
+请核对定子内径、气隙、磁钢厚度、轴径与轴孔。	Check stator bore, air gap, magnet thickness, shaft diameter and shaft bore.
+内埋磁钢的极弧系数须大于 0 且小于 1，相邻极之间须留出铁心。	The pole arc ratio must be above 0 and below 1. Leave iron between adjacent poles.
+V 形夹角须大于 0° 且小于 180°。	The included V angle must be above 0° and below 180°.
+V 形两片磁钢之间的中间磁桥宽度须大于零。	The bridge between the two magnets must have positive width.
+轴与外磁桥之间的径向空间不足，请减小轴径、磁桥厚度或磁钢厚度。	Insufficient space between shaft and outer bridge. Reduce shaft diameter, bridge thickness or magnet thickness.
+V 形磁钢超出极弧包络，请增大夹角或减小极弧系数。	V-shaped magnets extend beyond the pole arc. Increase the angle or reduce pole coverage.
+一字形磁钢与轴干涉，请减小极弧系数、轴径或磁钢厚度。	Flat magnets intersect the shaft. Reduce pole coverage, shaft diameter or magnet thickness.
+中间磁桥与磁钢厚度占满了 V 形极宽，请减小中间磁桥宽度、增大夹角或极弧系数。	The center bridge and magnets fill the V-pole width. Narrow the bridge or increase the angle or pole coverage.
+V 形磁钢内端与轴干涉，请增大夹角或减小极弧系数、轴径。	The inner magnet tips intersect the shaft. Increase the angle or reduce pole coverage or shaft diameter.
+请选择矩形槽、梯形槽或圆底槽。	Choose rectangular, trapezoidal or round-bottom slots.
+定子槽数须为 3 至 360 的整数。	Stator slot count must be an integer from 3 to 360.
+开槽尺寸要求轴径小于定子气隙圆，气隙圆小于铁心外径。	Stator air-gap diameter must exceed shaft diameter and be less than core OD.
+槽深必须大于槽口颈深 0.8 mm。	Slot depth must exceed the 0.8 mm slot neck.
+圆底槽的槽深扣除 0.8 mm 槽口颈深后，不得小于槽宽的一半。	Round-bottom slot depth minus the 0.8 mm neck must be at least half the slot width.
+V 形内埋	V-shaped IPM
+永磁电机横截面，	PM motor cross section,
+候选的工况、几何或绕组参数不完整，请重新生成方案。	Incomplete operating, geometry or winding data. Generate designs again.
+候选与当前工作点不一致，请重新生成方案。	The candidate does not match the current operating point. Generate designs again.
+、转速及带载直流母线	, speed and loaded DC bus
+。保留原方案，后续修改各自独立。	. Original design retained. Edits are independent.
+相电流有效值、	RMS phase current,
+℃ 热态相电阻和母线至轴端合计效率均为初算值。修改工况或绕组后需重新核对。	°C phase resistance and DC-to-shaft efficiency are estimates. Recheck after changing the operating point or winding.
+℃ 计算，开路磁通来自铁心 B-H 曲线。材料和温度随复核来源保存，带回永磁方案时沿用。	°C. Open-circuit flux uses the core B-H curve. The review saves materials and temperature for reuse in PM Design.
+线间基波 Ke 和平均切向应力均为初算值。应力按轴端转矩、转子工作直径和	Fundamental line-to-line Ke and average shear stress are estimates. Stress uses shaft torque, rotor diameter and
+mm 叠长反算，允许负荷仍需验证。	mm stack length. Verify allowable loading separately.
+六步换相的导通线间平台常数与基波 Ke 定义不同，保留在永磁方案中。	The six-step line plateau constant differs from fundamental Ke and stays in PM Design.
+V 形	V-shaped
+BLDC 六步	BLDC six-step
+PMSM 正弦	PMSM sinusoidal
+极 ·	poles ·
+次/s	events/s
+20 ℃ 相电阻	Phase resistance at 20 °C
+线间基波 Ke	Fundamental L–L Ke
+20 ℃ 线间直流电阻	L–L DC resistance at 20 °C
+带载工作点 · 最低母线	Operating point · Min. bus voltage
+开路磁路 · B-H 曲线	Open circuit · B-H curve
+开路磁势平衡 · 每极	Open-circuit MMF balance · Per pole
+A·匝	A·turns
+其中 · 定子齿	Including · Stator teeth
+其中 · 定子轭	Including · Stator yoke
+其中 · 转子背铁	Including · Rotor back iron
+带载母线 · 上端点	Loaded bus · Upper limit
+同一绕组 ·	Same winding ·
+内埋式限于截面及磁钢几何干涉检查，未按表贴磁路预测电气性能。外磁桥厚按磁体外角到转子外圆的最薄处计算。	Interior PM designs are screened for geometry and magnet interference only. Electrical performance is not estimated. Outer bridge thickness is the shortest distance from a magnet corner to the rotor OD.
+三相 Y 接、等匝双层、直驱、电动稳态。FOC 取 id = 0，无弱磁。六步取理想 120° 两相导通，平台按理想梯形波基波折算，未计换相重叠和纹波。	Three-phase wye, equal turns in two layers, direct drive and steady motoring. FOC uses id = 0 without field weakening. Six-step assumes ideal 120° two-phase conduction. Plateau voltage uses the fundamental of an ideal trapezoid. Commutation overlap and ripple are neglected.
+材料组合 ·	Material set ·
+。来源 ·	. Source ·
+磁钢 20 ℃ 剩磁	Magnet Br at 20 °C
+T，温度系数	T, temperature coefficient
+%/℃，按	%/°C, at
+℃ 线性修正为	°C linearly adjusted to
+T。定转子共用一条铁心 B-H 曲线（	T. Stator and rotor share one B-H curve (
+点），分段线性插值，不外推。按开路磁势平衡估算磁通，未求解带载电枢反应、铁损或不可逆退磁。	points) with piecewise linear interpolation and no extrapolation. Flux is estimated from open-circuit MMF balance. Armature reaction under load, iron losses and irreversible demagnetization are excluded.
+，气隙修正 1.15、漏磁折减 0.86、叠压系数 0.95。按矩形极下磁密取基波。齿部与轭部初筛阈值 1.95 T、1.90 T，需按实际材料曲线复核。电感为气隙近似乘 1.18，未解局部饱和。	, gap correction 1.15, leakage factor 0.86, stacking factor 0.95. The fundamental is derived from rectangular pole flux density. Tooth and yoke screening limits are 1.95 T and 1.90 T. Verify against actual material curves. Inductance is 1.18 times the air-gap approximation. Local saturation is excluded.
+铜线电阻率取 0.01724 Ω·mm²/m，温度系数 0.00393/K，平均匝长按两倍叠长、两段跨距弦长各乘 1.15 及 8 mm 余量估计。槽口颈深 0.8 mm，线规自动搜索 0.18～2 mm 国标圆线，按所列排列方式检查含漆外形。	Copper resistivity is 0.01724 Ω·mm²/m with temperature coefficient 0.00393/K. Mean turn length includes twice the stack length, two span chords each multiplied by 1.15 and an 8 mm allowance. Slot neck depth is 0.8 mm. The search checks GB round wires from 0.18 to 2 mm including enamel for the selected arrangement.
+V 校核。固定轴功率、转速与效率时，母线电流最大值与电压最小余量均在下端点。	V. At fixed shaft power, speed and efficiency, bus current peaks and voltage margin reaches its minimum at the lower limit.
+V 定点估算。	V single-point estimate.
+℃、其余电机损耗	°C, other motor losses
+W 和逆变器效率	W and inverter efficiency
+% 为输入假设。未定限值的项目不参与筛除。未计算真实温升、转子强度、轴承、退磁、总长和寿命，不能据此确认连续额定能力。	% are assumed. Unspecified limits are excluded from screening. Temperature rise, rotor strength, bearings, demagnetization, overall length and service life are unverified. Continuous rating needs further checks.
+/　参数化概念初筛　/	/ Parametric concept screening /
+mm，截面只画铁心及内部结构。	mm. The section shows only the core and internal parts.
+（选中）	(selected)
+铁心 B-H 输入数据	Core B-H input data
+只校核截面。功率和转速仅在未指定叠长时用于试选尺寸。	Geometry check only. Power and speed guide sizing only when stack length is blank.
+填值即固定，留空自动搜索。限值留空表示不限。修改后自动重算。	Set a value to lock it. Leave it blank for auto sizing or no limit. Changes recalculate automatically.
+· 叠长	· Stack
+槽 / 极	Slots / poles
+转子 / 驱动	Rotor / drive
+次电气核算 ·	electrical checks ·
+槽身试排 ·	Slot packing ·
+导出单槽 SVG	Export slot SVG
+铁心外径 × 叠长	Core OD × stack
+气隙 / 磁钢厚	Gap / magnet
+每线圈匝数 × 并绕股数	Turns × strands
+裸径 / 每相支路	Bare Ø / paths
+磁极 N	N pole
+磁极 S	S pole
+V 初筛。	V screening.
+表贴式 · 已通过初筛。	Surface PM · Passed initial checks.
+内埋式 · 仅检查几何，不推算电气性能。	Interior PM · Geometry only. Electrical performance not estimated.
+三相径向永磁机　/　参数化初筛	Three-phase radial PM · Parametric screening
+mm。轴套和铜包仅示意，图中不含壳体和端盖。	mm. Hub and copper are schematic. Housing and end caps are excluded.
+按槽极模板、工作面直径和切向应力试选尺寸，搜索整数匝、支路和股数，按每组可排入的最大裸径试算。已复核	Sizing uses slot and pole templates, air-gap diameter and shear stress. The search tests integer turns, paths and strands with the largest wire fitting each combination. Checked
+个电气组合。排序优先考虑	electrical combinations. Ranked by
+，保留不同结构。	, preserving layout variety.
+未入选原因 · 按筛选步骤计次	Rejections by screening step
+· 快速初算	· Quick estimate
+当前相对对照　铜耗	Change vs. reference · Copper loss
+本次搜索未找到符合当前条件的方案。可以释放部分固定值，或改变尺寸、叠长和驱动条件再试。	No design met the current criteria. Unlock some inputs or change dimensions, stack length or drive settings.
+仅预览几何 · 未通过工作点筛选	Geometry only · Operating point check failed
+导出 SVG	Export SVG
+· 点击定位参数	· Click to find input
+自动 ·	Auto ·
+· 电机截面.svg	· Motor section.svg
+Kv 转速常数	Speed constant Kv
+按厂家给出的空载转速常数估计。核对母线电压定义、驱动方式和占空比。	Estimated from the manufacturer's no-load speed constant. Verify bus voltage definition, drive type and duty cycle.
+无刷驱动系统额定母线电压。计算额定输入功率时需使用同一额定点的直流母线电流。	Rated bus voltage of the brushless drive. Use DC bus current at the same rated point to calculate rated input power.
+空载运转时驱动器直流母线上的电压，与空载电流和空载转速同时测得。	DC bus voltage at the drive input measured simultaneously with no-load current and speed.
+空载运转时驱动器直流输入功率，包含驱动器损耗。	DC input power at no load, including drive losses.
+同一空载试验点的端电压有效值。平衡三相机填线电压。	RMS terminal voltage at the same no-load point. Enter line-to-line voltage for balanced three-phase machines.
+单相或平衡三相的空载端口视在功率。计算有功功率还需要该点的功率因数。	No-load apparent power for single-phase or balanced three-phase machines. Active power also requires the power factor at that point.
+同一空载工况下的电枢直流输入功率，独立励磁回路另计。	DC armature input power under the same no-load conditions. Account for separate excitation separately.
+同一空载工况的转速与母线电压之比。受占空比、压降和损耗影响，和厂家 Kv 分开记录。	No-load speed divided by bus voltage at the same point. Duty cycle, voltage drop and losses affect this value. Record it separately from manufacturer Kv.
+单相绕组的等效电感。核对频率、电流和转子位置，勿直接代入线间值。	Equivalent inductance of one phase. Verify frequency, current and rotor position. Convert line values before use.
+同一相绕组在线性 RL 模型下的时间常数。相电感除以相电阻。	Time constant of one phase in a linear RL model. Divide phase inductance by phase resistance.
+Kt 转矩常数	Torque constant Kt
+须与电机电流的相、线、峰值或有效值定义一致。	Use the same phase, line, peak or RMS convention as the motor current.
+与 Kt 或 Kf 的定义一致，不能用母线电流替代。	Match the current definition used for Kt or Kf. Bus current cannot be substituted.
+尚未扣除机械损耗，不能直接作为轴转矩。	Mechanical losses have not been deducted. Do not use directly as shaft torque.
+实测值与按 Kv 推算的理想空载转速可能不同。	Measured speed may differ from the ideal no-load speed predicted by Kv.
+无刷直流机取空载母线电流，有刷直流机取空载电枢电流，交流机取端口线电流有效值。	Use no-load DC bus current for BLDC, no-load armature current for brushed DC and RMS line current for AC machines.
+静止通电工况，不可用作连续运行转矩。	Measured at energized standstill. Do not use as continuous running torque.
+脉冲/s	pulses/s
+按驱动脉冲换算，需另核失步。	Converted from drive pulses. Check for missed steps separately.
+核对额定电流所在端口。只有直流母线电流可与额定母线电压相乘。	Verify where rated current is measured. Only multiply rated bus voltage by DC bus current.
+与 Kt 配套的电流	Current corresponding to Kt
+反电势常数 Ke	Back EMF constant Ke
+每 1000 r/min 机械转速下的开路线间基波有效值。请核对接法与温度。	Open-circuit RMS line-to-line fundamental per 1000 r/min of mechanical speed. Check connection and temperature.
+开路试验中测得的线间基波有效值。勿填相电压、峰值或直流母线电压。	RMS line-to-line fundamental from an open-circuit test. Do not enter phase, peak or DC bus voltage.
+工作环带的外半径，不含机壳。	Outer radius of the active annulus excluding the housing.
+工作环带内半径，须小于外半径。	Inner radius of the active annulus. Must be less than the outer radius.
+填写一侧气隙，双面结构不相加。	Enter the gap on one side only. Do not add both gaps.
+同一时刻、沿运动方向的推力。	Thrust along the direction of motion at the same instant.
+Kf 推力常数	Thrust constant Kf
+动子、负载及所有随动部件的总质量。	Total mass of the mover, load and all moving parts.
+匀速无阻力或不加速时请显式填写对应的 0。	Explicitly enter 0 for any zero resistance or acceleration term.
+按相同圆线计算裸铜截面。并绕股数是每匝的股数，导体电流取一条支路的有效值。	Bare copper area assumes identical round wires. Strands are counted per turn. Use the RMS current in one parallel path.
+电刷两端的实测值填端间直流电阻。20 ℃ 相电阻仅用于保留单独的绕组记录。	Record measured brush-to-brush resistance as terminal DC resistance. Phase resistance at 20 °C is a separate winding record.
+相电阻和相电感取同一相的等效值。端间直流电阻单独记录。	Use resistance and inductance of the same phase. Record terminal DC resistance separately.
+跨距按槽距数填写。并联支路数按每相计，串联匝数按每条支路计。	Enter span in slot pitches, parallel paths per phase and series turns per path.
+用同一绕组的 20 ℃ 参考电阻和材料温度系数换算工作温度下的相电阻。	Use the same winding's reference resistance at 20 °C and the material temperature coefficient to estimate phase resistance at operating temperature.
+Kt 配合最大电机电流估算电磁转矩。按功率推算轴端上界时，请填写带载转速。	Kt and maximum motor current give estimated electromagnetic torque. Enter loaded speed to estimate the shaft torque limit from power.
+三项任选两项。Ke 按线间基波有效值定义，开路测试转速单独填写。	Enter any two values. Ke uses the RMS line-to-line fundamental. Enter the open-circuit test speed separately.
+额定电流类型不明时可留空。仅用直流母线电流计算输入功率，系统效率含驱动器损耗。	Leave blank if rated current type is unknown. Only DC bus current is used to calculate input power. System efficiency includes drive losses.
+圆底 R	Base R
+· 显示	· Showing
+圆底 U 形槽	Round-bottom U slot
+，请核对数值和单位。	. Check values and units.
+机械槽满率上限须大于 0 且不超过 100%。	Mechanical slot fill limit must exceed 0 and be at most 100%.
+槽内层数须为 1 或 2。	Layers per slot must be 1 or 2.
+匝数、导体数及股数须为正整数。	Turns, conductors and strands must be positive integers.
+槽楔占满槽身，请核对尺寸。	The wedge fills the slot. Check dimensions.
+请补充支路电流或可推算该电流的参数，暂不推荐受电流密度限制的规格。	Enter path current or data to derive it. Wires with current density limits cannot yet be recommended.
+当前并绕股数由其他参数反推。请确认并填入股数，再推荐新尺寸。	The strand count was inferred. Confirm and enter it before requesting new sizes.
+已填写的每匝总铜截面与电流密度会约束选线。需要自由选线时，请清空对应输入。	Copper area per turn and current density constrain wire selection. Clear the corresponding inputs for unrestricted selection.
+当前扁线请补齐宽、厚和圆角半径，直角填 0。	Enter width, thickness and corner radius of the rectangular wire. Use 0 for square corners.
+当前圆线直径为范围，需填单值才可核算当前排布。	A single wire diameter is required to check packing. Replace the current range with one value.
+请填写大于 0 的槽宽和槽高。	Enter positive slot width and height.
+槽内层数应为 1 或 2。	Layers per slot must be 1 or 2.
+槽壁绝缘厚度、槽楔高度及层间绝缘厚度须为非负数。	Liner thickness, wedge height and interlayer insulation must be nonnegative.
+净槽口宽度须大于 0，无穿口要求时可留空。	Opening width must be positive. Leave blank if insertion through the opening is not required.
+槽壁绝缘过厚，净槽宽不足。	Slot liner too thick. Insufficient clear width.
+无法计算有效槽面积，请核对尺寸和单位。	Cannot calculate usable slot area. Check dimensions and units.
+线股数超出试算范围，请核对尺寸。	Strand count out of range. Check dimensions.
+超出排布试算行数，请核对线径和槽尺寸。	Packing trial row limit exceeded. Check wire diameter and slot dimensions.
+按当前槽型和绝缘试排，最多排入	With this slot type and insulation, capacity is
+股，少于所需的	strands, below the required
+梯形槽 · 圆线	Trapezoid · Round wire
+矩形槽 · 扁线	Rectangular slot · Rectangular wire
+总高含槽楔，上宽取槽身最上端。槽楔留空按 0 计。仅需穿过槽口时填写绝缘后的净宽。	Include the wedge in total height. Measure top width at the top of the slot body. Blank wedge height defaults to 0. Enter clear width after insulation only if the wires must pass through the opening.
+按等匝满槽计算。漆膜与槽绝缘填单边厚度，无绝缘填 0。层间绝缘留空按 0 计。	Assumes equal turns and all slots occupied. Enter enamel and liner thickness per side. Use 0 without insulation. Blank interlayer insulation defaults to 0.
+上限留空按 80% 试算，可按工艺修改。填写电流密度上限时还需支路电流。	The default limit is 80%. Adjust for your process. A current density limit requires path current.
+与绕组设置共用。只想限制电流密度时，请用上方的上限框。	Shared with winding settings. Use the limit above to restrict only current density.
+按统一单边漆厚、等匝和理想排线初筛。请按所选线规的最大含漆尺寸、公差、嵌线工艺及温升复核。	Screening assumes uniform enamel thickness, equal turns and ideal packing. Verify maximum insulated size, tolerances, insertion and temperature rise for the selected gauge.
+裸铜槽满率 = 槽内裸铜面积 ÷ 槽身毛面积（已扣槽楔）。机械槽满率 = 含漆导线面积 ÷ 净槽面积。	Copper fill = bare copper area ÷ gross slot area excluding the wedge. Mechanical fill = insulated wire area ÷ net slot area.
+电流密度（取上界）	Current density (upper bound)
+先校核含漆占比、槽口和逐层排布，再按单股裸铜截面积从大到小列出每类前三项。同尺寸合并显示。	Check insulated fill, slot opening and layer placement first. Show the three largest bare strand sizes in each category, grouping identical dimensions.
+含漆 mm	Insulated mm
+裸铜 R	Bare R
+。可检查槽口、匝数、股数、绝缘厚度或改选线规。	. Check the opening, turns, strands, insulation or another gauge.
+填写槽型尺寸、绝缘厚度、槽内层数、匝数和并绕股数，自动试排圆线及扁线。无需先填线径。	Enter slot dimensions, insulation, layers, turns and strands to try round and rectangular wires automatically. No initial wire diameter is needed.
+已有绕组参数会自动带入。可以先载入试算示例查看含漆导线如何排入槽内。	Existing winding inputs are reused. Load the example to see how insulated wires fit the slot.
+推荐预览 ·	Suggested layout ·
+，尚未写入	, not applied
+推算线径 ·	Inferred diameter ·
+当前导线 ·	Current wire ·
+· 机械上限	· Mechanical limit
+· 未限制槽口	· Opening unrestricted
+· 槽口净宽	· Clear opening
+。每槽股数 = 每槽有效导体数 × 并绕股数，支路数不重复计入。	. Strands per slot = active conductors per slot × parallel strands. Parallel paths are not counted twice.
+先扣槽楔，再沿四壁法向扣槽绝缘。圆底半径取上宽的一半。扁线按圆角计算截面，槽口按含漆短边校核。容量仅代表已试排列。	Remove the wedge, then offset all walls by liner thickness. Base radius is half the top width. Rectangular wire area includes rounded corners. The insulated short side must fit the opening. Capacity applies only to tested layouts.
+推荐预览，尚未采用	Suggested layout, not applied
+mm　裸铜	mm bare copper
+填写总极数，须为正偶数。	Enter a positive even pole count.
+Y、Δ 按平衡三相换算。	Y and Δ conversions assume balanced three-phase operation.
+Y · 星形	Y · Star
+Δ · 三角形	Δ · Delta
+YY · 双星形（仅记录）	YY · Double star (record only)
+1 为单层，2 为双层。	1 for single layer, 2 for double layer.
+齿绕线圈通常跨 1 个槽距。	Tooth coils usually span one slot pitch.
+按槽号依次输入 A/B/C，反绕用小写。单层回边槽用 -，留空自动分相。	Enter A/B/C in slot order. Use lowercase for reverse and - for single-layer return slots. Leave blank for automatic phasing.
+可填已知值核对，允许绝对差 0.001。	Enter a known value to check with absolute tolerance 0.001.
+直角填 0，有圆角时按裸铜实际值。	Enter 0 for square corners or the actual bare conductor radius for rounded corners.
+同温、第三端开路。	Same temperature, third terminal open.
+基波绕组系数应在 0 到 1 之间。	Fundamental winding factor must be between 0 and 1.
+绕组序列只接受 A、B、C 及其小写字母、空格和 -。	Use only A, B, C, lowercase equivalents, spaces and - in winding sequences.
+当前相数可核算等匝线圈和导线，圆周相带排布仅支持三相。	Equal-turn coils and wire sizing support this phase count. Circular phase belts require three phases.
+各相有向线圈边基波矢量和的模 ÷ 每相线圈边数，按各线圈等匝计算。	Magnitude of the signed fundamental vector sum of coil sides per phase divided by coil sides per phase, assuming equal turns.
+不一致，请核对绕向、节距、匝数或斜槽。	disagree. Check winding direction, pitch, turns and skew.
+输入绕组系数与排布计算值相符，绝对差在 0.001 内。	Winding factor matches the layout within 0.001.
+按默认三相、双层或近整距补足缺项试排时未找到可用方案。	No layout found using defaults of three phases, two layers or near-full pitch for missing inputs.
+定子槽数需为 3 的整数倍，支持 3～360 槽。	Stator slot count must be a multiple of 3 from 3 to 360.
+总极数需为 2～720 的偶数。	Pole count must be an even number from 2 to 720.
+对称三相单层绕组需要槽数为 6 的整数倍，可尝试双层。	Balanced three-phase single-layer windings require a multiple of 6 slots. Try two layers.
+每个电磁重复单元的槽数不能被三相均分，请调整槽数或极数。	Slots per electromagnetic repeat cannot split evenly across three phases. Adjust slot or pole count.
+线圈跨距需为 1 至	Enter an integer coil span from 1 to
+的整数，单位为槽距。	slot pitches.
+单层等跨距无法覆盖全部槽位，请更改跨距或改用双层。	Equal-span single-layer coils cannot cover all slots. Change span or use two layers.
+起始边和回边的基波相位重合，线圈电势抵消，请改变跨距。	Outgoing and return fundamental phases coincide, cancelling coil EMF. Change the span.
+个字符，A、B、C 大写正向，小写反向。	characters. Use uppercase A, B and C for forward and lowercase for reverse.
+仅回边槽用 - 占位。	Use - for return-only slots.
+单层绕组须恰好覆盖所有槽，请检查起始边和回边。	Each slot must be covered once. Check outgoing and return sides.
+三相线圈数量不相等，请核对绕组序列。	Unequal phase coil counts. Check winding sequence.
+三相有向线圈电势分布未相差 120°，请核对相别与正反绕向。	Phase EMFs are not 120° apart. Check phase assignments and winding directions.
+同相线圈的基波合成电势为零，请检查绕向。	Fundamental EMFs sum to zero within a phase. Check winding directions.
+个等匝线圈无法按所选支路数等电势分组。可选	equal-turn coils cannot form equal-EMF groups with the selected path count. Available
+三相异步电机的相数应为 3。	Three-phase induction motors require 3 phases.
+所选机型为三相异步电机，相数为 3。	Three-phase induction motor selected with 3 phases.
+扁线截面积超出试算范围，请核对尺寸。	Rectangular wire area out of range. Check dimensions.
+导体总截面积 = 并绕股数 × [裸宽 × 裸厚 − (4 − π) × 圆角半径²]，截面积用 mm²。	Total area = strands × [bare width × bare thickness − (4 − π) × corner radius²] in mm².
+扁线截面需要裸宽、裸厚和圆角半径。直角请明确填 0。	Enter bare width, thickness and corner radius. Use 0 for square corners.
+导体总截面积 = π × 裸线直径² × 并绕股数 / 4，直径用 mm。	Total area = π × bare diameter² × strands / 4, with diameter in mm.
+支路电流 = 导体总截面积 × 电流密度，按每匝全部并绕裸导体计算。	Path current = total copper area per turn × current density, including all parallel strands.
+每支路串联匝数 = 每线圈匝数 × 每支路串联线圈数，假设线圈等匝。	Series turns per path = turns per coil × series coils per path, assuming equal turns.
+相电流 = 每相并联支路数 × 支路电流，各支路均流，电流用有效值。	Phase current = parallel paths per phase × RMS path current, assuming equal current sharing.
+铜耗 = 相数 × 相电阻 × 相电流²，假设各相电流有效值和热态电阻相同，忽略附加交流损耗。	Copper loss = phases × phase resistance × RMS phase current², assuming identical hot resistance and current per phase. Additional AC losses excluded.
+定子槽数 × 槽内层数 = 2 × 总线圈数，按满槽、槽内层数相同计算。	Stator slots × layers per slot = 2 × total coils, assuming equal layers in every slot.
+总线圈数 = 相数 × 每相并联支路数 × 每支路串联线圈数，各支路等分。	Total coils = phases × paths per phase × series coils per path, split evenly.
+每槽有效导体数 = 槽内层数 × 每线圈匝数，并绕股数不计入匝数。	Active conductors per slot = layers per slot × turns per coil. Strands do not increase turns.
+每极每相槽数 = 定子槽数 / (总极数 × 相数)。	Slots per pole per phase = stator slots / (poles × phases).
+线相换算仅在确认三相且接法为 Y 或 Δ 时启用。	Line and phase conversions require three phases with Y or Δ connection.
+接，平衡三相正弦有效值。	connection with balanced three-phase sinusoidal RMS values.
+线电压 = √3 × 相电压。	Line voltage = √3 × phase voltage.
+线电压 = 相电压。	Line voltage = phase voltage.
+线电流 = 相电流。	Line current = phase current.
+线电流 = √3 × 相电流。	Line current = √3 × phase current.
+Y 接，端间电阻 = 2 × 相电阻。	Y connection, terminal resistance = 2 × phase resistance.
+Δ 接，端间电阻 = 2 × 相电阻 / 3。	Δ connection, terminal resistance = 2 × phase resistance / 3.
+按同温、各相电阻相同、第三端开路的直流测量值换算。	Assumes equal phase resistances at the same temperature and a DC test with the third terminal open.
+绕组计算超出数值范围，请核对单位。	Winding calculation out of range. Check units.
+总线圈数不能按已知相数、并联支路和串联线圈数整分。	Total coils do not divide evenly among the specified phases, parallel paths and series coils.
+请核实并填写相数。线相换算按三相对称绕组计算。	Confirm phase count. Conversion assumes a balanced three-phase winding.
+星形 Y	Star Y
+三角形 Δ	Delta Δ
+双星形 YY	Double star YY
+轴向 · 单工作面	Axial · One active face
+· 跨	· Span
+槽 ·	slots ·
+试排 ·	Trial layout ·
+外圈上层，内圈下层	Outer ring top, inner ring bottom
+内圈上层，外圈下层	Inner ring top, outer ring bottom
+从 1 槽顺时针读 · 大写正向，小写反向	Read clockwise from slot 1 · Uppercase forward, lowercase reverse
+，- 为回边	, - for return
+· N/S 仅示磁极交替	· N/S indicates alternating poles only
+左列为上层，右列为下层。	Top layer on the left, bottom layer on the right.
+深灰底为重复槽号，连接跨过末槽的回边。	Dark gray repeats slots to show returns crossing the final slot.
+每项按参考电流的去边槽号 → 回边槽号列出。	Each entry shows outgoing slot → return slot for the reference current.
+同相各支路并联在同一对端点间，列出一种可行排序。	Parallel paths share both terminals within each phase. One possible order is shown.
+支路数未指定，按相列出各线圈。	Path count unspecified. Coils grouped by phase.
+给出各次空间谐波的绕组系数幅值。实际反电势还取决于对应的磁场谐波。	Winding factor magnitudes by spatial harmonic. Actual back EMF also depends on the corresponding field harmonics.
+A2、B2、C2 并为星点，A1、B1、C1 引出。	Join A2, B2 and C2 at the star point. Bring out A1, B1 and C1.
+A1 与 C2、B1 与 A2、C1 与 B2 分别相接，形成三个线端。	Connect A1 to C2, B1 to A2 and C1 to B2 for the three line terminals.
+双星形仅记录，未划分两套星点或生成端接方案。	Double star recorded only. Neutral points and terminations are not generated.
+未指定接法，暂不连接各相端点。	Connection unspecified. Phase terminals remain separate.
+每极每相槽数 q	Slots per pole per phase q
+节距系数 kp	Pitch factor kp
+分布系数 kd	Distribution factor kd
+基波绕组系数 k	Fundamental winding factor k
+相序按线圈起始边排列。N、S 仅示磁极交替，不表示实际转子位置。	Phase sequence follows outgoing sides. N and S indicate alternating poles only. Rotor position is schematic.
+图示为单个定子盘，双定子须另核对两面的观察方向和接线。	One stator disc shown. Check viewing directions and connections separately for dual stators.
+0.019～4.75 mm，仅列优先系列以外的中间尺寸	0.019–4.75 mm, intermediate sizes outside the preferred series only
+。按第 4.1 条优先数系生成，含漆外径及公差另查产品资料。	. Generated from the preferred series in section 4.1. See product data for insulated diameter and tolerances.
+美制 AWG	American AWG
+4～50 号。理论裸线直径 d = 0.127 × 92^((36 − 线号) / 39) mm，计算截面时保留原精度。	Gauges 4–50. Theoretical bare diameter d = 0.127 × 92^((36 − gauge) / 39) mm. Area uses full precision.
+英制 SWG	British SWG
+0～50 号。按旧英制线规的分段步长和 25.4 mm/英寸换算，适用于旧图纸核对。相同线号与 AWG 直径不同。	Gauges 0–50. Historical British wire gauge steps use 25.4 mm per inch. For older drawings. The same gauge number has a different diameter in AWG.
+裸铜宽 2～	Bare width 2–
+mm，厚 0.8～	mm, thickness 0.8–
+mm。宽厚比 1.4～8，取表 3 名义圆角，特殊半径按实物核对。截面按宽 × 厚 − (4 − π) × 圆角半径² 计算。	mm. Aspect ratio 1.4–8. Use nominal radii from Table 3 and verify nonstandard radii on actual wire. Area = width × thickness − (4 − π) × corner radius².
+三相 Y 接	Three-phase wye
+Y 接	Y connection
+Δ 接	Delta connection
+V 形磁钢	V-shaped magnet
+三相 Y 接、双层圆线	Three-phase wye, double-layer round wire
+确定删除本机的“	Delete local set “
+确定覆盖本机的“	Overwrite local set “
+铁心 B-H 曲线（	core B-H curve (
+B-H 曲线	B-H curve
+Y 接、等匝双层	Wye, equal turns in two layers
+V 定点估算。绕组温度	V single-point estimate. Winding temperature
+V 校核。固定轴功率、转速与效率时，母线电流最大值与电压最小余量均在下端点。绕组温度	V. At fixed shaft power, speed and efficiency, bus current peaks and voltage margin reaches its minimum at the lower limit. Winding temperature
+表贴式 · 已通过初筛。温升和强度待核。	Surface PM · Passed initial checks. Verify temperature rise and strength.
+V 初筛。温升和强度待核。	V. Verify temperature rise and strength.
+按直驱带入轴端转矩、转速及带载直流母线电压	Transfer shaft torque, speed and loaded DC bus voltage for direct drive
+按直驱带入轴端功率、转速及带载直流母线电压	Transfer shaft power, speed and loaded DC bus voltage for direct drive
+按直驱带入轴端转矩、转速及带载直流母线电压范围	Transfer shaft torque, speed and loaded DC bus voltage range for direct drive
+按直驱带入轴端功率、转速及带载直流母线电压范围	Transfer shaft power, speed and loaded DC bus voltage range for direct drive
+行，请按 B、H 的顺序填写两列。	— Use two columns in B, H order.
+行，两列均须填写有限数值，单位分别为 T 和 A/m。	— Enter finite numbers in T and A/m.
+行，B 须在 0～3 T，H 须在 0～10000000 A/m。	— B must be 0–3 T and H must be 0–10,000,000 A/m.
+行，首个数据点须为原点 0、0。	— The first point must be (0, 0).
+行，B、H 两列都须严格递增，不能重复或回退。	— B and H must increase strictly, without duplicates or decreases.
+表贴式 · 已通过初筛	Surface PM · Passed initial checks

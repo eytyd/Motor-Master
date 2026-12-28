@@ -1,0 +1,9 @@
+# PM 0.20 — operating-point inputs and the FEM optimization tab
+有限元优化	FEM optimization
+轴端需求	Shaft target
+有限元设计点输入（峰值）	FEM design inputs (peak)
+目标转矩余量	Target torque reserve
+下列性能按磁路初筛计算。请在二维有限元中重新求解设计点。	The performance figures below come from circuit screening. Run 2D FEM to recalculate the design point.
+几何和绕组已锁定。磁路初筛采用独立电流。工程只保存设计点输入，场解需重新计算。	Geometry and winding are locked. Circuit screening uses its own currents. The project stores the FEM inputs. Run FEM again to see field results.
+查看磁场	View field
+导出工程	Export project

@@ -1,0 +1,19 @@
+Pressure-dependent power loss in one uncoated electrical steel specimen series
+Mateus Botani de Dias, Fernando Landgraf, Ramon Martin and Luiz Alberto Franco (2020).
+The deleterious effect of compressive stress on magnetic properties of uncoated electrical steel.
+Mendeley Data, version 2. DOI 10.17632/fb6jp8t374.2
+https://data.mendeley.com/datasets/fb6jp8t374/2
+
+Source data retained under CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+Motor Master changes include selection of the 0, 2 and 4 MPa conditions, checking the
+reported means and population standard deviations against three individual tests,
+normalizing labels and units, and reformatting data for display and export.
+Nominal conditions are 1.7 T and 60 Hz. No B-H curves are distributed from this source.
+The other pressure levels are omitted due to differences between the summary and
+the individual measurements. The data are for comparison only. No endorsement by
+the authors or their institutions is implied.
+
+Source summary file    Magnetic properties for several compressive stresses.xlsx
+SHA-256    28d498cb65539e82f33607342665e7f3a41b9b1aecac4137c6b77da65378b602
+See docs/other-experiments.md and tools/rebuild-experiments.py for the checks.

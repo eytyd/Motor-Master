@@ -1,0 +1,32 @@
+高效率	High efficiency
+多工况	Load points
+损耗与效率	Losses & efficiency
+合并损耗	Lumped loss
+分项估算	Detailed
+电机效率	Motor η
+系统效率	System η
+直流铜耗	DC copper loss
+合并损耗与效率	Lumped loss & efficiency
+分项损耗与效率	Detailed losses & efficiency
+定子齿质量	Stator tooth mass
+定子轭质量	Stator yoke mass
+磁滞损耗	Hysteresis
+铁心涡流损耗	Core eddy currents
+定子铁损	Stator core loss
+定子齿铁损	Stator tooth loss
+定子轭铁损	Stator yoke loss
+铁损数据表	Core loss data
+机械损耗	Mechanical loss
+摩擦损耗	Friction
+风阻损耗	Windage
+其余未建模损耗	Residual motor loss
+合并附加损耗	Lumped extra loss
+电机总损耗	Total motor loss
+驱动器损耗	Drive loss
+电机输入功率	Motor input
+损耗参数来源	Loss data source
+请核对分项损耗参数和来源。	Check the loss parameters and their source.
+分项损耗计算所需的尺寸或磁密无效。	Check core dimensions and flux densities for the loss calculation.
+合并损耗模式。未单独估算铁损和机械损耗，效率仅包含已输入损耗、铜耗及相应驱动器损耗。	Lumped model. Core and mechanical losses are not estimated individually. Efficiency includes specified losses, copper loss and, at the DC bus, drive loss.
+分项模式以开路峰值磁密估算定子基波铁损。每千克磁滞损耗与频率和磁密的指数次方成正比，涡流项与频率和磁密的乘积平方成正比。摩擦为恒转矩，风阻按转速三次方折算。	The detailed model estimates fundamental stator loss from peak open-circuit flux density. Hysteresis scales with f × B^α and eddy loss with (f × B)². Friction torque is constant. Windage scales with speed cubed.
+等效轴侧损耗包括定子铁损、机械损耗和其余未建模损耗。未计转子谐波、磁钢涡流、附加铁损、脉宽调制及交流铜耗。电机效率与含驱动器的系统效率分列。	Core, mechanical and residual losses are referred to the shaft. Rotor harmonics, magnet eddy currents, excess loss, PWM and AC copper losses are omitted. Only system efficiency includes the drive.

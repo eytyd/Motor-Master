@@ -1,0 +1,48 @@
+# Interior PM design, steady-state results and current sweep
+转子尺寸搜索	Rotor dimension search
+逐项变化磁极覆盖率 ±6 个百分点、外磁桥厚 ±0.2 mm、V 形夹角 ±10°，跳过越界值。	Each trial changes one input by ±6 percentage points of pole coverage, ±0.2 mm of outer bridge thickness or ±10° of V angle. Values outside the limits are skipped.
+逐项变化磁极覆盖率 ±6 个百分点、外磁桥厚 ±0.2 mm，跳过越界值。	Each trial changes one input by ±6 percentage points of pole coverage or ±0.2 mm of outer bridge thickness. Values outside the limits are skipped.
+磁钢单片宽度	Magnet width per piece
+电流角扫描	Current angle sweep
+极弧 / 磁桥 / 夹角	Arc / bridge / angle
+极弧 / 磁桥	Arc / bridge
+直轴峰值电压	Peak d-axis voltage
+交轴峰值电压	Peak q-axis voltage
+MTPA 所需线电压有效值	Required L–L RMS at MTPA
+直轴气隙基波	d-axis air-gap fundamental
+交轴气隙基波	q-axis air-gap fundamental
+极间铁心磁密	Interpole iron flux density
+极靴磁密	Pole cap flux density
+磁化曲线上限	B-H flux density limit
+两片磁钢共用磁桥支路。外磁桥与中间磁桥按相同磁密估算，未求解各处局部峰值。	The two magnets share one bridge branch. The model assumes equal flux density in the outer and center bridges and omits local peaks.
+先搜索满足轴功率需求的最小电流点。若该点线电压超限，在负直轴电流区继续搜索可行的弱磁点。	The solver minimizes current at the requested shaft power. If line voltage exceeds the limit, it searches for a feasible field-weakening point with negative d-axis current.
+内埋磁路 · 开路	IPM circuit · open circuit
+内埋磁路 · 带载	IPM circuit · loaded
+电流与转矩	Current and torque
+限压弱磁	Voltage-limited field weakening
+最大转矩电流比	MTPA
+磁阻转矩	Reluctance torque
+永磁转矩	PM torque
+磁阻转矩占比	Reluctance torque share
+直轴峰值电流	Peak d-axis current
+交轴峰值电流	Peak q-axis current
+同交轴电流下的零直轴磁链	Flux linkage ψd(0, Iq)
+开路相磁链峰值	Peak open-circuit phase linkage
+双轴电感 · 每相	dq inductances · per phase
+直轴割线电感	Secant Ld
+凸极比 Lq / Ld	Saliency ratio Lq / Ld
+直轴主电感	d-axis main inductance
+交轴主电感	q-axis main inductance
+总漏感	Total leakage inductance
+外磁桥磁密	Outer bridge flux density
+中间磁桥磁密	Center bridge flux density
+磁桥漏磁比	Bridge leakage fraction
+以所填磁极覆盖率、外磁桥厚及 V 形夹角为中心搜索。锁定整套参数可固定选中尺寸。	The search varies pole coverage, outer bridge thickness and V angle around your inputs. Lock all parameters to keep the selected dimensions.
+以所填磁极覆盖率及外磁桥厚为中心搜索。锁定整套参数可固定选中尺寸。	The search varies pole coverage and outer bridge thickness around your inputs. Lock all parameters to keep the selected dimensions.
+内转子，单层对称内埋磁钢，沿厚度方向平行充磁。三相 Y 接双层绕组，正弦 FOC。外磁桥厚按磁体外角到转子外圆的最薄处计算。	The inner rotor has one symmetric layer of buried magnets magnetized through their thickness. The drive uses sinusoidal FOC and a three-phase wye, double-layer winding. Outer bridge thickness is measured from a magnet corner to the rotor surface at the narrowest point.
+以基波稳态磁路估算磁桥漏磁与凸极效应。未单独建模隔磁孔，未校核转矩脉动、退磁、温升或转子强度。需独立验证。	A steady-state fundamental model estimates bridge leakage and saliency. Additional flux barriers, torque ripple, demagnetization, temperature rise and rotor strength require separate analysis. Verify estimates independently.
+电流采用相峰值，超前角从正 q 轴向负 d 轴量取。Ld = [ψd(Id,Iq) − ψd(0,Iq)] / Id，Lq = ψq / Iq。电流为零时取对应极限。	Currents use phase peaks. Advance is measured from +q toward −d. Ld = [ψd(Id,Iq) − ψd(0,Iq)] / Id and Lq = ψq / Iq. At zero current the corresponding limit applies.
+永磁转矩按同一 Iq 下的 ψd(0,Iq) 折算，磁阻转矩为总电磁转矩减去该项。分量随磁链口径变化。	PM torque uses ψd(0,Iq) at the same q-axis current. Reluctance torque is the remaining electromagnetic torque. This split depends on the flux linkage convention.
+电流角扫描仅校核所选方案。手动试算不修改设计输入，计算书记录自动求解的工作点。	The sweep checks the selected design only. Manual probes leave the design inputs unchanged. This report records the automatic operating point.
+磁桥超出磁化曲线时保持末点极化，按真空磁导率延伸。	Beyond the measured B-H range, the bridge model holds polarization at the final value and extends B with the vacuum permeability.
+未指定材料时采用合成 B-H 曲线，仅供初筛。	When no material is selected the model uses a synthetic B-H curve for initial screening only.

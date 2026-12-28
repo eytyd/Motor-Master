@@ -1,0 +1,27 @@
+带载磁路与分项电感	Loaded magnetic circuit and inductance
+充磁方向	Magnetization
+平行充磁	Parallel magnetization
+径向充磁	Radial magnetization
+带载磁路 · 直轴电流为零	Loaded magnetic circuit · zero d-axis current
+交轴基波峰值电流	Peak fundamental q-axis current
+电枢反应基波磁密	Fundamental armature reaction
+合成基波磁密	Resultant fundamental flux density
+带载齿部磁密	Loaded tooth flux density
+带载定子轭磁密	Loaded stator yoke flux density
+带载转子背铁磁密	Loaded rotor yoke flux density
+直轴磁链	d-axis flux linkage
+交轴磁链	q-axis flux linkage
+交轴割线电感	Secant Lq
+直轴增量电感	Incremental Ld
+交轴增量电感	Incremental Lq
+交叉增量电感	Incremental Ldq
+带载铁心磁势降	Loaded core MMF drop
+电流迭代次数	Current iterations
+电磁转矩	Electromagnetic torque
+带载齿轭磁密超出 B-H 曲线，未作外推。	Loaded flux density exceeds the B-H curve. No extrapolation.
+带载磁路无法求解，请核对绕组与磁路。	Cannot solve the loaded circuit. Check the winding and magnetic path.
+带载电流与铁损迭代未收敛。	Current and core loss did not converge.
+带载齿或轭磁密超过初筛上限	Loaded tooth or yoke flux exceeds the screening limit
+平行充磁，按极坐标求解至第 127 次奇空间谐波。槽口按卡特系数等效，叠压系数 0.95。齿、轭初筛上限为 1.95 T、1.90 T。	The polar solution assumes parallel magnetization and includes odd spatial harmonics up to order 127. It uses Carter’s coefficient for slot openings and a stacking factor of 0.95. Screening limits are 1.95 T for teeth and 1.90 T for yokes.
+点），分段线性插值，不外推。	points) with piecewise linear interpolation and no extrapolation.
+磁钢与电枢基波按正交合成，齿轭共用饱和修正。按带载磁密迭代电流与分项铁损。FOC 用交轴割线电感，六步按基波估算电枢反应。未求解局部饱和和不可逆退磁。	Magnet and armature fundamentals are in quadrature. Teeth and yokes share a saturation correction. Current and core loss are iterated with loaded flux density. FOC uses secant Lq. Six-step armature reaction uses the fundamental. Local saturation and irreversible demagnetization are excluded.

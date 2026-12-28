@@ -1,0 +1,25 @@
+UFSC / GRUCAD · Non-oriented electrical steel under mechanical load
+Experimental Data on Non-Oriented Electrical Steel Sheets Magnetic Characteristics under Mechanical Loading
+Mendeley Data, v1, published 2025-08-21
+Indiara Pitta Corrêa da Silva, Gustavo Felipe Martin Nascimento, Yuri Gabriel Langaro,
+Nelson Jhoe Batistela, Nelson Sadowski and Jean Vianei Leite
+https://doi.org/10.17632/hgzgpcvjxk.1
+https://data.mendeley.com/datasets/hgzgpcvjxk/1
+
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+Please keep the author, source and licence details, link to the licence and indicate changes.
+No endorsement by the researchers or their university is implied. No warranty is given.
+
+Measurement method and sample properties (Table 1)
+https://doi.org/10.3389/fenrg.2025.1693237
+
+Motor Master adaptations
+27 directional and loading conditions, with density and thickness as reported.
+Parsed decimal-comma fields. Preserved acquisition order for selected cycles.
+Energy per cycle in J/kg multiplied by nominal frequency gives W/kg.
+For solver use, retained only cross-checked 50 and 100 Hz loss rows.
+The separate amplitude tables use half peak-to-peak H and B.
+Loop-integral checks, exclusions and frequency limits are documented in docs/experiments.md.
+1 Hz cycles illustrate low-frequency behaviour and never supply a static B-H law.
+Original workbook, software, article graphics and lab images are not redistributed.
