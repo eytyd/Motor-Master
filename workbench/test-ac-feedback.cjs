@@ -1,0 +1,52 @@
+// SPDX-License-Identifier: GPL-3.0-only
+'use strict'
+const assert=require('node:assert/strict')
+const D=require('./ac-design'),F=require('./ac-fem')
+const close=(a,b)=>assert.ok(Math.abs(a-b)<1e-8*Math.max(1,Math.abs(b)))
+const manual={structure:'synrm',watts:2200,line:12,limit:2,od:108,bore:62,stack:74,shaft:16,gap:.4,
+ Q:12,poles:4,turns:25,slotDepth:13,slotWidth:7,opening:2.3,tip:.8,layers:2}
+const model=D.prepare(manual)
+assert.ok(model.ok)
+assert.equal(F.refine({...model,options:{budget:3}}).error,'options')
+assert.equal(F.refine({...model,options:{linearMuR:2000}}).error,'options')
+assert.equal(F.refine({...model,options:{endLeakage:false}}).error,'options')
+assert.equal(F.refine({...model,a:{...model.a,c:{...model.a.c,area:8.5}}}).error,'geometry')
+assert.equal(F.refine({...model,x:{...model.x,turns:12}}).error,'geometry')
+assert.equal(F.refine(model,()=>false).error,'cancelled')
+const refusal=F.refine({...model,options:{budget:4,current:2,angle:45,field:false}})
+assert.ok(refusal.ok&&!refusal.accepted)
+assert.ok(refusal.reasons.includes('power')&&refusal.reasons.includes('voltage'))
+assert.ok(refusal.verifiedPower<manual.watts&&refusal.history.length>=2)
+assert.ok(refusal.history.every(r=>r.current<=manual.limit&&r.J<=7.000000001))
+assert.equal(refusal.history.at(-1).stage,'verify')
+assert.equal(refusal.result.field,null)
+assert.ok(refusal.result.rows.length>=12)
+function test(mode){
+ const z=D.generate(mode,D.clean()[mode]),a=z.candidates[0],x=z.x
+ const im=mode==='cage',capture=[],frozen=JSON.stringify({x,a})
+ const out=F.refine({x,a,options:{field:true}},p=>{capture.push(p)})
+ assert.equal(out.ok,true,out.error)
+ assert.equal(out.accepted,true,out.reasons.join(','))
+ assert.equal(JSON.stringify({x,a}),frozen)
+ const s=out.result.summary,n=out.result.rows.length
+ assert.ok(n>=(im?3:12)&&n===out.options.samples)
+ assert.equal(out.result.field.az.length,out.result.mesh.nodes)
+ assert.ok(out.verifiedPower>=x.watts&&out.shaftPower<=1.1*x.watts)
+ assert.ok(out.current<=x.limit&&out.J<=7.000000001&&out.peakVoltage<=x.line)
+ assert.ok(out.airFlux<=1.05&&out.yoke<=1.9&&out.agreement<=5)
+ if(im)assert.ok(s.slip>0&&s.slip<=.12)
+ const speed=s.rpm*Math.PI/30,drag=a.c.friction*(s.rpm/a.c.ns)**2
+ close(out.shaftPower,s.torque*speed-drag)
+ close(out.targetTorque,(x.watts+drag)/speed)
+ close(out.verifiedPower,Math.min(s.stressTorque,s.dqTorque,s.torque)*speed-drag)
+ close(out.peakVoltage,Math.max(...out.result.rows.map(v=>v.voltage)))
+ assert.ok(out.history[0].shaftPower<x.watts&&out.history.length<=7)
+ assert.equal(out.history.at(-1).stage,'verify')
+ assert.equal(capture[0].phaseName,'screen')
+ assert.equal(capture.at(-1).phaseName,'verify')
+ assert.ok(capture.every((p,i)=>p.done<=p.total&&(!i||p.done>=capture[i-1].done)))
+ assert.equal(capture.at(-1).done,capture.at(-1).total)
+ console.log(mode+' verified',out.current,'A',out.angle??out.slip,out.verifiedPower,'W',out.peakVoltage,'V')
+}
+if(!process.argv.includes('--quick'))for(const mode of D.kinds)test(mode)
+console.log('AC feedback checks passed')

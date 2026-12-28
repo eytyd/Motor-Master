@@ -1,0 +1,58 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
+.pm-load{padding:14px 18px;min-width:0;max-width:100%;font-size:13px;line-height:1.5;color:var(--ink);container-type:inline-size}
+.pm-load [hidden]{display:none!important}
+.pm-load .ld-row,.pm-load .ld-counts,.pm-load .ld-facts{display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap}
+.pm-load .ld-row>strong:first-child,.pm-load .ld-actions>span{margin-right:auto}
+.pm-load .ld-head strong{font-size:15px}
+.pm-load button{min-height:30px;font-size:12px;padding-inline:9px;white-space:normal}
+.pm-load p{font-size:12px;line-height:1.55;color:var(--muted);margin:9px 0;overflow-wrap:anywhere}
+.pm-load h3{font-size:14px;line-height:1.45;margin:10px 0 6px;padding-top:10px;border-top:1px solid var(--edge)}
+.pm-load .ld-notice{font-size:13px;background:var(--pale);border-left:3px solid var(--brand);padding:9px 10px;margin:9px 0;color:var(--ink);overflow-wrap:anywhere}
+.pm-load .ld-notice button{margin:3px}
+.pm-load .ld-notice .ld-row{margin-top:6px;align-items:end}
+.pm-load .ld-notice input{height:33px;max-width:150px}
+.pm-load [role="alert"],.pm-load .ld-fail,.pm-load [data-load-notice]{color:#a53120}
+.pm-load .ld-pass{color:#09634c}
+.pm-load [data-load-status]{margin-top:9px;line-height:1.45;font-size:13px;color:var(--muted)}
+.pm-load .ld-counts,.pm-load .ld-facts,.pm-load .ld-actions,.pm-load [data-load-badge]{font-size:12px;gap:5px 15px;color:var(--muted);font-variant-numeric:tabular-nums}
+.pm-load .ld-counts,.pm-load .ld-facts{margin:6px 0 9px}
+.pm-load .ld-fields{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:end;gap:8px 10px}
+.pm-load .ld-meta{grid-template-columns:minmax(0,1fr) minmax(0,1.65fr) minmax(0,.8fr)}
+.pm-load .ld-fields label{color:var(--muted);overflow-wrap:anywhere;font-size:12px;line-height:1.35;min-width:0}
+.pm-load .ld-fields :is(input,select){display:block;width:100%;height:33px;margin:4px 0 0;font-size:13px;padding:5px 7px;color:var(--ink);min-width:0;font-variant-numeric:tabular-nums}
+.pm-load .ld-fields :disabled{opacity:1;background:var(--shade)}
+.pm-load .ld-fields [aria-invalid="true"]{border-color:#bb675a}
+.pm-load .ld-fields input::placeholder{font-size:12px}
+.pm-load .ld-scroll{overflow:auto;max-width:100%;max-height:270px}
+.pm-load table{border-collapse:separate;border-spacing:0;width:100%;font-size:12px;font-variant-numeric:tabular-nums;text-align:right;line-height:1.3}
+.pm-load :is(td,th){padding:6px 7px;vertical-align:middle;border-bottom:1px solid var(--edge)}
+.pm-load th{font-weight:500;color:var(--muted);text-align:right}
+.pm-load td{white-space:nowrap}
+.pm-load thead th{position:sticky;top:0;background:var(--shade);vertical-align:bottom}
+.pm-load th:first-child{text-align:left}
+.pm-load .ld-scroll button{padding:0 2px;min-height:21px}
+.pm-load tbody tr:hover{background:var(--pale)}
+.pm-load .ld-point{padding:11px 0 12px;border-top:1px solid var(--edge);min-width:0}
+.pm-load .ld-point>.ld-row{margin-bottom:7px}
+.pm-load [data-load-notice]:not(:empty){margin-top:8px;font-size:12px}
+.pm-load .ld-compare thead th{padding-block:5px}
+.pm-load .ld-actions{margin-top:2px}
+@container (max-width:670px){
+ .pm-load .ld-fields:not(.ld-meta){grid-template-columns:repeat(3,minmax(0,1fr))}
+ .pm-load .ld-fields label:has([data-load-field="port"]){grid-column:1/3}
+ .pm-load .ld-fields label:has([data-load-field="magTemp"]){grid-column:span 2}
+ .pm-load :is(td,th){padding:5px}
+}
+@container (max-width:460px){
+ .pm-load .ld-fields,.pm-load .ld-fields:not(.ld-meta){grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pm-load .ld-meta label:has([data-load-field="name"]){grid-column:1/-1;order:3}
+ .pm-load .ld-fields label:has([data-load-field="port"]),.pm-load .ld-fields label:has([data-load-field="magTemp"]){grid-column:auto}
+ .pm-load .ld-row{gap:5px}
+ .pm-load .ld-head strong{flex-basis:100%}
+ .pm-load .ld-point>.ld-row button{padding-inline:6px}
+ .pm-load .ld-notice .ld-row label{flex-basis:100%}
+ .pm-load .ld-compare th:first-child{white-space:normal}
+ .pm-load .ld-scroll:not(.ld-compare) th:first-child{position:sticky;left:0;z-index:1;background:var(--shade)}
+ .pm-load .ld-scroll:not(.ld-compare) thead th:first-child{z-index:2}
+}
+@media(max-width:620px){.pm-load{padding:11px}}

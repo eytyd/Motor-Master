@@ -1,0 +1,50 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
+.pm-material-bar.pm-loss-bar{border-top:0}
+#modal.wide:has(#loss-form){width:min(94vw,860px);max-height:92vh;max-height:92dvh}
+#modal:has(#loss-form) .modal-body{padding:0}
+#loss-form{font-size:13px;color:var(--ink);line-height:1.5}
+#loss-form [hidden]{display:none!important}
+#loss-form .loss-main{padding:16px 21px 10px}
+#loss-form :is(input,textarea,select,button,label){min-width:0}
+#loss-form :is(input,textarea,select){font:inherit;color:var(--ink);border:1px solid var(--field-edge,var(--edge));border-radius:4px;background:white}
+#loss-form :is(input,select){height:36px}
+#loss-form :is(input,textarea,select):focus{outline:2px solid var(--teal);outline-offset:1px}
+#loss-form label{display:flex;flex-direction:column;justify-content:flex-end;gap:4px;color:var(--muted);font-weight:500}
+#loss-form label input{font-weight:400}
+#loss-form :is(.loss-inputs,.loss-meta,.loss-data){display:grid;gap:12px;margin-block:12px}
+#loss-form .loss-inputs{grid-template-columns:repeat(3,minmax(0,1fr))}
+#loss-form .loss-meta{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+#loss-form .loss-data{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
+#loss-form :is(.loss-head,.loss-actions,.loss-tools,[data-loss=notice]){display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#loss-form :is(.loss-actions,.loss-inspector .loss-head){justify-content:space-between}
+#loss-form [data-loss=mode]{width:auto;max-width:100%}
+#loss-form button:disabled{opacity:.5;cursor:default}
+#loss-form .link{margin-left:auto;min-height:27px;color:var(--teal);background:transparent;padding:0;border:0}
+#loss-form .link:hover{text-decoration:underline}
+#loss-form p{margin:0}
+#loss-form :is(.loss-hint,.loss-inspector,[data-loss=notice]){font-size:12px;color:var(--muted)}
+#loss-form .loss-bottom{border-top:1px solid var(--edge);padding-top:12px}
+#loss-form .loss-inspector{display:flex;flex-direction:column;gap:6px;min-width:0}
+#loss-form [data-loss=frequency]{width:auto;max-width:100%;height:30px}
+#loss-form [data-loss=chart]{display:grid;flex:1;place-items:center;position:relative;border:1px solid var(--edge);border-radius:4px;min-height:134px}
+#loss-form [data-loss=chart] svg{position:absolute;inset:0;width:100%;height:100%}
+#loss-form textarea{padding:7px 9px;resize:vertical;width:100%;height:clamp(185px,26vh,250px);min-height:125px;tab-size:10;white-space:pre;font:13px/1.6 Consolas,monospace}
+#loss-form [data-loss=preview]{background:var(--pale);border-left:3px solid var(--teal);padding:7px 10px;color:var(--ink)}
+#loss-form [data-loss=synthetic]{margin-bottom:6px;color:var(--teal);font-weight:500}
+#loss-form [data-loss=notice]{margin-top:8px}
+#loss-form [data-loss=notice] span{flex:1}
+#loss-form [aria-invalid=true]{border-color:#aa4024}
+#loss-form :is(.loss-error,.loss-note){color:#a12c21}
+#loss-form .loss-footer{position:sticky;bottom:0;z-index:2;background:white;border-top:1px solid var(--edge);padding:11px 21px 13px}
+#loss-form .loss-footer p{margin-bottom:9px;max-height:15vh;overflow:auto}
+#pm-loads{min-width:0}
+.pm-view .pm-tabs{flex-wrap:wrap}
+@media(max-width:680px){
+ #loss-form :is(.loss-main,.loss-footer){padding:10px 13px}
+ #loss-form :is(.loss-data,.loss-meta,.loss-inputs){grid-template-columns:minmax(0,1fr);gap:8px}
+ #loss-form .loss-tools{order:1;flex-basis:100%}
+ #loss-form .loss-actions button{padding-inline:6px;font-size:12px}
+ #loss-form [data-loss=chart]{width:100%;min-height:0;aspect-ratio:387/182}
+ #loss-form textarea{height:145px}
+ .pm-view .pm-tabs{justify-content:center}
+}

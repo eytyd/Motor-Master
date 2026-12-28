@@ -1,0 +1,52 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
+/* Slot design shares the winding input controls, including hidden draft fields. */
+.inputs .design-tabs{gap:6px}
+.design-tabs button{white-space:nowrap}
+#slotFields[hidden],#slotFields [hidden]{display:none}
+#slotFields{container-type:inline-size}
+#slotFields [data-slot=d_SLOT_SERIES]{grid-column:1/-1}
+#slotFields .fieldtop label{font-size:12px}
+#slotFields .input select{padding-left:3px}
+#slotFields .input input{min-width:0}
+#slotFields .input input[type=number]{padding-right:3px}
+#slotFields #slotWireStatus{color:var(--teal)}
+.sf-card,.sf-list{container-type:inline-size;overflow-wrap:anywhere}
+.sf-card p,.sf-list p{font-size:12px;color:#516c7e;margin-top:10px;line-height:1.65}
+.sf-card .link,.sf-list .link{font-size:13px;min-height:26px;padding:0}
+.sf-card .sf-title{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#f3f7fa;border-radius:7px;padding:9px 12px;color:#304f67;font-size:13px}
+.sf-pair{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:center;margin:15px 0}
+#slotDiagram{width:100%;max-width:360px;height:auto;display:block;justify-self:center}
+.sf-stats>div{display:flex;align-items:baseline;justify-content:space-between;gap:7px;padding:6px 0;border-bottom:1px solid #e8eef2;color:var(--muted);font-size:12px}
+.sf-stats>div b{color:var(--ink);text-align:right;font-size:13px;font-weight:550}
+.sf-meter{--bar:#007d72;color:var(--bar);margin:0 0 8px}
+.sf-meter.copper{--bar:#ad551f}
+.sf-meter.excess{--bar:#b73c32}
+.sf-meter .row{justify-content:space-between;font-size:13px}
+.sf-meter b{font-size:20px}
+.sf-meter>div+div{position:relative;background:#ebeff4;height:7px;border-radius:5px}
+.sf-meter i{display:block;height:100%;background:var(--bar);border-radius:inherit}
+.sf-meter em{display:block;position:absolute;height:13px;width:2px;top:-3px;background:#16364e}
+.sf-card details{border-top:1px solid var(--edge);margin-top:12px;padding-top:10px}
+.sf-card summary{color:var(--teal);font-size:13px}
+.sf-list h3{font-size:14px;margin:14px 0 8px}
+.sf-list .heading .tag{white-space:normal;text-align:right;max-width:55%}
+.sf-row{display:grid;grid-template-columns:minmax(0,1.55fr) 1.1fr 1fr 1fr 42px;gap:8px;align-items:center;border-bottom:1px solid #e6ecf1;padding:9px 6px;font-size:13px}
+.sf-row b{color:var(--ink);font-weight:600}
+.sf-row small{display:block;color:#577187;font-size:11px;line-height:1.35;margin-top:3px}
+.sf-row.is-used{background:#f1fcf7}
+.sf-label{font-size:12px;color:#577187;background:#f2f6f9;padding-block:6px;border-radius:6px 6px 0 0}
+.sf-list .sf-none{margin-top:3px;background:#f6f8fa;padding:9px 10px;border-radius:6px}
+@container(max-width:475px){
+ .sf-pair{grid-template-columns:1fr;gap:12px}
+ #slotDiagram{max-width:310px}
+ .sf-row{padding:10px 0;grid-template-columns:1.35fr 1fr 1fr 1fr 36px;gap:4px;font-size:11px}
+ .sf-row small{font-size:10px}
+ .sf-row .link{font-size:12px}
+ .sf-row .tag{padding:2px 3px;font-size:11px}
+ .sf-card .sf-title .tag{flex:none}
+}
+@media(max-width:570px){
+ .inputs .design-tabs button{font-size:12px;padding:0}
+ .inputs .design-tabs{gap:3px}
+ #slotFields .grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:9px}
+}
