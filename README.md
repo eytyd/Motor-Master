@@ -1,5 +1,4 @@
-# Motor-Master
-A lightweight motor design and evaluation software
+# Motor-Master A lightweight motor design and evaluation software
 Hello everyone, I'm eytyd. I'm currently trying to develop a lightweight open-source motor design and motor evaluation software. I named him MotorMaster and I like this name. I designed four logos of different colors for him. Yes, the motor on this logo is the first one I designed and made. It is unique.
 
 Now let's come back to this software, which I designed and implemented through Chat GPT. My original intention was to provide engineers, educators and students with a lightweight and free motor design software. It also comes with many calculators needed in the motor field. One of my favorite features is that when you see a motor, it can restore the design parameters of the motor as accurately as possible based on the information you obtain, although this feature has not been realized yet. Hahaha.
