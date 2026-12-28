@@ -1,0 +1,40 @@
+# SPDX-License-Identifier: GPL-3.0-only
+name: Build and test
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  engine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: node tools/source-files.cjs
+      - run: node workbench/build.cjs
+      - run: node workbench/release/examples.cjs
+      - run: node tools/verify.cjs
+      - run: node tools/test.cjs all
+  desktop:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - shell: pwsh
+        run: ./tools/package-windows.ps1
+      - name: Verify standalone material library
+        run: node dist/Materials/workbench/material-pack.cjs --verify
