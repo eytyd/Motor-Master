@@ -1,3 +1,5 @@
+**[⬇ Download for Windows x64 (ZIP)](https://github.com/eytyd/Motor-Master/releases/download/v1.1.0-beta.7/Motor-Master-1.1.0-beta.7-Windows-x64.zip)**　·　**[⬇ Download the offline web app (ZIP)](https://github.com/eytyd/Motor-Master/releases/download/v1.1.0-beta.7/Motor-Master-1.1.0-beta.7-Web.zip)**
+
 # Motor Master
 
 **v1.1.0-beta.7** · [Releases](https://github.com/eytyd/Motor-Master/releases) · [Quick start](docs/quick-start.md#english) · [Build from source](#build-from-source) · [Chinese edition](README.zh-CN.md) · [GPL-3.0-only](LICENSE)

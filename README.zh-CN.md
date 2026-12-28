@@ -1,3 +1,5 @@
+**[⬇ 下载 Windows x64 版（ZIP）](https://github.com/eytyd/Motor-Master/releases/download/v1.1.0-beta.7/Motor-Master-1.1.0-beta.7-Windows-x64.zip)**　·　**[⬇ 下载离线网页版（ZIP）](https://github.com/eytyd/Motor-Master/releases/download/v1.1.0-beta.7/Motor-Master-1.1.0-beta.7-Web.zip)**
+
 # Motor Master · 电机设计工作台
 
 **1.1.0-beta.7 · 首个公开测试版**　[English](README.md)　[图文手册](docs/user-guide.md)　[快速入门](docs/quick-start.md)　[测试说明](docs/testing.md)　[版本记录](CHANGELOG.md)
