@@ -1,0 +1,29 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
+#language{width:auto;min-width:0;height:34px;border-radius:3px;padding:0 7px;font-size:13px;cursor:pointer;color:var(--ink);background-color:white}
+#top .tools{flex-shrink:0}
+html:lang(en) :is(h1,h2,h3,.label,.muted,.version,.pm-title,.summary,.notice,.tag,.pm-legend,.pm-hint,.pm-fields label,nav button){letter-spacing:normal}
+html:lang(en) :is(.formhelp,.pm-summary dt,.pm-facts dt,.pm-fields label,.pm-name,.catalogRow span,.catalogRow small,.notice p,.hero p,.entry,.field,.label){overflow-wrap:anywhere}
+html:lang(en) .pm-fields{align-items:end}
+html:lang(en) .pm-fields label{line-height:1.35}
+html:lang(en) .pm-presets{gap:6px}
+html:lang(en) .pm-presets button{padding-inline:7px}
+html:lang(en) .pm-legend{gap:4px 10px;flex-wrap:wrap}
+html:lang(en) .pm-foot button{padding-inline:8px}
+html:lang(en) .pm-tabs{gap:10px}
+html:lang(en) #inputTabs .tabs,html:lang(en) .design-tabs,html:lang(en) .results .tabs{flex-wrap:wrap;gap:2px 9px;justify-content:flex-start}
+html:lang(en) #inputTabs .tabs button,html:lang(en) .design-tabs button{flex:0 0 auto;font-size:12px;min-width:0;min-height:32px;padding:0 1px}
+html:lang(en) .pm-foot button{flex:0 1 auto;min-width:0;white-space:normal}
+html:lang(en) .pm-foot{gap:5px}
+html:lang(en) .pm-actions{flex-wrap:wrap}
+html:lang(en) .pm-material-bar span{min-width:0}
+html:lang(en) .pm-facts dd,html:lang(en) .pm-summary dd{white-space:nowrap;align-self:center}
+html:lang(en) .pm-facts dt,html:lang(en) .pm-summary dt{line-height:1.3;white-space:normal}
+html:lang(en) .pm-view .pm-bar{gap:2px 8px}
+html:lang(en) .page-title .tools{flex-wrap:wrap}
+html:lang(en) .pm-title{flex-wrap:wrap}
+html:lang(en) .version{font-size:10px}
+html:lang(en) .bottom button{white-space:normal}
+@media(max-width:1200px){html:lang(en) #savehint{display:none}html:lang(en) #top .tools{gap:5px}html:lang(en) .theme-open span{display:none}}
+@media(max-width:1030px){html:lang(en) nav button{font-size:12px;padding:0 5px}html:lang(en) nav button svg{display:none}html:lang(en) #rail{gap:5px}}
+@media(max-width:760px){html:lang(en) nav button>span:not(.short){display:none}html:lang(en) nav button>span.short{display:block}#language{font-size:12px;padding:0 3px}html:lang(en) #top .tools{gap:2px}html:lang(en) #top .tools button{padding:0 5px;font-size:12px}}
+@media(max-width:600px){#top{display:grid;grid-template-columns:minmax(0,1fr);height:auto;gap:3px;padding:5px 10px 8px}#top #projectname{max-width:100%;padding:0;min-height:21px;font-size:12px}#top .tools{justify-content:space-between;flex-wrap:wrap}#top .tools button{min-height:31px}#language{height:31px}html:lang(en) .pm-tabs{gap:5px}html:lang(en) .pm-tabs button{font-size:12px}html:lang(en) #rail nav button{font-size:11px;padding-inline:3px}}
