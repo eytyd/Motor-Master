@@ -10,6 +10,7 @@ LICENSE
 NOTICE.md
 README.en.md
 README.md
+README.zh-CN.md
 SECURITY.md
 docs/experiments.md
 docs/hefmag.md
@@ -20,7 +21,9 @@ docs/images/examples.png
 docs/images/projects.png
 docs/images/research.png
 docs/images/review.png
+docs/images/servo-en.png
 docs/images/servo.png
+docs/images/steel-comparison-en.png
 docs/images/steel-comparison.png
 docs/images/steel-library.png
 docs/magnet-model.md
