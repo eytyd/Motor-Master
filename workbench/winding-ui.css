@@ -1,0 +1,44 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
+/* Design winding workspace and copper size selector. */
+@media(min-width:851px){
+ .split.design.winding-mode{grid-template-columns:minmax(346px,.85fr) minmax(0,1.3fr)}
+}
+.design-tabs{margin:14px 0 8px}
+.inputs .design-tabs button{flex:1}
+#windingFields [hidden],#windingFields[hidden],#workFields[hidden]{display:none}
+#windingFields{container-type:inline-size}
+.w-presets{display:flex;flex-wrap:wrap;align-items:center;font-size:12px;color:var(--muted);gap:6px;margin:10px 0}
+.w-presets button{color:#136961;background:#eff9f7;border:1px solid #cce7e3;border-radius:6px;min-height:29px;font-size:12px;padding:2px 7px}
+.w-presets button:hover{border-color:var(--teal)}
+.w-group{margin-top:15px;padding-top:13px;border-top:1px solid var(--edge)}
+.w-group h3{margin:0;font-size:14px}
+.w-group>.row{margin-bottom:8px;justify-content:space-between}
+.w-group p,.w-new p,.w-math p{font-size:12px;color:#526c7d;margin:6px 0 10px}
+.w-group .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px}
+.w-group [data-slot=d_WSEQ]{grid-column:1/-1}
+.w-group .field:not([data-slot=d_WSEQ]):not([data-slot=d_WIRE_R])>small:not(.fieldError):not(.inference-note){display:none}
+#d_WSEQ{font-family:Consolas,monospace;letter-spacing:.08em}
+.w-group .link,.w-trial .link{min-height:26px;font-size:13px;padding:0}
+@container(max-width:300px){.w-group .grid{column-gap:9px}.w-group .grid .field:has(.pair){grid-column:1/-1}}
+.w-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(165px,100%),1fr));gap:8px;margin-top:12px}
+.w-stats div{padding:9px 12px;border-radius:7px;background:#f3f7fa;display:grid}
+.w-stats span{color:#577084;font-size:12px}
+.w-stats b{font-size:15px;color:#173a53;font-weight:600;overflow-wrap:anywhere}
+.w-math details{margin-top:11px}
+.w-math summary{min-height:28px;font-size:13px;color:var(--teal)}
+.w-math p{padding-left:10px;border-left:2px solid var(--edge)}
+.card.w-trial{padding:12px 17px;display:flex;justify-content:space-between;flex-wrap:wrap;align-items:center;gap:6px;color:#81541c;font-size:13px;background:#fff9ed;border-color:#f2dfb9}
+.wire-filter{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr) minmax(0,1fr);gap:12px;color:#475f73;font-size:12px}
+.wire-filter input,.wire-filter select{display:block;font-size:13px;margin-top:5px;color:var(--ink)}
+#wireNote,.wire-caveat{font-size:12px;line-height:1.7;margin:12px 0 4px;color:#526c7d;overflow-wrap:anywhere}
+#wireRows{height:min(400px,47vh);overflow:auto;border:1px solid var(--edge);border-radius:8px;margin-top:12px}
+.wire-row{display:grid;grid-template-columns:1.4fr 1fr 1fr 48px;gap:8px;align-items:center;text-align:left;width:100%;padding:9px 14px;border:none;border-radius:0;color:#34526b;font-size:13px;white-space:normal;border-bottom:1px solid #e5ecf1}
+.wire-row strong{color:var(--teal);text-align:right}
+div.wire-row{position:sticky;top:0;background:#eef4f8;color:#516d81;font-size:12px}
+button.wire-row:hover{background:#eefaf8}
+@media(max-width:640px){
+ .wire-filter{grid-template-columns:1fr 1fr;gap:8px}
+ .wire-filter label:first-child{grid-column:1/-1}
+ .wire-row{padding:9px 6px;grid-template-columns:1.15fr 1fr 1fr 30px;gap:4px;font-size:12px;overflow-wrap:anywhere}
+ .winding-mode .w-group .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}

@@ -1,0 +1,176 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
+/* Logo palettes. Brand is a fill, bright is for dark surfaces, and teal
+   keeps the legacy name for a readable accent on white and tinted panels. */
+html[data-theme="yellow"]{
+  --ink:#191c1c; --muted:#505858; --teal:#604900;
+  --dark:#1d1e1e; --bright:#ffea00; --brand:#ffd600; --onbrand:#171815;
+  --bg:#eff0ee; --edge:#cdd1ce; --pale:#fff7ca; --plate:#ffd600;
+}
+html[data-theme="navy"]{
+  --ink:#102942; --muted:#4c5f74; --teal:#8c3a00;
+  --dark:#05234a; --bright:#ffab4b; --brand:#ff8000; --onbrand:#04182d;
+  --bg:#edf2f8; --edge:#c8d4e2; --pale:#fff1df; --plate:#e2ebf7;
+}
+html[data-theme="ice"]{
+  --ink:#071f42; --muted:#496277; --teal:#00616c;
+  --dark:#01174a; --bright:#00fbfe; --brand:#00fbfe; --onbrand:#01174a;
+  --bg:#edf4fa; --edge:#c3d6e3; --pale:#d6fbff; --plate:#09316a;
+}
+html[data-theme="red"]{
+  --ink:#1f1a19; --muted:#64524e; --teal:#a61518;
+  --dark:#161516; --bright:#ff8276; --brand:#ef1c1a; --onbrand:#000;
+  --bg:#fcf4e9; --edge:#ddcfc1; --pale:#ffe8de; --plate:#fcf4e9;
+}
+html[data-theme]{
+  --shade:color-mix(in srgb,var(--bg) 64%,white);
+  --rule:color-mix(in srgb,var(--edge) 72%,white);
+  --field-edge:color-mix(in srgb,var(--muted) 38%,var(--edge));
+  --accent-edge:color-mix(in srgb,var(--teal) 40%,var(--pale));
+  --rail-text:color-mix(in srgb,var(--dark) 12%,white);
+  --rail-muted:color-mix(in srgb,var(--dark) 32%,white);
+  --rail-rule:color-mix(in srgb,var(--dark) 78%,white);
+  --rail-hover:color-mix(in srgb,var(--dark) 89%,white);
+}
+::selection{color:var(--onbrand);background:var(--brand)}
+:focus-visible{outline-color:var(--teal)}
+
+/* Navigator and project bar */
+#rail{background:var(--dark);color:var(--rail-text);box-shadow:inset 0 3px var(--brand)}
+#rail :focus-visible{outline-color:var(--bright)}
+.brand{letter-spacing:-.25px;font-weight:700}
+.brand img{background:var(--plate);border-radius:50%}
+nav .label,.version{color:var(--rail-muted)}
+nav .label{font-weight:600}
+.version{border-color:var(--rail-rule)}
+.version b,.live{background:var(--bright);border-radius:1px;box-shadow:none}
+nav button,.bottom button{color:var(--rail-text);border-radius:3px}
+nav button:hover,.bottom button:hover{background:var(--rail-hover);color:#fff}
+nav button.selected,.menu button.selected{
+  background:var(--brand);color:var(--onbrand);font-weight:650;
+}
+nav button.selected svg{color:inherit}
+#projectname{color:var(--ink);font-weight:600}
+.page-title>div:first-child{border-inline-start:5px solid var(--brand);padding-inline-start:12px}
+.card,dialog,.hero{border-radius:4px}
+.card{box-shadow:none}
+.card :is(.candidate,.limitvalues>div,.torque-bound,.torque-row div,.range-trial,
+  .band-reason,.plan .option,.axial-stack,.gap-guide,.winding-context,.jointNote),
+.legacy-inputs,.input-review,.notice,.bars,code{border-radius:3px}
+
+/* The rotor illustration sits on a solid backing matched to its housing. */
+.hero{background:var(--dark);border:1px solid var(--dark)}
+.hero::before{
+  inset:0 0 0 auto;width:36%;mask-image:none;background:var(--plate);
+  clip-path:polygon(11% 0,100% 0,100% 100%,0 100%);
+}
+.schematic{width:29%;right:2.5%}
+.schematic img{filter:none}
+.hero .metric{color:var(--bright);letter-spacing:-.02em;font-weight:650}
+.hero .metric span,.hero p,.herotop{color:var(--rail-text)}
+.hero .summaryline{color:var(--rail-muted)}
+.hero .dot{color:var(--bright);opacity:1}
+
+/* Common controls. Keep invalid, over-limit and inferred states distinct. */
+button,select,input,.input,.search{border-color:var(--field-edge);border-radius:3px}
+button:hover,.input:hover,select:hover{border-color:var(--teal)}
+button:hover,.catalogRow:hover,.selector:hover,button.wire-row:hover{background:var(--pale)}
+button.primary{
+  color:var(--onbrand);background:var(--brand);font-weight:650;
+  border-color:color-mix(in srgb,var(--brand) 72%,var(--dark));
+}
+button.primary:hover{background:var(--dark);color:var(--bright);border-color:var(--dark)}
+button.full,.smallBtn,.w-presets button{border-color:var(--accent-edge)}
+button.full,.smallBtn{font-weight:600}
+button.link:hover{text-decoration:underline;text-underline-offset:3px}
+input::placeholder,.pair i{color:var(--muted);opacity:.84}
+label,.choices,.choices label,.legend,.inline,.range,.inside,.category,
+.measure,.plan .check,.step p,.record p,.resname small,summary small,.measure small,
+.field .inference-note,.mode-hint,.toolcard p.mode-hint,.jump-fields,.range-intro,
+.speedcompare span,.measureText p,.sub3,.compare3,.reject3,.difficulty,
+.limitvalues span,.limitvalues small,.limits p.muted,.torque-label small,
+.torque-bound p,.torque p.muted,.torque-cases p,.torque-row span{color:var(--muted)}
+label,.measure strong,summary strong,.menu button{color:var(--ink)}
+.menu button:hover{background:var(--pale);color:var(--teal)}
+.menu button.selected:hover{background:var(--brand);color:var(--onbrand)}
+.input select,.input span{color:var(--muted);background:var(--shade);border-color:var(--edge)}
+.field.inferred .input,.field.inferred .input :is(select,span){
+  background:var(--bg);border-color:var(--edge);
+}
+.field.inferred .input input::placeholder{color:var(--muted)}
+.field.over-input .input,.invalid .input{border-color:#bf493d}
+.field.target3{outline-color:var(--teal)}
+.pair{background:var(--shade);border-color:var(--accent-edge)}
+.input:focus-within,.search:focus-within{
+  box-shadow:0 0 0 2px color-mix(in srgb,var(--teal) 16%,transparent);
+}
+.input-mode [role=group]{background:var(--bg);border-radius:3px}
+.input-mode [aria-pressed]{color:var(--muted);border-radius:2px}
+.input-mode [aria-pressed=true]{color:var(--bright);background:var(--dark);box-shadow:none}
+.jump-fields button,.toggle,.num3{color:var(--muted);background:var(--bg);border-radius:2px}
+.jump-fields button[aria-pressed=true],.toggle.ranged,.cellcontrol button,.w-presets button{
+  color:var(--teal);background:var(--pale);border-color:var(--accent-edge);border-radius:2px;
+}
+.cellcontrol button:hover,.w-presets button:hover,.jump-fields button:hover,.toggle:hover{
+  color:var(--onbrand);background:var(--brand);
+}
+.suggestTop select{background:var(--shade);border-color:var(--field-edge)}
+
+/* Results, reference library and derivations. Status and source colors stay
+   independent of the logo, including the evidence bars and warnings. */
+.tag{border-radius:2px;background:var(--bg);color:var(--muted)}
+#numKnown,.tabs button.active small,.insight .tabs button.active small{
+  background:var(--brand);color:var(--onbrand);font-weight:600;
+}
+.tabs button{color:var(--muted)}
+.tabs button:hover{color:var(--teal)}
+.tabs button.active{border-color:var(--brand);color:var(--ink);box-shadow:inset 0 -1px var(--brand)}
+.tabs button small{color:var(--muted);background:var(--bg);border-radius:2px}
+.axial-stack,.gap-guide,.winding-context,.limitvalues>div,.band-reason,
+.plan .option,.bars,.trial3 b,.jtable b,.mutednote{background:var(--shade);color:var(--ink)}
+.gap-guide p,.mutednote,summary svg,.empty svg{color:var(--muted)}
+.notice.blue,.jointNote,code,#modal .release-info{background:var(--pale);color:var(--ink)}
+code,.notice.blue{border-inline-start:3px solid var(--brand)}
+.step>span{background:var(--pale);border-radius:2px}
+.step:not(:last-child)::after,.difficulty em,.track{background:var(--edge)}
+.difficulty em.on{background:var(--teal)}
+.measureRow:has(.num3):first-of-type .num3,.measureRow:not(.measureRow+.measureRow) .num3{
+  background:var(--dark);color:var(--bright);
+}
+.resultlist details,.dg,.measure,.measureRow+.measureRow,.range-card details,
+.speedcompare>div:not(.heading),.trial3>*,.jtable>*,.modal-body .line{border-color:var(--rule)}
+dialog::backdrop{background:color-mix(in srgb,var(--dark) 50%,transparent);backdrop-filter:none}
+#modal .release-info{border-radius:3px}
+#modal .release-info strong{color:var(--teal)}
+#toast:not([hidden]){border-radius:3px;background:var(--dark);border-left:4px solid var(--brand)}
+#toast .link{color:var(--bright)}
+
+/* Winding, wire and slot tables. Phase, copper and excess remain semantic. */
+.w-group p,.w-new p,.w-math p,.w-stats span,.wire-filter,#wireNote,.wire-caveat,
+.wv-meta dt,.winding-view p,.sf-card p,.sf-list p,.sf-row small{color:var(--muted)}
+.w-stats b,.wire-row{color:var(--ink)}
+.wv-kw,.sf-row.is-used{background:var(--pale);color:var(--teal)}
+.w-stats div,.sf-card .sf-title,.sf-label,.sf-list .sf-none,div.wire-row{
+  background:var(--shade);color:var(--ink);border-radius:2px;
+}
+.wv-kw,#wireRows,.wv-path span,.wv-spectrum i,.sf-meter>div+div{border-radius:2px}
+.wv-meta dl div,.winding-view details,.sf-stats>div,.sf-row,.wire-row{border-color:var(--rule)}
+.wv-spectrum>div:first-child i i{background:var(--teal)}
+.sf-meter em{background:var(--ink)}
+
+@media(min-width:1031px){
+  header{height:58px}
+  main{padding-top:20px}
+  .page-title{margin-bottom:16px}
+  .inputs .grid{row-gap:11px}
+  .tabs button{min-height:39px}
+  .resultlist summary{min-height:53px}
+  .inputs .input,.inputs .input input,.kind select,.toolcard .input,.toolcard .input input{height:36px}
+  .rotor-select::after{bottom:8px}
+}
+@media(min-width:1251px){
+  .split,.calc-layout{gap:16px}
+  .card.inputs,.card.toolcard,.card.lib{padding:18px 20px}
+}
+@media(max-width:600px){
+  .page-title>div:first-child{border-width:4px;padding-inline-start:9px}
+}
